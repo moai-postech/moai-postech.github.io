@@ -5,7 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
-| 2026-12-01 | [Data Agents 개념 중심 개편](2026-12-01-lecture17-concepts.md) | Sangwoo Mo(sangwoomo) | 17강 HTML·PDF | 개념 중심49장, Further Reading 원문 그림7개와 대사 보강 |
+| 2026-12-01 | [Data Agents 개념 중심 개편](2026-12-01-lecture17-concepts.md) | Sangwoo Mo(sangwoomo) | 17강 HTML·PDF | 49장 핵심 메시지 명료화, 본문41장 리드·조건·그림 대응, 원문 그림7개 유지 |
 | 2026-11-30 | [Schedule 소속 링크](2026-11-30-schedule-affiliation-links.md) | Sangwoo Mo(sangwoomo) | 강의 Schedule | guest·seminar 행 소속을 institutions.yml 공식 사이트로 링크, PVP 추가 |
 | 2026-11-30 | [Programming Reading 복원](2026-11-30-programming-readings.md) | Sangwoo Mo(sangwoomo) | 26S·27S Schedule·Home | 강의별 Reading 과 약칭 Reference Courses, 26S 1강 결석 1/4 |
 | 2026-11-30 | [27S Resources 정리](2026-11-30-27s-resources.md) | Sangwoo Mo(sangwoomo) | 27S Programming for AX Home | 라이브러리 문서 셋 제거, Intermediate Python 교재 추가 |

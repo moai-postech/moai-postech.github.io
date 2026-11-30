@@ -30,3 +30,4 @@ Jekyll 빌드에서 26S Schedule 머리가 `Date # Topic Slides Lab Reading`, 27
 - 강의 전반부의 기준선인 XGBoost·LightGBM 을 받치는 기본 교재 장이라 골랐다. 시계열 교재(Hyndman, Forecasting: Principles and Practice)는 한 출처 규칙 때문에 넣지 않았다.
 - 26S Reference Courses 에 ISL 을 ML 다음에 더했다(27S 와 같은 순서).
 - 결석 1/3 문구: 교수가 이미 만든 슬라이드는 그대로 두고 새로 만드는 자료부터 1/4 로 쓰기로 했다(2026-11-30). 26S 1강 슬라이드는 이 결정 전에 이미 1/4 로 고쳐 push 되어 있다.
+- 이 결정을 `_themes/wide/includes/course/COURSE.md` 출석 규칙 줄에 덧붙였다.

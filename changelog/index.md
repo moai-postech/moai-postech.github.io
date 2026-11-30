@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | [Programming Reading 복원](2026-11-30-programming-readings.md) | Sangwoo Mo(sangwoomo) | 26S·27S Schedule·Home | 강의별 Reading 과 약칭 Reference Courses, 26S 1강 결석 1/4 |
 | 2026-11-30 | [27S Resources 정리](2026-11-30-27s-resources.md) | Sangwoo Mo(sangwoomo) | 27S Programming for AX Home | 라이브러리 문서 셋 제거, Intermediate Python 교재 추가 |
 | 2026-11-30 | [27S Past Exams](2026-11-30-27s-past-exams.md) | Sangwoo Mo(sangwoomo) | 27S Programming for AX Home | 26S 중간고사·풀이 공개, Past Exams 에 Midterm 2026 |
 | 2026-11-30 | [강의 Home 고정 양식](2026-11-30-course-home-form.md) | Sangwoo Mo(sangwoomo) | 강의 Home | Outline → Grading → Resources(Reference Courses, Past Exams) 고정, 27S Grading TBA |

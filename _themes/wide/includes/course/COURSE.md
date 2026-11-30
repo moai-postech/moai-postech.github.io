@@ -26,6 +26,8 @@
 3. `Grading`(`grading`, `grading_note`). 배점이 정해지지 않은 학기도 절을 둔다(아래 출석 안내 절)
 4. `Resources`: 하위 제목은 `Reference Courses`(`resources`)와 `Past Exams`(`exams`) 두 개뿐이다. Past Exams 는 이전 학기에 공개한 시험이 있을 때 나온다
 
+Schedule 의 자료 열도 모든 강의가 같은 규칙을 따른다(교수 2026-11-30). 강의 줄은 `Slides` → (`Lab`) → `Reading` 순서다. 노트북 실습이 따로 있는 강의(25F, 26S)만 Lab 열이 생기고, 2027 과목처럼 실습을 HTML 덱에 합친 강의는 Lab 없이 Slides 다음에 Reading 이 온다. 내용을 가르치는 강의 줄에는 Reading 을 단다. Reading 은 한 출처만 가리키고(`약칭 Lec n`, `약칭 Ch a-b`), 약칭은 Reference Courses 의 `abbr` 이며 그 목록은 `[약칭] 전체 이름` 으로 보인다. Reading 출처는 명문대 기본 강의와 교재만 쓴다.
+
 ## 강의마다 달라도 되는 것
 
 - 머리글은 POSTECH 워드마크 옆에 원 학수번호(`code` 의 첫 번호, IMEN)와 강의명을 둔다(`IMEN891K Data Engineering`). 크로스리스팅 전체는 본문 머리의 `code` 한 줄에만 둔다. 휴대폰에서도 머리글에 학수번호를 강의명과 같은 크기로 둔다. 360px 미만에서는 한 줄에 맞도록 학수번호·강의명·POSTECH 을 한 단계(`--text-control`) 줄인다(교수 2026-11-04, 2026-11-02 의 480px 이하 숨김을 대체).

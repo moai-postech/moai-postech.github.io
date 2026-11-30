@@ -36,51 +36,87 @@ schedule:
   kind: lecture
   n: 2
   title: Working with AI
+  reading:
+    - text: MSD
+      url: https://themodernsoftware.dev/
 - date: '2027-03-10'
   kind: lecture
   n: 3
   title: AI-Assisted Programming
+  reading:
+    - text: MSD
+      url: https://themodernsoftware.dev/
 - date: '2027-03-15'
   kind: lecture
   n: 4
   title: Coding Agents
+  reading:
+    - text: NLP Lec 10
+      url: https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf
 - part: sw1
 - date: '2027-03-17'
   kind: lecture
   n: 5
   title: Python for Data Work
+  reading:
+    - text: IP
+      url: https://book.pythontips.com/en/latest/
 - date: '2027-03-22'
   kind: lecture
   n: 6
   title: Arrays and DataFrames
+  reading:
+    - text: PDA Ch 4-5
+      url: https://wesmckinney.com/book/numpy-basics.html
 - date: '2027-03-24'
   kind: lecture
   n: 7
   title: Data Validation and Evaluation
+  reading:
+    - text: ML Ch 9
+      url: https://cs229.stanford.edu/main_notes.pdf
 - date: '2027-03-29'
   kind: lecture
   n: 8
   title: Regression
+  reading:
+    - text: ML Ch 1
+      url: https://cs229.stanford.edu/main_notes.pdf
 - date: '2027-03-31'
   kind: lecture
   n: 9
   title: Classification
+  reading:
+    - text: ML Ch 2
+      url: https://cs229.stanford.edu/main_notes.pdf
 - date: '2027-04-05'
   kind: lecture
   n: 10
   title: Trees and Ensembles
+  reading:
+    - text: ISL Ch 8
+      url: https://www.statlearning.com/
 - date: '2027-04-07'
   kind: lecture
   n: 11
   title: Clustering
+  reading:
+    - text: ML Ch 10-11
+      url: https://cs229.stanford.edu/main_notes.pdf
 - date: '2027-04-12'
   kind: lecture
   n: 12
   title: Dimensionality Reduction
+  reading:
+    - text: ML Ch 12
+      url: https://cs229.stanford.edu/main_notes.pdf
 - date: '2027-04-14'
   kind: lecture
   n: 13
   title: Interpretable ML
+  reading:
+    - text: IML Ch 4
+      url: https://christophm.github.io/interpretable-ml-book/overview.html
 - date: '2027-04-19'
   kind: review
   title: Review Session
@@ -95,10 +131,16 @@ schedule:
   kind: lecture
   n: 14
   title: Deep Learning
+  reading:
+    - text: ML Ch 7
+      url: https://cs229.stanford.edu/main_notes.pdf
 - date: '2027-05-03'
   kind: lecture
   n: 15
   title: PyTorch
+  reading:
+    - text: DLCV Lec 4
+      url: https://cs231n.stanford.edu/slides/2026/lecture_4.pdf
 - date: '2027-05-05'
   kind: break
   title: No Class (Children’s Day)
@@ -106,26 +148,44 @@ schedule:
   kind: lecture
   n: 16
   title: Training and Generalization
+  reading:
+    - text: DLCV Lec 3
+      url: https://cs231n.stanford.edu/slides/2026/lecture_3.pdf
 - date: '2027-05-12'
   kind: lecture
   n: 17
   title: Visual Representations
+  reading:
+    - text: DLCV Lec 12
+      url: https://cs231n.stanford.edu/slides/2026/lecture_12.pdf
 - date: '2027-05-17'
   kind: lecture
   n: 18
   title: Dense Prediction
+  reading:
+    - text: DLCV Lec 9
+      url: https://cs231n.stanford.edu/slides/2026/lecture_9.pdf
 - date: '2027-05-19'
   kind: lecture
   n: 19
   title: Language Models
+  reading:
+    - text: NLP Lec 7-8
+      url: https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture07-pretraining.pdf
 - date: '2027-05-24'
   kind: lecture
   n: 20
   title: Vision-Language Models
+  reading:
+    - text: DLCV Lec 16
+      url: https://cs231n.stanford.edu/slides/2026/lecture_16.pdf
 - date: '2027-05-26'
   kind: lecture
   n: 21
   title: Generative Models
+  reading:
+    - text: DLCV Lec 13-14
+      url: https://cs231n.stanford.edu/slides/2026/lecture_13.pdf
 - date: '2027-05-31'
   kind: lecture
   n: 22
@@ -158,13 +218,40 @@ grading:
 - item: Team Project
   weight: TBA
 grading_note: "Attendance is not graded, but missing more than 1/4 of the classes results in an F."
+# 참고 강의와 교재. Schedule 의 reading 약칭(abbr)이 여기를 가리킨다.
 resources:
-- title: The Modern Software Developer
+- abbr: MSD
+  title: The Modern Software Developer
   source: Stanford CS146S
   url: https://themodernsoftware.dev/
-- title: Intermediate Python
+- abbr: NLP
+  title: Natural Language Processing with Deep Learning
+  source: Stanford CS224N
+  url: https://web.stanford.edu/class/cs224n/
+- abbr: IP
+  title: Intermediate Python
   source: Textbook
   url: https://book.pythontips.com/en/latest/
+- abbr: PDA
+  title: Python for Data Analysis
+  source: Textbook
+  url: https://wesmckinney.com/book/
+- abbr: ML
+  title: Machine Learning
+  source: Stanford CS229
+  url: https://cs229.stanford.edu/main_notes.pdf
+- abbr: ISL
+  title: An Introduction to Statistical Learning
+  source: Textbook
+  url: https://www.statlearning.com/
+- abbr: IML
+  title: Interpretable Machine Learning
+  source: Textbook
+  url: https://christophm.github.io/interpretable-ml-book/
+- abbr: DLCV
+  title: Deep Learning for Computer Vision
+  source: Stanford CS231n
+  url: https://cs231n.stanford.edu/schedule.html
 exams:
 - label: Midterm 2026
   url: teaching/26s-programming-for-data-science/exams/midterm/midterm.pdf

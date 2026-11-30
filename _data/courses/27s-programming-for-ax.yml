@@ -211,12 +211,12 @@ schedule:
 other_terms:
 - name: Spring 2026
   url: teaching/26s-programming-for-data-science/
-# 2027 배점은 아직 정하지 않았다(2_lecture 과목 TODO). 항목은 Schedule 의 Midterm Exam·Project Presentation 에서 가져왔고, 배점이 정해지면 TBA 를 바꾼다.
+# 2027 배점은 2026 과 같게 둔다(교수 2026-11-30).
 grading:
 - item: Midterm Exam
-  weight: TBA
+  weight: 40%
 - item: Team Project
-  weight: TBA
+  weight: 60%
 grading_note: "Attendance is not graded, but missing more than 1/4 of the classes results in an F."
 # 참고 강의와 교재. Schedule 의 reading 약칭(abbr)이 여기를 가리킨다.
 resources:

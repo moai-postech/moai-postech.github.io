@@ -22,3 +22,9 @@ Jekyll 빌드에서 네 강의 Home 의 절 순서가 `Course Outline | Grading 
 
 - 27S 배점 확정 뒤 `TBA` 교체.
 - 27S Past Exams 에 26S 중간고사를 넣을지는 공개 여부를 교수가 정한다(26S 시험은 아직 사이트에 없다).
+
+## 추가: 27S 배점 확정
+
+- 교수 결정(2026-11-30)으로 27S Programming for AX 배점을 2026 과 같은 Midterm Exam 40%, Team Project 60% 로 넣었다(TBA 대체). 결석 안내는 이미 1/4 초과 F 다.
+- `COURSE.md` 의 "지난 학기 배점을 복사하지 않는다" 는 교수가 정하기 전까지만이라는 뜻으로 고쳤다.
+- 27S 1강 덱에는 평가 안내 쪽이 없다. 덱 구조 확정 전이라 고치지 않고 과목 `TODO.md` 에 남겼다.

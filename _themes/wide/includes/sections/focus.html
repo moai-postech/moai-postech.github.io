@@ -33,8 +33,8 @@
     {% for f in site.data.focus %}{% assign fid = f.name | slugify %}<div class="focus-panel" role="tabpanel" id="panel-{{ sid }}-{{ fid }}" aria-labelledby="tab-{{ sid }}-{{ fid }}">
       <div class="focus-head" data-heading-block>
         <h3 class="group-heading">{{ f.name }}</h3>
-        {% comment %} 흐름의 힌트(교수 2026-11-24): 세 방향의 hint 를 안쪽부터 차례로 늘어놓고 지금 고른 방향만 강조한다. 원 안에는 두지 않는다(원이 지저분해진다). 데스크톱은 방향 이름 줄 오른쪽 끝(강조색 단계가 강조색 이름과 같은 줄에 서서 짝으로 읽히고, 오른쪽 끝이라 방향을 바꿔도 제자리), 휴대폰은 방향 이름 아래 줄. 이 자리에 있던 방향 아이콘은 이름을 되풀이할 뿐이라 뺐다(아이콘 자체는 Research 에서 쓴다). {% endcomment %}
-        <ol class="focus-flow" aria-label="From core to application">{% for g in site.data.focus %}{% if g.hint %}<li{% if g.name == f.name %} aria-current="step"{% endif %}>{{ g.hint }}</li>{% endif %}{% endfor %}</ol>
+        {% comment %} 흐름의 힌트(교수 2026-11-24): 세 방향의 hint 를 안쪽부터 차례로 늘어놓고 지금 고른 방향만 강조한다. 원 안에는 두지 않는다(원이 지저분해진다). 데스크톱은 방향 이름 줄 오른쪽 끝(강조색 단계가 강조색 이름과 같은 줄에 서서 짝으로 읽히고, 오른쪽 끝이라 방향을 바꿔도 제자리), 휴대폰은 방향 이름 아래 줄. 각 단계는 그 방향의 원과 같은 탭을 여는 버튼이다(교수 2026-11-30). 이 자리에 있던 방향 아이콘은 이름을 되풀이할 뿐이라 뺐다(아이콘 자체는 Research 에서 쓴다). {% endcomment %}
+        <ol class="focus-flow" aria-label="From core to application">{% for g in site.data.focus %}{% if g.hint %}{% assign gid = g.name | slugify %}<li{% if g.name == f.name %} aria-current="step"{% endif %}><button type="button" data-focus-tab="tab-{{ sid }}-{{ gid }}" aria-label="{{ g.name }}">{{ g.hint }}</button></li>{% endif %}{% endfor %}</ol>
       </div>
       {% if f.papers %}<div class="focus-papers">
         {% for p in f.papers limit: 3 %}{% if p.url %}<a class="focus-paper" href="{{ p.url }}">{% else %}<div class="focus-paper">{% endif %}

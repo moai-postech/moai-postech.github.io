@@ -21,6 +21,13 @@ document.querySelectorAll('[data-tabs]').forEach(function (box) {
   });
   show(tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0] || tabs[0]);
 });
+// Home focus flow hint (Brain → Body → Impact): each step opens the same tab as its ring.
+document.querySelectorAll('[data-focus-tab]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = document.getElementById(b.getAttribute('data-focus-tab'));
+    if (t) t.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+  });
+});
 // Home focus rings: the chosen ring opens into its card. The beam's two edges are the tangents from the card's near corners
 // to the ring, and its inner end follows the ring's own outline, so ring, beam and card read as one shape.
 // Side by side the beam opens to the right; stacked (narrow screens) it opens downward.

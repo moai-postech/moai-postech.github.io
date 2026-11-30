@@ -171,6 +171,10 @@ resources:
 - title: Learn the Basics
   source: PyTorch Tutorials
   url: https://docs.pytorch.org/tutorials/beginner/basics/intro.html
+exams:
+- label: Midterm 2026
+  url: teaching/26s-programming-for-data-science/exams/midterm/midterm.pdf
+  solution: teaching/26s-programming-for-data-science/exams/midterm/midterm-solution.pdf
 project:
   intro: false
   summary: Choose a data science task, establish a reproducible baseline, and compare a checked improvement. Explain

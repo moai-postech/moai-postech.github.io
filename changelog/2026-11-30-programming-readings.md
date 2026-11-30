@@ -1,7 +1,7 @@
 # Programming 강의 Reading 복원
-작성자: Sangwoo Mo(sangwoomo) | 대상: 26S Programming for Data Science, 27S Programming for AX Schedule·Home, 26S 1강 슬라이드 | 도구: Claude Code
+작성자: Sangwoo Mo(sangwoomo) | 대상: 26S Programming for Data Science, 27S Programming for AX Schedule·Home | 도구: Claude Code
 
-> **한줄 결론: 두 Programming 강의에 Data Engineering 과 같은 Reading 열과 약칭 Reference Courses 를 붙이고, 26S 1강 슬라이드의 결석 기준을 1/4 로 고쳤다.**
+> **한줄 결론: 두 Programming 강의에 Data Engineering 과 같은 Reading 열과 약칭 Reference Courses 를 붙였다.**
 
 ## 경위
 
@@ -11,9 +11,9 @@
 
 - 출처(약칭): MSD Stanford CS146S, NLP Stanford CS224N(Winter 2026), IP Intermediate Python, PDA Python for Data Analysis 3E, ML Stanford CS229 main notes, ISL(27S 만), IML Interpretable Machine Learning, DLCV Stanford CS231n(Spring 2026). 강의 번호와 장 번호는 각 사이트의 목차와 슬라이드 파일 이름에서 확인했다. CS146S 는 사이트에 주차별 목록이 없어 약칭만 걸고 강의 홈으로 링크한다.
 - 26S: Slides | Lab | Reading. 27S: 실습을 HTML 덱에 합쳐 Lab 열 없이 Slides | Reading.
-- Reading 이 없는 줄: 1강 Overview, AI for Data Science(맞는 기본 강의가 없음).
+- Reading 이 없는 줄: 1강 Overview, AI for Data Science 는 뒤에 ISL Ch 8 을 달았다(아래).
 - `COURSE.md`: Schedule 자료 열 순서와 Reading 규칙을 모든 강의 공통으로 적었다(교수).
-- 26S 1강 슬라이드(`teaching/26s-programming-for-data-science/slides/1_overview-logistics.pdf`) 25쪽 `F if absence > 1/3` 을 `1/4` 로 고쳤다. 원본 pptx 를 고치고 PowerPoint 로 다시 구웠다. 서체 목록과 다른 쪽 텍스트는 원본과 같다(15쪽은 그림 안 글자가 텍스트로 추출되지 않을 뿐 렌더는 같다).
+- 26S 1강 슬라이드 25쪽 `F if absence > 1/3` 을 1/4 로 고치려 했으나 교수 결정으로 되돌렸다(아래). 고친 사이트 PDF 는 커밋되지 않았고, 사이트에는 원래 1/3 판이 그대로 있다.
 
 ## 검수
 
@@ -29,5 +29,5 @@ Jekyll 빌드에서 26S Schedule 머리가 `Date # Topic Slides Lab Reading`, 27
 - 22강(AI for Data Science, 표·시계열 데이터의 트리 부스팅, TabPFN, Prophet, 시계열 foundation model)에 `ISL Ch 8`(Tree-Based Methods)을 달았다. 교수 요청.
 - 강의 전반부의 기준선인 XGBoost·LightGBM 을 받치는 기본 교재 장이라 골랐다. 시계열 교재(Hyndman, Forecasting: Principles and Practice)는 한 출처 규칙 때문에 넣지 않았다.
 - 26S Reference Courses 에 ISL 을 ML 다음에 더했다(27S 와 같은 순서).
-- 결석 1/3 문구: 교수가 이미 만든 슬라이드는 그대로 두고 새로 만드는 자료부터 1/4 로 쓰기로 했다(2026-11-30). 26S 1강 슬라이드는 이 결정 전에 이미 1/4 로 고쳐 push 되어 있다.
+- 결석 1/3 문구: 교수가 이미 만든 슬라이드는 그대로 두고 새로 만드는 자료부터 1/4 로 쓰기로 했다(2026-11-30). 교수 지시로 26S 1강 pptx·pdf 를 세션 scratchpad 의 원본으로 되돌렸다.
 - 이 결정을 `_themes/wide/includes/course/COURSE.md` 출석 규칙 줄에 덧붙였다.

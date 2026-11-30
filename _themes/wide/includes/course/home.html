@@ -29,12 +29,12 @@
     </div>
     </section>{% endif %}
 
-    {% if c.grading %}<section class="content-section" id="grading">
+    {% if c.grading or c.grading_note %}<section class="content-section" id="grading">
     <h2>Grading</h2>
     <div class="section-body">
-    <ul class="plain course-grading">
+    {% if c.grading %}<ul class="plain course-grading">
       {% for g in c.grading %}<li class="tone-logistics"><span>{{ g.item }}</span><strong>{{ g.weight }}</strong></li>{% endfor %}
-    </ul>
+    </ul>{% endif %}
     {% if c.grading_note %}<p class="course-note">{{ c.grading_note }}</p>{% endif %}
     </div>
     </section>{% endif %}
@@ -42,7 +42,7 @@
     {% if c.resources or c.exams %}<section class="content-section" id="resources">
     <h2>Resources</h2>
     <div class="section-body">
-    {% if c.resources %}<h3 class="sub">{{ c.resources_title | default: "Reference Courses" }}</h3>
+    {% if c.resources %}<h3 class="sub">Reference Courses</h3>
     <ul class="plain item-list">
       {% for x in c.resources %}<li>
         <span class="item-main"><strong><a href="{{ x.url }}">{% if x.abbr %}[{{ x.abbr }}] {% endif %}{{ x.title }}</a></strong></span>

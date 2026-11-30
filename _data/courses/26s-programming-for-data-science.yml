@@ -209,7 +209,6 @@ grading:
     weight: "60%"
 grading_note: "Attendance is not graded, but missing more than 1/4 of the classes results in an F."
 
-resources_title: "References"  # 참고 강의와 책이 함께 있어 제목을 바꾼다(기본값 Reference Courses)
 resources:
   - title: "The Modern Software Developer"
     source: "Stanford CS146S"

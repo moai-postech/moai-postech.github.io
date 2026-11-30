@@ -151,7 +151,13 @@ schedule:
 other_terms:
 - name: Spring 2026
   url: teaching/26s-programming-for-data-science/
-resources_title: References
+# 2027 배점은 아직 정하지 않았다(2_lecture 과목 TODO). 항목은 Schedule 의 Midterm Exam·Project Presentation 에서 가져왔고, 배점이 정해지면 TBA 를 바꾼다.
+grading:
+- item: Midterm Exam
+  weight: TBA
+- item: Team Project
+  weight: TBA
+grading_note: "Attendance is not graded, but missing more than 1/4 of the classes results in an F."
 resources:
 - title: The Modern Software Developer
   source: Stanford CS146S

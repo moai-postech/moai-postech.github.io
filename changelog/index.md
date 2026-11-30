@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | [강의 Home 고정 양식](2026-11-30-course-home-form.md) | Sangwoo Mo(sangwoomo) | 강의 Home | Outline → Grading → Resources(Reference Courses, Past Exams) 고정, 27S Grading TBA |
 | 2026-11-30 | [결석 기준 1/4](2026-11-30-attendance-quarter.md) | Sangwoo Mo(sangwoomo) | 강의 Home | 결석 F 기준 1/3 → 1/4(학사운영 지침 3/4 출석), 27S Resources 학사력 제거 |
 | 2026-11-30 | [Focus 흐름 힌트 클릭](2026-11-30-focus-flow-click.md) | Sangwoo Mo(sangwoomo) | Home Research Focus | BRAIN → BODY → IMPACT 단계를 누르면 그 방향 원이 열림 |
 | 2026-11-30 | [17강 발표자 노트 전환](2026-11-30-lecture17-notes.md) | Sangwoo Mo(sangwoomo) | Data Engineering 17강 | 발표자 전환 · Further Reading 본문 반영 · 데모 네 개를 풀이로 통합 |

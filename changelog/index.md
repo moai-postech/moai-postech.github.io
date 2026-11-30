@@ -6,7 +6,7 @@
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
 | 2026-11-30 | [Focus 흐름 힌트 클릭](2026-11-30-focus-flow-click.md) | Sangwoo Mo(sangwoomo) | Home Research Focus | BRAIN → BODY → IMPACT 단계를 누르면 그 방향 원이 열림 |
-| 2026-11-30 | [17강 발표자 노트 전환](2026-11-30-lecture17-notes.md) | Sangwoo Mo(sangwoomo) | Data Engineering 17강 | 발표자 전환 · Further Reading 다섯 원문을 학생 본문에 반영 · 발화 75:09 |
+| 2026-11-30 | [17강 발표자 노트 전환](2026-11-30-lecture17-notes.md) | Sangwoo Mo(sangwoomo) | Data Engineering 17강 | 발표자 전환 · Further Reading 본문 반영 · 데모 네 개를 풀이로 통합 |
 | 2026-11-27 | [Data Agents 기업 데이터 강의](2026-11-27-data-agent-governance.md) | Sangwoo Mo(sangwoomo) | Data Engineering 17강 | 기업 사례 60장 HTML·PDF, 정책 실습·발표 디자인·75분 수업 리허설 · 강사 단독 발표 · 학생용 사례와 발표 길잡이 · 조회 재현과 고객사 키 비교 · 공개 이력·전달 증거·출시 후보 심의 · 기업 소개 압축·판단 근거 시연 |
 | 2026-11-26 | [강의 원본 재사용 대응](2026-11-26-course-source-reuse.md) | Sangwoo Mo(sangwoomo) | HTML6·PDF7 | 원본 대응 검수한 HTML6·PDF7 수정본 반영 |
 | 2026-11-26 | [리뷰 원본 대응 복구](2026-11-26-review-reuse.md) | Sangwoo Mo(sangwoomo) | 리뷰 HTML·PDF | 현재 원본 대응·자체 설명 구분,99장 교체본 준비 |

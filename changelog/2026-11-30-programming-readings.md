@@ -23,3 +23,10 @@ Jekyll 빌드에서 26S Schedule 머리가 `Date # Topic Slides Lab Reading`, 27
 
 - scikit-learn·PyTorch·Hugging Face 문서를 Reading 으로 쓰기: Resources 규칙(라이브러리 문서 제외)과 어긋난다.
 - PyTorch 회차에 CS231n PyTorch Review Session(Colab)을 걸기: 강의가 아니라 실행 노트북이라 Lec 4(Neural Networks and Backpropagation)로 했다.
+
+## 추가: 26S AI for Data Science Reading
+
+- 22강(AI for Data Science, 표·시계열 데이터의 트리 부스팅, TabPFN, Prophet, 시계열 foundation model)에 `ISL Ch 8`(Tree-Based Methods)을 달았다. 교수 요청.
+- 강의 전반부의 기준선인 XGBoost·LightGBM 을 받치는 기본 교재 장이라 골랐다. 시계열 교재(Hyndman, Forecasting: Principles and Practice)는 한 출처 규칙 때문에 넣지 않았다.
+- 26S Reference Courses 에 ISL 을 ML 다음에 더했다(27S 와 같은 순서).
+- 결석 1/3 문구: 교수가 이미 만든 슬라이드는 그대로 두고 새로 만드는 자료부터 1/4 로 쓰기로 했다(2026-11-30). 26S 1강 슬라이드는 이 결정 전에 이미 1/4 로 고쳐 push 되어 있다.

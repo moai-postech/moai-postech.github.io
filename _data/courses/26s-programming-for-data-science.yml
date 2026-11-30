@@ -235,6 +235,9 @@ schedule:
     title: "AI for Data Science"
     pdf: "teaching/26s-programming-for-data-science/slides/22_ai-for-data-science.pdf"
     lab: "teaching/26s-programming-for-data-science/labs/22_ai-for-ds.ipynb"
+    reading:
+      - text: "ISL Ch 8"
+        url: "https://www.statlearning.com/"
   - date: "2026-05-28"
     kind: project
     title: "Project Presentation I"
@@ -288,6 +291,10 @@ resources:
     title: "Machine Learning"
     source: "Stanford CS229"
     url: "https://cs229.stanford.edu/main_notes.pdf"
+  - abbr: "ISL"
+    title: "An Introduction to Statistical Learning"
+    source: "Textbook"
+    url: "https://www.statlearning.com/"
   - abbr: "IML"
     title: "Interpretable Machine Learning"
     source: "Textbook"

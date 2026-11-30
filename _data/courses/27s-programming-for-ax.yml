@@ -162,15 +162,9 @@ resources:
 - title: The Modern Software Developer
   source: Stanford CS146S
   url: https://themodernsoftware.dev/
-- title: Python Tutorial
-  source: Python Documentation
-  url: https://docs.python.org/3/tutorial/
-- title: User Guide
-  source: scikit-learn
-  url: https://scikit-learn.org/stable/user_guide.html
-- title: Learn the Basics
-  source: PyTorch Tutorials
-  url: https://docs.pytorch.org/tutorials/beginner/basics/intro.html
+- title: Intermediate Python
+  source: Textbook
+  url: https://book.pythontips.com/en/latest/
 exams:
 - label: Midterm 2026
   url: teaching/26s-programming-for-data-science/exams/midterm/midterm.pdf

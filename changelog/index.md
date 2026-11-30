@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | [27S Resources 정리](2026-11-30-27s-resources.md) | Sangwoo Mo(sangwoomo) | 27S Programming for AX Home | 라이브러리 문서 셋 제거, Intermediate Python 교재 추가 |
 | 2026-11-30 | [27S Past Exams](2026-11-30-27s-past-exams.md) | Sangwoo Mo(sangwoomo) | 27S Programming for AX Home | 26S 중간고사·풀이 공개, Past Exams 에 Midterm 2026 |
 | 2026-11-30 | [강의 Home 고정 양식](2026-11-30-course-home-form.md) | Sangwoo Mo(sangwoomo) | 강의 Home | Outline → Grading → Resources(Reference Courses, Past Exams) 고정, 27S Grading TBA |
 | 2026-11-30 | [결석 기준 1/4](2026-11-30-attendance-quarter.md) | Sangwoo Mo(sangwoomo) | 강의 Home | 결석 F 기준 1/3 → 1/4(학사운영 지침 3/4 출석), 27S Resources 학사력 제거 |

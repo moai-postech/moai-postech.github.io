@@ -165,9 +165,6 @@ resources:
 - title: Learn the Basics
   source: PyTorch Tutorials
   url: https://docs.pytorch.org/tutorials/beginner/basics/intro.html
-- title: Academic Calendar 2027
-  source: POSTECH
-  url: https://www.postech.ac.kr/kor/college-life/academic_schedule.do?mode=list&selectedYear=2027&siteId=kor
 project:
   intro: false
   summary: Choose a data science task, establish a reproducible baseline, and compare a checked improvement. Explain

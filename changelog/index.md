@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | [결석 기준 1/4](2026-11-30-attendance-quarter.md) | Sangwoo Mo(sangwoomo) | 강의 Home | 결석 F 기준 1/3 → 1/4(학사운영 지침 3/4 출석), 27S Resources 학사력 제거 |
 | 2026-11-30 | [Focus 흐름 힌트 클릭](2026-11-30-focus-flow-click.md) | Sangwoo Mo(sangwoomo) | Home Research Focus | BRAIN → BODY → IMPACT 단계를 누르면 그 방향 원이 열림 |
 | 2026-11-30 | [17강 발표자 노트 전환](2026-11-30-lecture17-notes.md) | Sangwoo Mo(sangwoomo) | Data Engineering 17강 | 발표자 전환 · Further Reading 본문 반영 · 데모 네 개를 풀이로 통합 |
 | 2026-11-27 | [Data Agents 기업 데이터 강의](2026-11-27-data-agent-governance.md) | Sangwoo Mo(sangwoomo) | Data Engineering 17강 | 기업 사례 60장 HTML·PDF, 정책 실습·발표 디자인·75분 수업 리허설 · 강사 단독 발표 · 학생용 사례와 발표 길잡이 · 조회 재현과 고객사 키 비교 · 공개 이력·전달 증거·출시 후보 심의 · 기업 소개 압축·판단 근거 시연 |

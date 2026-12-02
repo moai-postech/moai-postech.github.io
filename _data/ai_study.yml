@@ -224,7 +224,7 @@ terms:
         demos:
           - { text: "π0.7", url: "https://www.pi.website/blog/pi07" }
         materials:
-          - { text: "Slides 1", url: "https://drive.google.com/file/d/1sO3tCUgaMfiIM3Jd9TbwK1QzOSGDF3g-/view?usp=drive_link" }
+          - { text: "Slides 1", url: "teaching/ai-study/fall-2026/10-vla-slides.pdf" }
           - { text: "Slides 2", url: "teaching/ai-study/fall-2026/10-vla-slides-2.pdf" }
       - n: "11"
         date: "2026-12-08"

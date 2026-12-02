@@ -5,6 +5,8 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | [ai-study-sync](2026-12-02-ai-study-sync.md) | GitHub Actions(ai-study-sync) | AI Study | 스터디 시트에서 자동 동기화 |
+| 2026-12-02 | [seminar-sync](2026-12-02-seminar-sync.md) | GitHub Actions(seminar-sync) | Seminar | 랩 세미나 시트에서 자동 동기화 |
 | 2026-12-01 | [Data Agents 개념 중심 개편](2026-12-01-lecture17-concepts.md) | Sangwoo Mo(sangwoomo) | 17강 HTML·PDF | 49장 핵심 메시지 명료화, 본문41장 리드·조건·그림 대응, 원문 그림7개 유지 |
 | 2026-11-30 | [Schedule 소속 링크](2026-11-30-schedule-affiliation-links.md) | Sangwoo Mo(sangwoomo) | 강의 Schedule | guest·seminar 행 소속을 institutions.yml 공식 사이트로 링크, PVP 추가 |
 | 2026-11-30 | [Programming Reading 복원](2026-11-30-programming-readings.md) | Sangwoo Mo(sangwoomo) | 26S·27S Schedule·Home | 강의별 Reading 과 약칭 Reference Courses, 26S 1강 결석 1/4 |

@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [서현우 세미나 자료](2026-12-03-seo-seminar-slides.md) | moai(sangwoomo) | Seminar | Drive 수정본으로 12/2 발표자료 교체 |
 | 2026-12-03 | [Publications 공식 링크](2026-12-03-publication-official-links.md) | Sangwoo Mo(sangwoomo) | Publications, Other Mentees | venue 공식 링크 빠진 4편 채움(워크숍은 홈페이지), 공식 링크는 Publications 에만·나머지 arXiv 로 통일 |
 | 2026-12-02 | [VLA 발표 PDF 1](2026-12-02-vla-slides-1.md) | moai(sangwoomo) | AI Study | 정윤의 12/1 VLA 발표 PDF 1을 사이트에 직접 게시 |
 | 2026-12-02 | [ai-study-sync](2026-12-02-ai-study-sync.md) | GitHub Actions(ai-study-sync) | AI Study | 스터디 시트에서 자동 동기화 |

@@ -265,10 +265,19 @@ terms:
           - { text: "PointNet", url: "https://arxiv.org/abs/1612.00593" }
           - { text: "VoxelNet", url: "https://arxiv.org/abs/1711.06396" }
           - { text: "MeshCNN", url: "https://arxiv.org/abs/1809.05910" }
+      - n: "A5"
+        title: "Robot-Use Agent"
+        keywords: "LLM as policy, code generation, tool use"
+        optional: true
+        papers:
+          - { text: "Code as Policies", url: "https://arxiv.org/abs/2209.07753" }
+          - { text: "Robot-Use Agents", url: "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html" }
+        demos:
+          - { text: "GPT-6 Astra", url: "https://openai.robocurve.org/gpt-6-astra/" }
   - id: "summer-2026"
     name: "Summer 2026"
     theme: "Deep Learning"
-    sheet: "https://docs.google.com/spreadsheets/d/1Oh-MEYrJ2Srkqjcrl0lnnI4kZCINeL1frAxYBeBBUrA/edit#gid=719507979&range=A35"
+    sheet: "https://docs.google.com/spreadsheets/d/1Oh-MEYrJ2Srkqjcrl0lnnI4kZCINeL1frAxYBeBBUrA/edit#gid=719507979&range=A36"
     sessions:
       - n: "1"
         date: "2026-06-23"
@@ -356,7 +365,7 @@ terms:
   - id: "spring-2026"
     name: "Spring 2026"
     theme: "Large Language Models"
-    sheet: "https://docs.google.com/spreadsheets/d/1Oh-MEYrJ2Srkqjcrl0lnnI4kZCINeL1frAxYBeBBUrA/edit#gid=719507979&range=A49"
+    sheet: "https://docs.google.com/spreadsheets/d/1Oh-MEYrJ2Srkqjcrl0lnnI4kZCINeL1frAxYBeBBUrA/edit#gid=719507979&range=A50"
     sessions:
       - n: "1"
         date: "2026-03-10"
@@ -453,7 +462,7 @@ terms:
   - id: "fall-2025"
     name: "Fall 2025"
     theme: "Foundation Models"
-    sheet: "https://docs.google.com/spreadsheets/d/1Oh-MEYrJ2Srkqjcrl0lnnI4kZCINeL1frAxYBeBBUrA/edit#gid=719507979&range=A62"
+    sheet: "https://docs.google.com/spreadsheets/d/1Oh-MEYrJ2Srkqjcrl0lnnI4kZCINeL1frAxYBeBBUrA/edit#gid=719507979&range=A63"
     sessions:
       - n: "1"
         date: "2025-09-17"

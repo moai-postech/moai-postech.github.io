@@ -21,4 +21,4 @@ POSTECH 요구사항: 영향 없음
 - 워크숍 논문을 arXiv 나 학회 본 행사 페이지로 링크: 교수가 워크숍 페이지를 지정했다.
 
 ## 남은 것
-- WACV 2027 (application) Instruct2Alert: CVF open access(`openaccess.thecvf.com/WACV2027`)가 아직 없다(404). 학회 뒤 공개되면 채운다.
+- WACV 2027 (application) Instruct2Alert: CVF open access(`openaccess.thecvf.com/WACV2027`)가 아직 없다(404). 학회 뒤 공개되면 채운다. `TODO.md` 에 올림.

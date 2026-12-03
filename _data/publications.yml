@@ -1,6 +1,6 @@
 # Publications 페이지. section 이 절 제목(Preprints, 연도)이고 위에서부터 그대로 나온다.
 # authors: 쉼표로 구분. 이름 뒤 * 는 equal contribution, † 는 equal advising.
-# official 은 학회·저널 공식 페이지(제목 링크, 없으면 제목에 링크 없음). 워크숍은 그 워크숍의 accepted papers 페이지(교수 2026-12-03). url 은 arXiv(arXiv 링크).
+# official 은 학회·저널 공식 페이지(제목 링크, 없으면 제목에 링크 없음). 워크숍은 그 워크숍의 홈페이지(교수 2026-12-03). url 은 arXiv(arXiv 링크).
 # links 에는 그 밖의 자료를 둔다. 화면에는 arXiv, project, slide, poster, code 순서로 나온다. project·slide·poster 가 모두 있으면 slide 는 빼고 보인다(교수 2026-11-09).
 # poster·slide 는 Drive 링크가 아니라 이 저장소의 사본(assets/publications/{연도}_{학회}_{약칭}_{poster|slides}.확장자)을 가리킨다.
 # 원본은 교수 Drive 의 public/ 폴더(같은 이름 체계, 예: 26_icml_vap)와 학회 virtual 페이지이고, Drive 원본 짝은 tools/drive_sources.json 에 있다.
@@ -213,7 +213,7 @@
         poster: "assets/publications/22_iclr_digan_poster.pdf"
         slide: "assets/publications/22_iclr_digan_slides.pdf"
     - title: "OAMixer: Object-aware Mixing Layer for Vision Transformers"
-      official: "https://sites.google.com/view/t4v-cvpr22/papers"
+      official: "https://sites.google.com/view/t4v-cvpr22"
       url: "https://arxiv.org/abs/2212.06595"
       authors: "Hyunwoo Kang*, Sangwoo Mo*, Jinwoo Shin"
       venue: "CVPRW 2022"
@@ -256,7 +256,7 @@
       authors: "Hyunkyu Park, Kyungseo Park, Sangwoo Mo, Jung Kim"
       venue: "T-RO 2021"
     - title: "Abstract Reasoning via Logic-guided Generation"
-      official: "https://icml21ssl.github.io/pages/Accepted%20Paper.html"
+      official: "https://icml21ssl.github.io/"
       url: "https://arxiv.org/abs/2107.10493"
       authors: "Sihyun Yu, Sangwoo Mo, Sungsoo Ahn, Jinwoo Shin"
       venue: "ICMLW 2021"

@@ -11,3 +11,7 @@
 ## 검사
 
 - 읽은 규칙: `AGENTS.md`(publications.yml, focus.yml 링크 규칙). push 전 훅(빌드, changelog 검사).
+
+## 규칙 추가
+
+- 교수 확인(2026-12-04): News 에는 accept 된 논문만 올린다. 이번 arXiv 공개는 News 에 넣지 않았고, 이 기준을 `AGENTS.md` 콘텐츠 표기 규칙에 한 줄 적었다.

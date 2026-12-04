@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 | [NeurIPS 포스터](2026-12-04-neurips-posters.md) | Sangwoo Mo(sangwoomo) | Publications | StayFair(Slack 최종본)·ToMA(메일 v3) poster 사본 추가, Drive public/ 옛 안내 정리 |
 | 2026-12-04 | [ActPer arXiv 링크](2026-12-04-actper-arxiv.md) | Sangwoo Mo(sangwoomo) | Publications, Home | Rethinking Active Perception 에 arXiv 2612.03306 과 project page 링크 |
 | 2026-12-04 | [Funding 종료 과제 접기](2026-12-04-funding-completed-fold.md) | Sangwoo Mo(sangwoomo) | Funding | 종료 과제(LG, 부동산원)는 묶음마다 목록 아래 Completed ↓ 를 눌러야 펼쳐짐 |
 | 2026-12-03 | [ai-study-sync](2026-12-03-ai-study-sync.md) | GitHub Actions(ai-study-sync) | AI Study | 스터디 시트에서 자동 동기화 |

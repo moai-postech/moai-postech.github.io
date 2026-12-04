@@ -3,8 +3,8 @@
 # official 은 학회·저널 공식 페이지(제목 링크, 없으면 제목에 링크 없음). 워크숍은 그 워크숍의 홈페이지(교수 2026-12-03). url 은 arXiv(arXiv 링크).
 # links 에는 그 밖의 자료를 둔다. 화면에는 arXiv, project, slide, poster, code 순서로 나온다. project·slide·poster 가 모두 있으면 slide 는 빼고 보인다(교수 2026-11-09).
 # poster·slide 는 Drive 링크가 아니라 이 저장소의 사본(assets/publications/{연도}_{학회}_{약칭}_{poster|slides}.확장자)을 가리킨다.
-# 원본은 교수 Drive 의 public/ 폴더(같은 이름 체계, 예: 26_icml_vap)와 학회 virtual 페이지이고, Drive 원본 짝은 tools/drive_sources.json 에 있다.
-# 새 논문은 poster 가 있으면 public/ 폴더에 올린 뒤 받아 넣는다. 학회 virtual 페이지(PosterPDFs)에 저자가 올린 poster 도 받아 넣는다.
+# 2026-11-09 까지 받은 사본의 원본은 교수 Drive 의 옛 public/ 폴더였다(짝은 tools/drive_sources.json). 그 폴더는 2026-11-13 정리로 휴지통에 갔다.
+# 새 poster 는 학생이 Slack·메일로 보낸 최종본(또는 학회 virtual 페이지의 PosterPDFs)을 받아 바로 이 사본으로 둔다. Drive 에 따로 올리지 않는다(공개 결과는 홈페이지 한 곳, My Files AGENTS.md).
 # venue 뒤 괄호: 트랙 (application), (industry), (findings) 는 venue 배지 안에, 발표 형식 (oral), (spotlight), (highlight) 는 배지 옆 강조색 글자로 나온다.
 # 번호(C, J, W)는 템플릿이 venue 로 매긴다. 연구실 전체 실적 번호라 교수 CV 번호와 달라도 된다.
 # 연구실 멤버(_data/members.yml 의 교수·학생)는 자동으로 강조된다. 이름 철자를 members.yml 과 똑같이 쓴다.
@@ -53,6 +53,7 @@
       venue: "NeurIPS 2026"
       links:
         project: "https://kim-myeong-soo.github.io/stayfair/"
+        poster: "assets/publications/26_neurips_stayfair_poster.pdf"
         code: "https://github.com/Kim-Myeong-Soo/stay-fair"
     - title: "Topology-Aware Representation Alignment for Semi-Supervised Vision-Language Learning"
       official: "https://openreview.net/forum?id=JgmIV10Z6r"
@@ -60,6 +61,7 @@
       authors: "Junwon You, Mihyun Jang, Sangwoo Mo†, Jae-Hun Jung†"
       venue: "NeurIPS 2026"
       links:
+        poster: "assets/publications/26_neurips_toma_poster.pdf"
         code: "https://github.com/junwon0/ToMA"
     - title: "Aligning Forest and Trees in Images & Long Captions for Visually Grounded Understanding"
       official: "https://openreview.net/forum?id=3zxG6gSB4n"

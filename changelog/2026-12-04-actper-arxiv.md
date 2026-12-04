@@ -15,3 +15,7 @@
 ## 규칙 추가
 
 - 교수 확인(2026-12-04): News 에는 accept 된 논문만 올린다. 이번 arXiv 공개는 News 에 넣지 않았고, 이 기준을 `AGENTS.md` 콘텐츠 표기 규칙에 한 줄 적었다.
+
+## 다른 결과물
+
+- 개인 사이트 Publications [P6] 에도 같은 링크를 달았고, CV 는 preprint 를 싣지 않아 바꾸지 않았다(`../../changelog/2026-12-04-actper-arxiv.md`, 저장소 밖).

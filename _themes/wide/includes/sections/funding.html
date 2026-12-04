@@ -1,19 +1,33 @@
-{% comment %}title 이 있으면 한 절 안에 묶음을 소제목으로, 없으면(Funding 페이지) 묶음마다 절 하나{% endcomment %}
+{% comment %}진행 중 과제는 묶음(Government 등)마다 보이고, ended: true 인 종료 과제는 맨 아래 "Completed projects ↓" 를 눌러야 같은 묶음 순서로 펼쳐진다(교수 2026-12-04). 진행 중 과제가 없는 묶음은 위에서 빠진다. title 이 있으면 한 절 안에 묶음을 소제목으로, 없으면(Funding 페이지) 묶음마다 절 하나{% endcomment %}
+{% assign n_ended = 0 %}{% for g in site.data.funding %}{% assign e = g.projects | where: "ended", true %}{% assign n_ended = n_ended | plus: e.size %}{% endfor %}
+{% capture completed %}{% if n_ended > 0 %}<details class="more-news funding-ended">
+      <summary>Completed projects</summary>
+      {% for g in site.data.funding %}{% assign e = g.projects | where: "ended", true %}{% if e.size > 0 %}
+      <h3 class="sub">{{ g.group }}</h3>
+      {% include funding-list.html projects=e %}{% endif %}{% endfor %}
+    </details>{% endif %}{% endcapture %}
 {% if include.section.title %}
     <section class="content-section">
     <h2>{{ include.section.title }}</h2>
     <div class="section-body">
-    {% for g in site.data.funding %}
+    {% for g in site.data.funding %}{% assign live = g.projects | where_exp: "f", "f.ended != true" %}{% if live.size > 0 %}
     <h3 class="sub">{{ g.group }}</h3>
-    {% include funding-list.html projects=g.projects %}
+    {% include funding-list.html projects=live %}{% endif %}
     {% endfor %}
+    {{ completed }}
     </div>
     </section>
-{% else %}{% for g in site.data.funding %}
+{% else %}{% for g in site.data.funding %}{% assign live = g.projects | where_exp: "f", "f.ended != true" %}{% if live.size > 0 %}
     <section class="content-section">
     <h2 class="group-heading">{{ g.group }}</h2>
     <div class="section-body">
-    {% include funding-list.html projects=g.projects %}
+    {% include funding-list.html projects=live %}
     </div>
     </section>
-{% endfor %}{% endif %}
+{% endif %}{% endfor %}{% if n_ended > 0 %}
+    <section class="content-section">
+    <div class="section-body">
+    {{ completed }}
+    </div>
+    </section>
+{% endif %}{% endif %}

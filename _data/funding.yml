@@ -1,6 +1,6 @@
 # Research 의 Funding. 과제명은 공식 명칭 원문 그대로 쓴다(번역하지 않는다). 정본은 구글시트 project(projects 탭)의 과제명.
 # sponsor 가 약칭이면 sponsor_full 에 기관 영문 정식 명칭(마우스를 올리면 보인다). 기관명 링크는 _data/institutions.yml 에서 같은 이름을 찾는다(영문 사이트 우선, 없으면 한글).
-# 참여율만 빌려준 과제는 넣지 않는다. 컴퓨팅 자원 지원(IITP AI 컴퓨팅 지원, KISTI 슈퍼컴)과 인력양성·교육 사업(글로벌데이터융합리더양성, 인공지능혁신대학원)도 넣지 않는다(교수 2026-10-26). 진행 중과 종료를 나누지 않는다(교수 2026-10-21, 나중에 label 을 붙일 수 있음).
+# 참여율만 빌려준 과제는 넣지 않는다. 컴퓨팅 자원 지원(IITP AI 컴퓨팅 지원, KISTI 슈퍼컴)과 인력양성·교육 사업(글로벌데이터융합리더양성, 인공지능혁신대학원)도 넣지 않는다(교수 2026-10-26). 종료된 과제는 ended: true 를 붙인다. 페이지에서 진행 중 과제만 보이고, 종료 과제는 맨 아래 "Completed projects ↓" 를 눌러야 묶음별로 펼쳐진다(교수 2026-12-04, 2026-10-21 의 '나누지 않음'을 바꿈). 종료 판정은 1_project/과제진행/done/ 으로 옮긴 과제다.
 - group: "Government"
   projects:
     - sponsor: "NRF"
@@ -27,8 +27,10 @@
     - sponsor: "LG Electronics"
       title: "도메인 지식 활용을 위한 온톨로지 API 모듈 개발"
       years: "2025 – 2026"
+      ended: true
 - group: "Advisory"
   projects:
     - sponsor: "Korea Real Estate Board"
       title: "AI기반 표본가격 적합도 모니터링 시스템 개발 연구"
       years: "2026"
+      ended: true

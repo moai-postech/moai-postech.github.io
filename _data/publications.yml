@@ -2,7 +2,7 @@
 # authors: 쉼표로 구분. 이름 뒤 * 는 equal contribution, † 는 equal advising.
 # official 은 학회·저널 공식 페이지(제목 링크, 없으면 제목에 링크 없음). 워크숍은 그 워크숍의 홈페이지(교수 2026-12-03). url 은 arXiv(arXiv 링크).
 # links 에는 그 밖의 자료를 둔다. 화면에는 arXiv, project, slide, poster, code 순서로 나온다. project·slide·poster 가 모두 있으면 slide 는 빼고 보인다(교수 2026-11-09).
-# poster·slide 는 Drive 링크가 아니라 이 저장소의 사본(assets/publications/{연도}_{학회}_{약칭}_{poster|slides}.확장자)을 가리킨다.
+# poster·slide 는 Drive 링크가 아니라 이 저장소의 PDF 사본(assets/publications/{연도}_{학회}_{약칭}_{poster|slides}.pdf)을 가리킨다. 그림으로 받아도 PDF 로 바꿔 넣는다(교수 2026-12-04).
 # 2026-11-09 까지 받은 사본의 원본은 교수 Drive 의 옛 public/ 폴더였다(짝은 tools/drive_sources.json). 그 폴더는 2026-11-13 정리로 휴지통에 갔다.
 # 새 poster 는 학생이 Slack·메일로 보낸 최종본(또는 학회 virtual 페이지의 PosterPDFs)을 받아 바로 이 사본으로 둔다. Drive 에 따로 올리지 않는다(공개 결과는 홈페이지 한 곳, My Files AGENTS.md).
 # venue 뒤 괄호: 트랙 (application), (industry), (findings) 는 venue 배지 안에, 발표 형식 (oral), (spotlight), (highlight) 는 배지 옆 강조색 글자로 나온다.
@@ -102,7 +102,7 @@
       venue: "ICLR 2026"
       links:
         code: "https://github.com/junhyeok9712/PDS"
-        poster: "assets/publications/26_iclr_pds_poster.png"
+        poster: "assets/publications/26_iclr_pds_poster.pdf"
     - title: "SHED Light on Segmentation for Dense Prediction"
       official: "https://openreview.net/forum?id=gsRlLeHiiI"
       url: "https://www.arxiv.org/abs/2601.22529"
@@ -177,7 +177,7 @@
       links:
         code: "https://github.com/alinlab/s-clip"
         slide: "assets/publications/23_neurips_s-clip_slides.pdf"
-        poster: "assets/publications/23_neurips_s-clip_poster.png"
+        poster: "assets/publications/23_neurips_s-clip_poster.pdf"
     - title: "Diffusion Probabilistic Models for Structured Node Classification"
       official: "https://proceedings.neurips.cc/paper_files/paper/2023/hash/65d32185f73cbf4535449a792c63926f-Abstract-Conference.html"
       url: "https://arxiv.org/abs/2302.10506"
@@ -185,7 +185,7 @@
       venue: "NeurIPS 2023"
       links:
         code: "https://github.com/hsjang0/DPM-GSP"
-        poster: "assets/publications/23_neurips_dpm-snc_poster.png"
+        poster: "assets/publications/23_neurips_dpm-snc_poster.pdf"
         slide: "assets/publications/23_neurips_dpm-snc_slides.pdf"
     - title: "RoPAWS: Robust Semi-supervised Representation Learning from Uncurated Data"
       official: "https://openreview.net/forum?id=G1H4NSATlr"
@@ -246,7 +246,7 @@
       links:
         code: "https://github.com/jaeho-lee/layer-adaptive-sparsity"
         slide: "assets/publications/21_iclr_lamp_slides.pdf"
-        poster: "assets/publications/21_iclr_lamp_poster.png"
+        poster: "assets/publications/21_iclr_lamp_poster.pdf"
     - title: "MASKER: Masked Keyword Regularization for Reliable Text Classification"
       official: "https://ojs.aaai.org/index.php/AAAI/article/view/17601"
       url: "https://arxiv.org/abs/2012.09392"

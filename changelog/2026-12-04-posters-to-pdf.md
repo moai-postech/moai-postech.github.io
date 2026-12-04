@@ -16,3 +16,11 @@
 ## 남은 것
 
 - 예전 PNG 주소(`.../23_neurips_s-clip_poster.png` 등)는 이제 404 다. 교수가 2026-11-24 유준원에게 보낸 메일에 S-CLIP PNG 주소가 있다.
+
+## 슬라이드(같은 날 추가 요청)
+
+- 교수: 슬라이드 중 PDF 가 아닌 것도 모두 바꾸기.
+- Invited Talks 의 HTML 발표 둘을 PDF 로 바꿨다. `3_seminar/archive/261110_agent/261110_agent.pdf`(70쪽)와 `261119_aiq/261119_aiq.pdf`(22쪽)를 썼다. 사이트 HTML 이 두 덱 폴더의 HTML 과 바이트까지 같고, PDF 는 같은 시각에 HTML 에서 만든 짝이라 같은 판이다. `compress_pdf.py` 로 Multimodal Agents 7.5 → 6.7 MB, AI:Q 는 그대로(0.2 MB). `talks.yml` 링크를 `.pdf` 로 고치고 HTML 은 git 에서 지웠다.
+- 26F Data Engineering 강의 슬라이드 22개는 HTML 판마다 같은 이름의 PDF 가 이미 있어 그대로 뒀다(Schedule 이 HTML 과 PDF 를 함께 링크).
+- 규칙: 저장소 `AGENTS.md` 에 초청 발표도 PDF 만 올리고, HTML 판을 두는 곳도 PDF 가 반드시 있어야 한다고 더했다. `3_seminar/AGENTS.md` 의 "PDF(또는 자립형 HTML)" 도 PDF 만으로 고쳤다.
+- 예전 HTML 발표 주소는 이제 404 다.

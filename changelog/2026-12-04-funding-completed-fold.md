@@ -2,7 +2,7 @@
 
 작성자: Sangwoo Mo(sangwoomo) | 대상: `_data/funding.yml`, `_themes/wide/includes/sections/funding.html`, `AGENTS.md` | 도구: Claude Code
 
-> **한줄 결론: Funding 에서 종료 과제는 맨 아래 "Completed projects ↓" 를 눌러야 묶음별로 펼쳐진다.**
+> **한줄 결론: Funding 에서 종료 과제는 맨 아래 묶음 제목 꼴의 "Completed ↓" 를 눌러야 한 목록으로 펼쳐진다.**
 
 POSTECH 요구사항: 영향 없음
 
@@ -15,6 +15,11 @@ POSTECH 요구사항: 영향 없음
 - `funding.yml` 머리 주석의 "진행 중과 종료를 나누지 않는다(2026-10-21)" 를 이 결정으로 바꿈. `AGENTS.md` 의 funding.yml 줄에 한 줄.
 - 확인: 로컬 빌드 후 1280px 화면에서 접힘·펼침 확인.
 
+- 같은 날 2차(교수): 첫 반영본의 빨간 작은 링크 "Completed projects ↓" 가 Industry 묶음의 일부처럼 보이고, 펼치면 INDUSTRY·ADVISORY 소제목이 한 단계 더 생겼다. Government·Industry 와 같은 크기의 묶음 제목 "Completed" 에 회색 ↓ 를 붙이고(누르면 ↑, 마우스를 올리면 강조색), 펼치면 소제목 없이 과제 줄만 나오게 바꿨다. 스타일은 `theme.css` 의 `.funding-ended`.
+
 ## 기각한 안과 이유
+- 빨간 작은 링크 "Completed projects ↓"(첫 반영본, Earlier talks 와 같은 꼴): 위 2차 이유로 교수가 묶음 제목 꼴을 고름.
+- 제목에 건수 "Completed 2": 교수가 숫자는 필요 없다고 함.
+- 펼친 목록에 묶음 소제목(Industry, Advisory): 기관 칸으로 충분하고 위계만 늘어난다.
 - 묶음마다 따로 더보기: Advisory 처럼 종료 과제만 있는 묶음이 빈 제목으로 남고, 더보기가 여러 개 생긴다.
 - 연도로 자동 판정(끝 연도 < 올해): 2026 에 끝난 과제(LG, 부동산원)를 못 잡는다. 실제 종료는 과제진행 폴더 이동이 정본이다.

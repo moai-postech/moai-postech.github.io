@@ -21,7 +21,7 @@ _data/               콘텐츠 데이터(YAML)
   ai_study.yml       학부생 AI 스터디 페이지(teaching/ai-study/)의 학기별 일정. tools/ai_study_sync.py 가 스터디 구글시트에서 만든다(GitHub Actions `site-weekly` 가 수 21:00 KST, Actions 탭 Run workflow 로 바로). 손으로 고치지 않는다. 시트 References 의 논문 링크 우선순위: (1) Nature·Science 본지면 공식 페이지(`nature.com/articles/…`, `science.org/doi/…`) (2) arXiv 초록 페이지 (3) 공식 venue 페이지(ScienceDirect 제외) (4) Semantic Scholar 논문 페이지 (5) ScienceDirect 는 가장 마지막. `doi.org` 주소는 쓰지 않는다. Science Robotics 같은 자매지는 본지가 아니라 arXiv 를 쓴다(교수 2026-11-24. Deep Blue 는 arXiv 가 없고 공식 venue 가 ScienceDirect 라 Semantic Scholar)
   seminar.yml        Seminar > Lab Seminar 의 발표 목록. tools/seminar_sync.py 가 랩 세미나 구글시트에서 만든다. 손으로 고치지 않는다(아래 "세미나 발표 올리기")
   institutions.yml   기관 이름 → 공식 영문 사이트. Seminar 소속 글자의 링크(키는 affiliation 과 글자 그대로 같게)
-  funding.yml        Research 맨 아래 Funding(과제명은 공식 명칭 원문). 종료 과제는 `ended: true` 를 붙이면 맨 아래 "Completed projects ↓" 안으로 접히고, 누르면 묶음별로 펼쳐진다. 종료 판정은 `1_project/과제진행/done/` 으로 옮긴 과제(교수 2026-12-04)
+  funding.yml        Research 맨 아래 Funding(과제명은 공식 명칭 원문). 종료 과제는 `ended: true` 를 붙이면 맨 아래 묶음 제목 꼴의 "Completed ↓" 안으로 접히고, 누르면 소제목 없이 한 목록으로 펼쳐진다(숫자는 붙이지 않는다). 종료 판정은 `1_project/과제진행/done/` 으로 옮긴 과제(교수 2026-12-04)
 index.md 외 *.md     페이지 하나에 파일 하나(overview·publications·funding, seminar·talks, faculty·members·other-mentees, courses·study-group, contact, news). news.md 는 전체 뉴스 보관 페이지로 메뉴에 없다. 메뉴의 People, Research, Teaching, Seminar 는 하위 탭이 있다. 파일 이름(곧 주소)은 메뉴 탭 이름을 소문자·하이픈으로 쓴 것이다(Other Mentees → `other-mentees.html`, 교수 2026-11-03). front matter 에 소개글, 절 순서
 _themes/wide/        테마(현재 사용 중: 넓은 화면 전제, 12칸 격자, 전역 토큰)
 _themes/editorial/   예전 테마(한 기둥 편집형)

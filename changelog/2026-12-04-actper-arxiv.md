@@ -1,0 +1,13 @@
+# ActPer arXiv 링크
+
+- 작성자: Sangwoo Mo(sangwoomo)
+- 대상: `_data/publications.yml`, `_data/focus.yml`
+
+## 바꾼 것
+
+- Publications Preprints 의 "Rethinking Active Perception with Passive VLMs" 에 arXiv(2612.03306) 링크와 project page 를 더했다. project 주소는 arXiv 초록의 comment 에서 가져왔다.
+- Home Research Focus(Physical AI) 카드의 같은 논문에도 arXiv 링크를 걸었다. Research 의 `research.yml` 은 제목 match 로 publications 를 따르므로 따로 고치지 않았다.
+
+## 검사
+
+- 읽은 규칙: `AGENTS.md`(publications.yml, focus.yml 링크 규칙). push 전 훅(빌드, changelog 검사).

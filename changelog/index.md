@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 | [ActPer arXiv 링크](2026-12-04-actper-arxiv.md) | Sangwoo Mo(sangwoomo) | Publications, Home | Rethinking Active Perception 에 arXiv 2612.03306 과 project page 링크 |
 | 2026-12-04 | [Funding 종료 과제 접기](2026-12-04-funding-completed-fold.md) | Sangwoo Mo(sangwoomo) | Funding | 종료 과제(LG, 부동산원)는 묶음마다 목록 아래 Completed ↓ 를 눌러야 펼쳐짐 |
 | 2026-12-03 | [ai-study-sync](2026-12-03-ai-study-sync.md) | GitHub Actions(ai-study-sync) | AI Study | 스터디 시트에서 자동 동기화 |
 | 2026-12-03 | [서현우 세미나 자료](2026-12-03-seo-seminar-slides.md) | moai(sangwoomo) | Seminar | Drive 수정본으로 12/2 발표자료 교체 |

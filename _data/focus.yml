@@ -29,6 +29,7 @@
       url: "https://arxiv.org/abs/2608.23478"
     - venue: "arXiv'26"
       title: "Rethinking Active Perception with Passive VLMs"
+      url: "https://arxiv.org/abs/2612.03306"
 - name: "Manufacturing AI"
   hint: "Impact"
   icon: manufacturing

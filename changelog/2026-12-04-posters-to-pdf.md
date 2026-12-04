@@ -17,10 +17,9 @@
 
 - 예전 PNG 주소(`.../23_neurips_s-clip_poster.png` 등)는 이제 404 다. 교수가 2026-11-24 유준원에게 보낸 메일에 S-CLIP PNG 주소가 있다.
 
-## 슬라이드(같은 날 추가 요청)
+## 정정(같은 날): 형식 순서는 HTML > PDF > 그림
 
-- 교수: 슬라이드 중 PDF 가 아닌 것도 모두 바꾸기.
-- Invited Talks 의 HTML 발표 둘을 PDF 로 바꿨다. `3_seminar/archive/261110_agent/261110_agent.pdf`(70쪽)와 `261119_aiq/261119_aiq.pdf`(22쪽)를 썼다. 사이트 HTML 이 두 덱 폴더의 HTML 과 바이트까지 같고, PDF 는 같은 시각에 HTML 에서 만든 짝이라 같은 판이다. `compress_pdf.py` 로 Multimodal Agents 7.5 → 6.7 MB, AI:Q 는 그대로(0.2 MB). `talks.yml` 링크를 `.pdf` 로 고치고 HTML 은 git 에서 지웠다.
-- 26F Data Engineering 강의 슬라이드 22개는 HTML 판마다 같은 이름의 PDF 가 이미 있어 그대로 뒀다(Schedule 이 HTML 과 PDF 를 함께 링크).
-- 규칙: 저장소 `AGENTS.md` 에 초청 발표도 PDF 만 올리고, HTML 판을 두는 곳도 PDF 가 반드시 있어야 한다고 더했다. `3_seminar/AGENTS.md` 의 "PDF(또는 자립형 HTML)" 도 PDF 만으로 고쳤다.
-- 예전 HTML 발표 주소는 이제 404 다.
+- 교수: "HTML 은 HTML 대로 둬. PNG·JPG 대신 PDF 로 하라는 것. HTML > PDF > PNG 순."
+- 처음에 "무조건 PDF" 로 읽고 Invited Talks 의 HTML 발표 둘(AI:Q, Multimodal Agents)을 PDF 로 바꿨던 커밋(`23e07ee`)을 되돌렸다. HTML 과 링크가 원래대로이고, 그때 넣은 PDF 사본은 지웠다.
+- 규칙 문구를 "올리는 자료 파일의 형식은 HTML > PDF > 그림 순, 그림 파일은 PDF 로 바꿔 넣는다" 로 고쳤다(저장소 `AGENTS.md`, `publications.yml` 머리 주석). PNG 포스터 넷의 PDF 변환은 이 순서에 맞아 그대로 둔다.
+- 기각: "HTML 판이 있어도 같은 이름의 PDF 가 반드시 있어야 한다"는 문구(교수가 말하지 않은 것을 넣었던 것이라 뺐다).

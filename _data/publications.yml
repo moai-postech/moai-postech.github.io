@@ -2,7 +2,7 @@
 # authors: 쉼표로 구분. 이름 뒤 * 는 equal contribution, † 는 equal advising.
 # official 은 학회·저널 공식 페이지(제목 링크, 없으면 제목에 링크 없음). 워크숍은 그 워크숍의 홈페이지(교수 2026-12-03). url 은 arXiv(arXiv 링크).
 # links 에는 그 밖의 자료를 둔다. 화면에는 arXiv, project, slide, poster, code 순서로 나온다. project·slide·poster 가 모두 있으면 slide 는 빼고 보인다(교수 2026-11-09).
-# poster·slide 는 Drive 링크가 아니라 이 저장소의 PDF 사본(assets/publications/{연도}_{학회}_{약칭}_{poster|slides}.pdf)을 가리킨다. 그림으로 받아도 PDF 로 바꿔 넣는다(교수 2026-12-04).
+# poster·slide 는 Drive 링크가 아니라 이 저장소의 PDF 사본(assets/publications/{연도}_{학회}_{약칭}_{poster|slides}.pdf)을 가리킨다. 그림(PNG·JPG)으로 받으면 PDF 로 바꿔 넣는다. 형식 순서는 HTML > PDF > 그림(교수 2026-12-04).
 # 2026-11-09 까지 받은 사본의 원본은 교수 Drive 의 옛 public/ 폴더였다(짝은 tools/drive_sources.json). 그 폴더는 2026-11-13 정리로 휴지통에 갔다.
 # 새 poster 는 학생이 Slack·메일로 보낸 최종본(또는 학회 virtual 페이지의 PosterPDFs)을 받아 바로 이 사본으로 둔다. Drive 에 따로 올리지 않는다(공개 결과는 홈페이지 한 곳, My Files AGENTS.md).
 # venue 뒤 괄호: 트랙 (application), (industry), (findings) 는 venue 배지 안에, 발표 형식 (oral), (spotlight), (highlight) 는 배지 옆 강조색 글자로 나온다.

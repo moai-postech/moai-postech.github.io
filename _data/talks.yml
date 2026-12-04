@@ -9,11 +9,11 @@
 - year: "2026"
   talks:
     - title: "Do We Need Professors in the Age of AI?"
-      url: "assets/talks/2026-do-we-need-professors-in-the-age-of-ai.pdf"
+      url: "assets/talks/2026-do-we-need-professors-in-the-age-of-ai.html"
       kind: education
       venues: [{name: "POSTECH AI:Q", url: "https://helpreg.kr/aiq2026/"}]
     - title: "Multimodal Agents that Reason and Remember"
-      url: "assets/talks/2026-multimodal-agents-that-reason-and-remember.pdf"
+      url: "assets/talks/2026-multimodal-agents-that-reason-and-remember.html"
       venues: ["KAIST", "Korea Univ."]
     - title: "Towards Personalized Household Robots"
       url: "assets/talks/2026-towards-personalized-household-robots.pdf"

@@ -309,13 +309,11 @@ a.mentee-name:hover { color: var(--accent); }
 .funding strong { font-weight: var(--weight-emphasis); }
 .funding time { white-space: nowrap; color: var(--muted); font-size: var(--text-meta); font-variant-numeric: tabular-nums; }
 .funding abbr { text-decoration: none; cursor: inherit; }  /* the full agency name shows on hover; no dotted underline, the site uses none. cursor inherits the link pointer, not the help "?" (교수 2026-11-17) */
-.funding-ended summary { display: flex; align-items: baseline; gap: var(--space-2); cursor: pointer; list-style: none; }  /* completed projects fold under a fourth group heading "Completed ↓": same size as Government/Industry, the arrow muted; no count (교수 2026-12-04) */
+.funding-ended summary { display: inline-flex; align-items: baseline; gap: var(--space-2); padding: var(--row-gap) 0; cursor: pointer; list-style: none; color: var(--muted); font-size: var(--text-meta); }  /* each group's completed projects fold under a muted "Completed ↓" row right below its ongoing list (교수 2026-12-04: one per group, not one at the page end; no count) */
 .funding-ended summary::-webkit-details-marker { display: none; }
-.funding-ended summary::after { color: var(--muted); font-size: var(--text-meta); font-weight: var(--weight-regular); }
 .funding-ended summary::after { content: "↓"; }
 .funding-ended[open] summary::after { content: "↑"; }
-.funding-ended:not([open]) summary.group-heading { margin-bottom: 0; }
-.funding-ended summary:hover, .funding-ended summary:hover::after { color: var(--accent); }
+.funding-ended summary:hover { color: var(--accent); }
 
 /* Research: three area cards across, then each area as rows (topic, summary and papers under it) */
 .research-overview .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); }

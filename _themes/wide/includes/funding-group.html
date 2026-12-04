@@ -1,0 +1,7 @@
+{% comment %}한 묶음: 진행 중 과제 목록, 그 아래 종료 과제를 접은 "Completed ↓"{% endcomment %}
+{% assign live = include.projects | where_exp: "f", "f.ended != true" %}{% assign done = include.projects | where: "ended", true %}
+    {% if live.size > 0 %}{% include funding-list.html projects=live %}{% endif %}
+    {% if done.size > 0 %}<details class="funding-ended">
+      <summary>Completed</summary>
+      {% include funding-list.html projects=done %}
+    </details>{% endif %}

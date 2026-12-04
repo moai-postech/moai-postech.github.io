@@ -18,6 +18,7 @@ POSTECH 요구사항: 영향 없음
 - 같은 날 2차(교수): 첫 반영본의 빨간 작은 링크 "Completed projects ↓" 가 Industry 묶음의 일부처럼 보이고, 펼치면 INDUSTRY·ADVISORY 소제목이 한 단계 더 생겼다. Government·Industry 와 같은 크기의 묶음 제목 "Completed" 에 회색 ↓ 를 붙이고(누르면 ↑, 마우스를 올리면 강조색), 펼치면 소제목 없이 과제 줄만 나오게 바꿨다. 스타일은 `theme.css` 의 `.funding-ended`.
 
 - 같은 날 3차(교수): 교수의 뜻은 묶음마다 Completed 를 두는 것이었다. 페이지 끝 한 곳 대신 각 묶음 목록 바로 아래 회색 작은 "Completed ↓"(본문 메타 크기, 마우스를 올리면 강조색)를 두고, 그 묶음의 종료 과제만 펼친다. 종료 과제만 있는 Advisory 는 제목 아래 "Completed ↓" 만 남는다. 묶음 한 개 그리기는 `includes/funding-group.html`. 2차의 묶음 제목 꼴 "Completed" 와 페이지 끝 모음은 뺐다.
+- 같은 날 4차(디자인 비평 후 교수 승인): 진행 중 마지막 줄과 4px 로 붙어 그 줄의 설명처럼 읽혀, 목록 뒤의 Completed 위에 12px(`--space-3`)를 둔다(종료 과제만 있는 Advisory 는 제목 간격 그대로). 휴대폰(680px 이하)에서는 보이지 않는 `::before` 로 누르는 영역을 30px → 44px 로 키운다(Publications 링크와 같은 방식). 확인: 1280px·375px 렌더.
 
 ## 기각한 안과 이유
 - 페이지 끝 하나의 "Completed ↓" 묶음(2차): 교수는 묶음마다 두려 했다.

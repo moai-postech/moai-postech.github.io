@@ -314,6 +314,8 @@ a.mentee-name:hover { color: var(--accent); }
 .funding-ended summary::after { content: "↓"; }
 .funding-ended[open] summary::after { content: "↑"; }
 .funding-ended summary:hover { color: var(--accent); }
+.funding + .funding-ended { margin-top: var(--space-3); }  /* set apart from the last ongoing row (row gap 4px) so it reads as the group's fold, not a caption of that row; a group with only completed projects (Advisory) keeps the heading's own gap (2026-12-04 design review) */
+@media (max-width: 680px) { .funding-ended summary { position: relative; } .funding-ended summary::before { content: ""; position: absolute; inset: -7px -4px; } }  /* phones: 30px row → 44px touch target, the text stays where it was (same as .pub-links) */
 
 /* Research: three area cards across, then each area as rows (topic, summary and papers under it) */
 .research-overview .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); }

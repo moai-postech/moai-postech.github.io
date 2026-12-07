@@ -335,6 +335,8 @@ project:
       text: "Appropriateness and technical quality of the approach"
     - name: "Results"
       text: "Quality of the results and evidence supporting the conclusions"
+    - name: "Presentation"
+      text: "Clarity and delivery of the presentation"
     - name: "Teamwork"
       individual: true
       text: "Contribution to technical work, collaboration and shared responsibilities"

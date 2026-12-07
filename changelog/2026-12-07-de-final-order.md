@@ -20,3 +20,7 @@ POSTECH 요구사항: 영향 없음
 
 ## 남은 것
 - 기말 발표 슬라이드를 받으면 `final.slides` 를 채운다.
+
+## 추가: 평가 기준에 Presentation (같은 날, 교수 결정)
+- 기말 팀 평가를 Problem, Method, Results, Presentation 4개(각 10점)로 정했다. PLMS 246038 에 Results 를 더했고, 사이트 `project.criteria` 에 Presentation("Clarity and delivery of the presentation")을 Results 다음에 넣었다.
+- 기각: Presentation 을 빼고 Results 로 바꾸는 3개안. 학생은 발표만 보고 매기므로 전달력을 따로 받아야 Results 점수에 섞이지 않고, Proposal 과도 이어진다.

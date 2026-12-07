@@ -5,7 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
-| 2026-12-07 | [26F 기말 발표 순서](2026-12-07-de-final-order.md) | Sangwoo Mo(sangwoomo) | 26F Data Engineering 프로젝트 | 17팀 무작위 배정(12/15 8팀, 12/17 9팀), Final 열에 날짜·순서 |
+| 2026-12-07 | [26F 기말 발표 순서](2026-12-07-de-final-order.md) | Sangwoo Mo(sangwoomo) | 26F Data Engineering 프로젝트 | 17팀 무작위 배정(12/15 8팀, 12/17 9팀), Final 열에 날짜·순서, 평가 기준에 Presentation 추가 |
 | 2026-12-04 | [포스터 PDF 통일](2026-12-04-posters-to-pdf.md) | Sangwoo Mo(sangwoomo) | Publications, `AGENTS.md` | PNG 포스터 넷(LAMP, DPM-SNC, S-CLIP, PDS)을 PDF 로, 자료 형식은 HTML > PDF > 그림 규칙(HTML 발표는 그대로) |
 | 2026-12-04 | [26F 수상 제목](2026-12-04-de-highlight-award-title.md) | Sangwoo Mo(sangwoomo) | 26F Data Engineering 프로젝트 | Highlights 제목을 순위(5th Place)에서 상 이름(Commissioner's Award)으로, 기관은 Korea Coast Guard |
 | 2026-12-04 | [NeurIPS 포스터](2026-12-04-neurips-posters.md) | Sangwoo Mo(sangwoomo) | Publications | StayFair(Slack 최종본)·ToMA(메일 v3) poster 사본 추가, Drive public/ 옛 안내 정리 |

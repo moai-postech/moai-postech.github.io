@@ -416,7 +416,7 @@ project:
         order: 1
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team06.pdf"
       final:
-        date: "2026-12-17"
+        date: "2026-12-15"
         order: 9
     - n: 7
       title: "Multi-Agent LLM System for Port Data Analytics"

@@ -21,3 +21,9 @@
 
 ## 남은 것
 - 시상식(기말 발표 뒤) 사진이나 기사가 나오면 팀 8 `photo`·`url` 을 바꾼다. 부총리상의 부처(영문명)는 확인하지 못해 `Deputy Prime Minister's Award` 로 썼다.
+
+## 후속: 1등 상 이름을 제목 괄호로
+- 교수: 부총리상도 제목 괄호 안에.
+- 26F 팀 8 `1st Place (Deputy Prime Minister's Award), 2026 Data+AI Innovation Challenge`, 25F 팀 2 `1st Place (Minister's Award), 4th Retail Data Festa`. 둘째 줄과 겹치지 않게 두 카드의 `when` 을 뺐다. 25F 는 같은 1등 카드라 함께 맞췄다.
+- 5th Place 카드는 순위 제목, 둘째 줄 상 이름 그대로.
+- COURSE.md 와 두 yml 주석의 규칙을 같은 내용으로 고쳤다.

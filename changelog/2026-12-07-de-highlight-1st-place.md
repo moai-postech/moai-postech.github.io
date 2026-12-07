@@ -53,3 +53,10 @@
 
 ## 후속: 참가 규모는 본문에만
 - 교수: `5th of 1,099 ...` 는 다른 카드와 통일감이 없고 참가자 수를 제목에 넣으니 어색하다. → `5th Place with a Highway Icing Risk Map`. 1,099명은 설명 문장에 이미 있다. COURSE.md 에 "참가 규모는 제목에 넣지 않는다"를 적었다.
+
+## 후속: `순위, 대회명` / 상 이름 / 본문 구조로 확정, 26S 도 함께
+- 교수: `1st Place, 대회명` 이 낫다. 무엇을 만들었는지는 본문으로 충분하다. 구조는 `[1st Place, Retail Data Festa](기사)` / 작은 회색 `Minister's Award` / 본문. 링크는 제목 전체에.
+- 25F `1st Place, Retail Data Festa` / `Minister's Award`, 26F `1st Place, Data+AI Innovation Challenge` / `Deputy Prime Minister's Award`, `5th Place, DATA·AI Analysis Competition` / `Korea Coast Guard Commissioner's Award`.
+- 과목 통일 규칙에 따라 26S 도 바꿨다: `Rank 1, Kaggle VSB Power Line Fault Detection` / `Private leaderboard, late submission`. 상이 아니고 마감 뒤 제출이라 `1st Place` 로 쓰지 않았다.
+- 템플릿은 이미 링크를 제목 전체에 걸어 바꿀 것 없음.
+- 기각: 순위 + 무엇으로(`1st Place with ...`, 앞 단계). 교수가 대회명 쪽을 택함.

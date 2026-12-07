@@ -293,10 +293,10 @@ project:
       name: "Proposal"
     - id: "final"
       name: "Final"
-  # Highlights: 프로젝트로 받은 상 같은 성과. 여러 개를 넣을 수 있다. 26S 처럼 title 은 순위로 시작해 무엇으로 받았는지 한 줄로, when 은 `대회명 · 상 이름`(연도·회차 없이)이다(교수 2026-12-07). 사진·원 기사 링크·영문 설명, 개인 이름 대신 팀 번호(교수 2026-10-30). 사진은 project/highlights/ 에 둔다.
+  # Highlights: 프로젝트로 받은 상 같은 성과. 여러 개를 넣을 수 있다. title 은 `순위, 대회명`(연도·회차 없이), when(아래 작은 회색 글씨)은 상 이름, 무엇을 했는지는 text 에만 둔다. 세 과목(25F·26F·26S) 양식을 함께 맞춘다(교수 2026-12-07). 사진·원 기사 링크·영문 설명, 개인 이름 대신 팀 번호(교수 2026-10-30). 사진은 project/highlights/ 에 둔다.
   highlights:
-    - title: "1st Place with a Generative AI Food Safety Service"
-      when: "Retail Data Festa · Minister's Award"
+    - title: "1st Place, Retail Data Festa"
+      when: "Minister's Award"
       photo: "teaching/25f-data-engineering/project/highlights/2025-retail-data-festa.jpg"
       photo_alt: "Team 2 on stage with the Grand Prize at the Retail Data Festa"
       url: "https://www.news1.kr/industry/electronics/5974547"

@@ -343,10 +343,10 @@ project:
   rounds:
     - id: "final"
       name: "Final"
-  # Highlights: 프로젝트로 낸 성과. 여러 개를 넣을 수 있다. 개인 이름 대신 팀 번호로 쓴다(교수 2026-10-30).
+  # Highlights: 프로젝트로 낸 성과. 여러 개를 넣을 수 있다. 개인 이름 대신 팀 번호로 쓴다(교수 2026-10-30). title 은 `순위, 대회명`(연도·회차 없이), when(아래 작은 회색 글씨)은 상 이름, 무엇을 했는지는 text 에만 둔다. 세 과목(25F·26F·26S) 양식을 함께 맞춘다(교수 2026-12-07). 상이 아닌 리더보드 순위라 `Rank 1` 로 쓰고 when 에 그 성격을 적는다.
   highlights:
-    - title: "Rank 1 on Kaggle with an Autonomous Research Agent"
-      when: "VSB Power Line Fault Detection (Kaggle)"
+    - title: "Rank 1, Kaggle VSB Power Line Fault Detection"
+      when: "Private leaderboard, late submission"
       photo: "teaching/26s-programming-for-data-science/project/highlights/2026-kaggle-score-progression.svg"
       photo_alt: "Team 1's private leaderboard score over six phases of agent trials, from 0.6537 with a BiLSTM baseline to 0.7202 and rank 1"
       text: "Team 1 built an AI agent that plans, trains and evaluates models on its own and learns from each trial. In 48 hours its six phases of trials raised the private score from 0.6537 to 0.7202, rank 1 among 1,446 teams on the Kaggle leaderboard (late submission)."

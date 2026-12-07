@@ -345,15 +345,15 @@ project:
       name: "Proposal"
     - id: "final"
       name: "Final"
-  # Highlights: 26S 처럼 title 은 순위로 시작해 무엇으로 받았는지 한 줄로, when(아래 작은 회색 글씨)은 `대회명 · 상 이름`(연도·회차 없이)이다. 여러 개면 팀 번호순이 아니라 임팩트순(높은 순위가 위)으로 둔다(교수 2026-12-07). 기사가 나오면 url 을, 시상 사진이 오면 photo 를 바꾼다.
+  # Highlights: title 은 `순위, 대회명`(연도·회차 없이), when(아래 작은 회색 글씨)은 상 이름, 무엇을 했는지는 text 에만 둔다. 세 과목(25F·26F·26S) 양식을 함께 맞춘다(교수 2026-12-07). 여러 개면 팀 번호순이 아니라 임팩트순(높은 순위가 위)으로 둔다(교수 2026-12-07). 기사가 나오면 url 을, 시상 사진이 오면 photo 를 바꾼다.
   highlights:
-    - title: "1st Place with an AI Monitor for Recalled Products Sold Online"
-      when: "Data+AI Innovation Challenge · Deputy Prime Minister's Award"
+    - title: "1st Place, Data+AI Innovation Challenge"
+      when: "Deputy Prime Minister's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-innovation-challenge.jpg"
       photo_alt: "Team 8's RecallLink dashboard mockup matching a recalled product to a live listing, from their proposal slides"
       text: "Team 8 turned their project, RecallLink, into a proposal that uses text and image AI matching to find products recalled overseas but still sold in Korean online stores. It took first place in the Data Recipe Proposal track."
-    - title: "5th Place with a Highway Icing Risk Map"
-      when: "DATA·AI Analysis Competition · Korea Coast Guard Commissioner's Award"
+    - title: "5th Place, DATA·AI Analysis Competition"
+      when: "Korea Coast Guard Commissioner's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-competition.jpg"
       photo_alt: "Team 1's icing risk map of the Jeonbuk expressways, from their final competition slides"
       text: "Team 1 took their project, an AI-based highway icing risk map, to a national data analysis competition hosted by KISTI. Their model estimates road ice every 100 m along the Jeonbuk expressways, including stretches with no road sensor. They placed 5th out of 1,099 participants."

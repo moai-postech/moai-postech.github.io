@@ -27,3 +27,9 @@
 - 26F 팀 8 `1st Place (Deputy Prime Minister's Award), 2026 Data+AI Innovation Challenge`, 25F 팀 2 `1st Place (Minister's Award), 4th Retail Data Festa`. 둘째 줄과 겹치지 않게 두 카드의 `when` 을 뺐다. 25F 는 같은 1등 카드라 함께 맞췄다.
 - 5th Place 카드는 순위 제목, 둘째 줄 상 이름 그대로.
 - COURSE.md 와 두 yml 주석의 규칙을 같은 내용으로 고쳤다.
+
+## 후속: 문구·대표사진 검토
+- 교수: 내용과 대표사진이 지금 최선인지 검토. 일단 이대로 두고 공식 기사가 나오면 링크를 걸고 사진을 바꾼다.
+- 사진: 카드에서 사진이 폭의 2/5 라 슬라이드 통째로는 제목·쪽번호만 보이고 그림이 작았다. 팀 8은 Proposal 21쪽의 대시보드 목업만, 팀 1은 최종 자료 17쪽의 결빙 위험 지도 화면만 잘라 1600x900 흰 바탕에 다시 구웠다(팀 1 라디오 앱 화면은 뺐다). alt 도 맞췄다.
+- 문구: 팀 8 설명의 `grand prize` 를 제목과 같은 `first place` 로, 대회 용어 `data recipe` 를 `proposal` 로 바꿨다. 25F 문장 꼴과 맞춘 것이다.
+- 25F 카드는 시상 사진과 기사 링크가 있어 그대로 둔다.

@@ -351,12 +351,12 @@ project:
       when: "Deputy Prime Minister's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-innovation-challenge.jpg"
       photo_alt: "Team 8's RecallLink dashboard mockup matching a recalled product to a live listing, from their proposal slides"
-      text: "Products recalled abroad can still turn up in Korean online stores. Team 8 grew their course project, RecallLink, into an AI that matches product text and images to flag these listings for safety agencies. It took first place in the Data Recipe Proposal track."
+      text: "Products recalled abroad can still turn up in Korean online stores. Team 8 grew their course project, RecallLink, into an AI that matches product text and images to flag these listings for safety agencies. It competed in the Data Recipe Proposal track."
     - title: "5th Place, DATA·AI Analysis Competition"
       when: "Korea Coast Guard Commissioner's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-competition.jpg"
       photo_alt: "Team 1's icing risk map of the Jeonbuk expressways, from their final competition slides"
-      text: "Team 1 grew their course project into an AI map that estimates road ice every 100 m along the Jeonbuk expressways, even on stretches with no road sensor. Among 1,099 participants in a national competition hosted by KISTI, it placed 5th."
+      text: "Team 1 grew their course project into an AI map that estimates road ice every 100 m along the Jeonbuk expressways, even on stretches with no road sensor. It competed among 1,099 participants in a national competition hosted by KISTI."
   teams:
     - n: 1
       title: "AI-based highway icing risk map integrating weather and road conditions"

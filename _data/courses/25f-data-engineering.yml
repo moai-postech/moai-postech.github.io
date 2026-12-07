@@ -300,7 +300,7 @@ project:
       photo: "teaching/25f-data-engineering/project/highlights/2025-retail-data-festa.jpg"
       photo_alt: "Team 2 on stage with the Grand Prize at the Retail Data Festa"
       url: "https://www.news1.kr/industry/electronics/5974547"
-      text: "Team 2 grew their course project, a personalized recall alert, into a one-stop food safety service powered by generative AI. It beat 224 other teams to take first place in the Generative AI Solution track."
+      text: "Team 2 grew their course project, a personalized recall alert, into a one-stop food safety service powered by generative AI. It competed in the Generative AI Solution track, which drew 225 teams."
   teams:
     - n: 1
       title: "개인 맞춤 논문 요약 메일링"

@@ -293,11 +293,12 @@ project:
       name: "Proposal"
     - id: "final"
       name: "Final"
-  # Highlights: 프로젝트로 받은 상 같은 성과. 여러 개를 넣을 수 있다. 1등은 `1st Place (상 이름), 대회명` 으로 쓰고 when 을 두지 않는다. 그 밖의 순위는 title 이 순위와 대회명, when 이 상 이름이다(교수 2026-12-07). 사진·원 기사 링크·영문 설명, 개인 이름 대신 팀 번호(교수 2026-10-30). 사진은 project/highlights/ 에 둔다.
+  # Highlights: 프로젝트로 받은 상 같은 성과. 여러 개를 넣을 수 있다. title 은 순위와 대회명(연도·회차 없이), when 은 상 이름이다(교수 2026-12-07). 사진·원 기사 링크·영문 설명, 개인 이름 대신 팀 번호(교수 2026-10-30). 사진은 project/highlights/ 에 둔다.
   highlights:
-    - title: "1st Place (Minister's Award), 4th Retail Data Festa"
+    - title: "1st Place, Retail Data Festa"
+      when: "Minister's Award"
       photo: "teaching/25f-data-engineering/project/highlights/2025-retail-data-festa.jpg"
-      photo_alt: "Team 2 on stage with the Grand Prize at the 4th Retail Data Festa"
+      photo_alt: "Team 2 on stage with the Grand Prize at the Retail Data Festa"
       url: "https://www.news1.kr/industry/electronics/5974547"
       text: "Team 2 turned their project, a personalized recall alert service, into a one-stop food safety solution built with generative AI. It won first place in the Generative AI Solution track out of 225 teams."
   teams:

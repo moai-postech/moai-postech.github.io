@@ -106,7 +106,7 @@ Schedule 의 자료 열도 모든 강의가 같은 규칙을 따른다(교수 20
 
 - Project 페이지 맨 아래 `Highlights` 는 프로젝트로 낸 성과(수상, 리더보드 등)를 카드로 보인다(교수 2026-10-30). 카드마다 사진과 영문 설명을 둔다. 링크는 공식 언론사 기사가 있을 때만 그 원 기사로 건다(학과 홈페이지 소식, SNS 글은 걸지 않는다). 기사가 한글이어도 나머지는 영어로 쓴다.
 - 개인을 강조하지 않는다. 팀원 이름 대신 `Team 2 won ...` 처럼 팀 번호로 쓴다.
-- `title` 은 순위와 대회명이다(`1st Place, Retail Data Festa`). 대상·장관상 같은 이름 대신 `1st Place` 로 쓰고, 대회의 연도·회차는 넣지 않는다(`4th` 가 순위로 읽힌다). 상 이름은 제목 괄호에 넣지 않고 `when`(아래 작은 회색 글씨)에 둔다(`Minister's Award`)(교수 2026-12-07).
+- 26S 카드(`Rank 1 on Kaggle with an Autonomous Research Agent`)가 기준이다. `title` 은 순위로 시작해 무엇으로 받았는지를 한 줄로 쓴다(`1st Place with a Generative AI Food Safety Service`). 대상·장관상 같은 이름 대신 `1st Place` 로 쓴다. `when`(아래 작은 회색 글씨)은 `대회명 · 상 이름` 이고(`Retail Data Festa · Minister's Award`), 대회의 연도·회차는 넣지 않으며(`4th` 가 순위로 읽힌다) 상 이름을 제목 괄호에 넣지 않는다(교수 2026-12-07).
 - 사진은 기사에 나온 학생들의 시상 사진이 가장 좋다. 없으면 팀 발표 자료의 핵심 그림만 잘라 넣고, 기사가 나오면 `url` 과 함께 바꾼다(교수 2026-12-07).
 - 여러 개면 팀 번호순이 아니라 임팩트순으로 둔다. 순위가 높은 것이 위다(교수 2026-12-07).
 - 데이터는 `project.highlights[]` 의 `title`, `when`, `photo`, `photo_alt`, `url`, `text`. 사진은 `teaching/<id>/project/highlights/` 에 둔다.

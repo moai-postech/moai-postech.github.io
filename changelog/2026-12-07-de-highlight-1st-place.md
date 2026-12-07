@@ -39,3 +39,11 @@
 - 세 카드 모두 `순위, 대회명` / `when: 상 이름` 꼴로 되돌렸다. 회차(`4th`)와 함께 연도(`2026`)도 뺐다. 과목 페이지가 이미 학기별이라 연도는 정보가 없고, 세 카드 꼴을 맞추려는 것이다.
 - 사진은 나중에 기사에 나온 학생 시상 사진으로 바꾸는 것이 최선이라는 교수 판단을 COURSE.md 에 적었다.
 - 기각: 1등 상 이름을 제목 괄호에(이 회차 앞 단계, 교수가 되돌림).
+
+## 후속: 26S 카드 꼴로 맞춤
+- 교수: 26S(AX) 강의 Project 의 Highlights 가 예쁘다.
+- 26S 카드는 제목이 "무엇으로 몇 등"(`Rank 1 on Kaggle with an Autonomous Research Agent`), 회색 줄이 대회명이다. 같은 꼴로 세 카드를 바꿨다.
+  - 25F `1st Place with a Generative AI Food Safety Service` / `Retail Data Festa · Minister's Award`
+  - 26F 팀 8 `1st Place with an AI Monitor for Recalled Products Sold Online` / `Data+AI Innovation Challenge · Deputy Prime Minister's Award`
+  - 26F 팀 1 `5th of 1,099 with a Highway Icing Risk Map` / `DATA·AI Analysis Competition · Korea Coast Guard Commissioner's Award`
+- 대회명이 제목에서 빠져 회차가 순위처럼 읽히는 문제도 함께 사라진다.

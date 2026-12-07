@@ -1,0 +1,23 @@
+# 2026-12-07 Data Engineering Highlights 를 순위 제목으로, 26F 팀 8 대상 추가
+작성자: Sangwoo Mo(sangwoomo) | 대상: `_data/courses/25f-data-engineering.yml`, `_data/courses/26f-data-engineering.yml`, `teaching/26f-data-engineering/project/highlights/`, `_themes/wide/includes/course/COURSE.md` | 도구: Claude Code
+
+> **한줄 결론: Highlights 제목을 순위(1st/5th Place)로, 둘째 줄을 상 이름으로 통일하고, 26F 팀 8의 데이터+AI 혁신 챌린지 대상(부총리상)을 맨 위에 넣었다.**
+
+## 요청
+- 교수: 장관상처럼 적은 것은 `1st` 로 바꾸는 게 직관적이다. 1st place 를 메인, 부총리상은 괄호처럼 곁에. 5등도 5등을 메인으로, 누가 줬는지는 서브로.
+- 교수: 오늘 온 메일의 올해 1등도 추가하고 위로 올린다. 여러 개면 팀 번호순이 아니라 임팩트순.
+
+## 반영
+- 25F: `Grand Prize, 4th Retail Data Festa` → `1st Place, 4th Retail Data Festa`, when `Minister's Award` 유지.
+- 26F: 팀 8 카드 추가(title `1st Place, 2026 Data+AI Innovation Challenge`, when `Deputy Prime Minister's Award`). 팀 1 카드는 `5th Place, 2026 DATA·AI Analysis Competition` / `Korea Coast Guard Commissioner's Award` 로 되돌리고 팀 8 아래로.
+- 근거: 박규진 메일(2026-12-07, 8팀 박규진·박준희·엄희선·이승아·이신영, 본선 결과 대상(부총리상)). 첨부 수상작 안내 그림에서 부문(데이터레시피 제안 부문)과 작품명 RecallLink 확인. 팀원 5명과 제목이 yml 팀 8과 같다. 원본은 `2_lecture/26F_IMEN891K_DataEngineering/메일/261207_박규진_데이터AI챌린지/`.
+- 사진: 시상 사진이 없어 팀 8 Proposal 21쪽(모니터링 대시보드 목업)을 1600x900 jpg 로 구웠다(팀 1과 같은 방식).
+- 규칙: COURSE.md Highlights 절과 두 yml 주석에 "title 은 순위, when 은 상 이름", "임팩트순" 을 적었다.
+
+## 기각한 안과 이유
+- 2026-12-04 의 "상 이름을 제목에"(`Commissioner's Award, ...`): 교수가 순위를 메인으로 바꿈.
+- 팀 번호순 배치: 교수가 임팩트순(높은 순위 위)으로 바꿈.
+- 수상작 안내 그림을 사진으로 쓰기: 다른 수상팀 이름이 함께 있어 쓰지 않음.
+
+## 남은 것
+- 시상식(기말 발표 뒤) 사진이나 기사가 나오면 팀 8 `photo`·`url` 을 바꾼다. 부총리상의 부처(영문명)는 확인하지 못해 `Deputy Prime Minister's Award` 로 썼다.

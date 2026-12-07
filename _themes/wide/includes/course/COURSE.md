@@ -106,4 +106,6 @@ Schedule 의 자료 열도 모든 강의가 같은 규칙을 따른다(교수 20
 
 - Project 페이지 맨 아래 `Highlights` 는 프로젝트로 낸 성과(수상, 리더보드 등)를 카드로 보인다(교수 2026-10-30). 카드마다 사진과 영문 설명을 둔다. 링크는 공식 언론사 기사가 있을 때만 그 원 기사로 건다(학과 홈페이지 소식, SNS 글은 걸지 않는다). 기사가 한글이어도 나머지는 영어로 쓴다.
 - 개인을 강조하지 않는다. 팀원 이름 대신 `Team 2 won ...` 처럼 팀 번호로 쓴다.
+- `title` 은 순위와 대회명(`1st Place, 4th Retail Data Festa`), `when` 은 받은 상 이름으로 누가 줬는지를 보인다(`Minister's Award`). 대상·장관상을 제목에 쓰지 않고 `1st Place` 로 쓴다(교수 2026-12-07).
+- 여러 개면 팀 번호순이 아니라 임팩트순으로 둔다. 순위가 높은 것이 위다(교수 2026-12-07).
 - 데이터는 `project.highlights[]` 의 `title`, `when`, `photo`, `photo_alt`, `url`, `text`. 사진은 `teaching/<id>/project/highlights/` 에 둔다.

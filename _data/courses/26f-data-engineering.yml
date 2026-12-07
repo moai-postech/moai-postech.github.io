@@ -345,10 +345,15 @@ project:
       name: "Proposal"
     - id: "final"
       name: "Final"
-  # Highlights: 25F 와 같은 꼴(상 이름 title, 수여 기관 when, 팀 번호로 쓴 영문 설명). title 은 순위(5th Place)가 아니라 받은 상 이름으로 쓰고, 순위는 설명에 둔다(교수 2026-12-04). 기사가 나오면 url 을, 시상 사진이 오면 photo 를 바꾼다.
+  # Highlights: title 은 순위(1st Place, 5th Place)와 대회명, when 은 받은 상 이름(누가 줬는지)이다. 여러 개면 팀 번호순이 아니라 임팩트순(높은 순위가 위)으로 둔다(교수 2026-12-07). 기사가 나오면 url 을, 시상 사진이 오면 photo 를 바꾼다.
   highlights:
-    - title: "Commissioner's Award, 2026 DATA·AI Analysis Competition"
-      when: "Korea Coast Guard"
+    - title: "1st Place, 2026 Data+AI Innovation Challenge"
+      when: "Deputy Prime Minister's Award"
+      photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-innovation-challenge.jpg"
+      photo_alt: "Team 8's RecallLink monitoring dashboard mockup, from their proposal slides"
+      text: "Team 8 turned their project, RecallLink, into a data recipe that uses text and image AI matching to find products recalled overseas that are still sold in Korean online stores. It won the grand prize in the Data Recipe Proposal track."
+    - title: "5th Place, 2026 DATA·AI Analysis Competition"
+      when: "Korea Coast Guard Commissioner's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-competition.jpg"
       photo_alt: "Team 1's icing risk control dashboard and driver radio app, from their final competition slides"
       text: "Team 1 took their project, an AI-based highway icing risk map, to a national data analysis competition hosted by KISTI. Their model estimates road ice every 100 m along the Jeonbuk expressways, including stretches with no road sensor. They placed 5th out of 1,099 participants."

@@ -47,3 +47,6 @@
   - 26F 팀 8 `1st Place with an AI Monitor for Recalled Products Sold Online` / `Data+AI Innovation Challenge · Deputy Prime Minister's Award`
   - 26F 팀 1 `5th of 1,099 with a Highway Icing Risk Map` / `DATA·AI Analysis Competition · Korea Coast Guard Commissioner's Award`
 - 대회명이 제목에서 빠져 회차가 순위처럼 읽히는 문제도 함께 사라진다.
+
+## 후속: 과목 간 통일 규칙
+- 교수: Data Engineering 과 AX 의 Project Highlights 양식은 일치해야 하고, 하나만 바꾸지 말고 바꿀 거면 통일감 있게. COURSE.md Highlights 절에 적었다.

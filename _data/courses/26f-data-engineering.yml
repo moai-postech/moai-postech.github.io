@@ -343,7 +343,6 @@ project:
       name: "Proposal"
     - id: "final"
       name: "Final"
-      date_placeholder: "TBD"
   # Highlights: 25F 와 같은 꼴(상 이름 title, 수여 기관 when, 팀 번호로 쓴 영문 설명). title 은 순위(5th Place)가 아니라 받은 상 이름으로 쓰고, 순위는 설명에 둔다(교수 2026-12-04). 기사가 나오면 url 을, 시상 사진이 오면 photo 를 바꾼다.
   highlights:
     - title: "Commissioner's Award, 2026 DATA·AI Analysis Competition"
@@ -359,6 +358,9 @@ project:
         date: "2026-10-22"
         order: 4
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team01.pdf"
+      final:
+        date: "2026-12-15"
+        order: 7
     - n: 2
       title: "LLM-Assisted Financial Risk Monitoring"
       members: ["Yassine Essakkati", "Luis Alan", "Jan Saal", "Marc David Sutjipto"]
@@ -366,6 +368,9 @@ project:
         date: "2026-10-20"
         order: 6
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team02.pdf"
+      final:
+        date: "2026-12-15"
+        order: 2
     - n: 3
       title: "Conference Networking Assistant"
       members: ["하준엽", "이진우", "김제성", "이중재"]
@@ -373,6 +378,9 @@ project:
         date: "2026-10-22"
         order: 5
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team03.pdf"
+      final:
+        date: "2026-12-17"
+        order: 1
     - n: 4
       title: "BenefitLens: An End-to-End Data Pipeline for Personalized Student Support Discovery and Application Drafting"
       members: ["장신형", "김혜빈", "서재은"]
@@ -380,6 +388,9 @@ project:
         date: "2026-10-20"
         order: 1
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team04.pdf"
+      final:
+        date: "2026-12-17"
+        order: 3
     - n: 5
       title: "Anomaly-Based Hydraulic Pump Predictive Maintenance with Field Knowledge Accumulation"
       members: ["장해원", "김동근", "김명건", "윤성규"]
@@ -387,6 +398,9 @@ project:
         date: "2026-10-22"
         order: 9
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team05.pdf"
+      final:
+        date: "2026-12-15"
+        order: 6
     - n: 6
       title: "Unsupervised Anomaly Detection and Analysis of Stable Operating Conditions in a Spot-Welding Process"
       members: ["조해인", "강태훈", "박태의", "이다연", "이희재"]
@@ -394,6 +408,9 @@ project:
         date: "2026-10-22"
         order: 1
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team06.pdf"
+      final:
+        date: "2026-12-17"
+        order: 9
     - n: 7
       title: "Multi-Agent LLM System for Port Data Analytics"
       members: ["선신욱", "조성범", "이창희", "윤수원"]
@@ -401,6 +418,9 @@ project:
         date: "2026-10-20"
         order: 2
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team07.pdf"
+      final:
+        date: "2026-12-17"
+        order: 7
     - n: 8
       title: "RecallLink: Cross-Border Recall Monitoring Database for Korean Safety Agencies"
       members: ["박준희", "이승아", "엄희선", "이신영", "박규진"]
@@ -408,6 +428,9 @@ project:
         date: "2026-10-22"
         order: 7
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team08.pdf"
+      final:
+        date: "2026-12-15"
+        order: 4
     - n: 9
       title: "Performance History-Based Model Selection for Neonatal EEG Seizure Detection"
       members: ["박민호", "박성범", "이인규", "김민성"]
@@ -415,6 +438,9 @@ project:
         date: "2026-10-22"
         order: 8
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team09.pdf"
+      final:
+        date: "2026-12-15"
+        order: 5
     - n: 10
       title: "Parking Ordinance Impact Explorer"
       members: ["이다민", "김소현", "류지희"]
@@ -422,6 +448,9 @@ project:
         date: "2026-10-20"
         order: 8
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team10.pdf"
+      final:
+        date: "2026-12-17"
+        order: 5
     - n: 11
       title: "Personalized Meal Recommendation System Based on Dietary Restrictions"
       members: ["박채원", "이상형", "조은찬", "황보겸"]
@@ -429,6 +458,9 @@ project:
         date: "2026-10-20"
         order: 4
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team11.pdf"
+      final:
+        date: "2026-12-15"
+        order: 8
     - n: 12
       title: "Meme Coin Price Data Collection (Quantitative Analysis of Crypto Market)"
       members: ["정인하", "김재호", "오승준"]
@@ -436,6 +468,9 @@ project:
         date: "2026-10-20"
         order: 7
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team12.pdf"
+      final:
+        date: "2026-12-15"
+        order: 1
     - n: 13
       title: "Advice and Paper Recommendations from Experience Paths"
       members: ["김진오", "남승범", "강상훈", "안세혁"]
@@ -443,6 +478,9 @@ project:
         date: "2026-10-20"
         order: 3
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team13.pdf"
+      final:
+        date: "2026-12-17"
+        order: 8
     - n: 14
       title: "Difficulty-Aware Active 3D Scanning: An Object Difficulty Database for Curriculum-Guided NBV Learning"
       members: ["김민규", "박수영", "임도유"]
@@ -450,6 +488,9 @@ project:
         date: "2026-10-22"
         order: 2
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team14.pdf"
+      final:
+        date: "2026-12-15"
+        order: 3
     - n: 15
       title: "Long-Tail analysis in Medical Dataset and Synthetic data generation"
       members: ["손장원", "구자빈", "엄희규"]
@@ -457,6 +498,9 @@ project:
         date: "2026-10-22"
         order: 3
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team15.pdf"
+      final:
+        date: "2026-12-17"
+        order: 2
     - n: 16
       title: "Lab Recommendation Service for Prospective Graduate Students"
       members: ["이승언", "박제현"]
@@ -464,6 +508,9 @@ project:
         date: "2026-10-20"
         order: 5
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team16.pdf"
+      final:
+        date: "2026-12-17"
+        order: 6
     - n: 17
       title: "Special Dietary Ingredients Detection Service"
       members: ["Vinia Permata Kusuma"]
@@ -471,4 +518,7 @@ project:
         date: "2026-10-22"
         order: 6
         slides: "teaching/26f-data-engineering/project/proposal/proposal_team17.pdf"
+      final:
+        date: "2026-12-17"
+        order: 4
 

@@ -352,7 +352,7 @@ project:
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-innovation-challenge.jpg"
       photo_alt: "Team 8's RecallLink dashboard mockup matching a recalled product to a live listing, from their proposal slides"
       text: "Team 8 turned their project, RecallLink, into a proposal that uses text and image AI matching to find products recalled overseas but still sold in Korean online stores. It took first place in the Data Recipe Proposal track."
-    - title: "5th of 1,099 with a Highway Icing Risk Map"
+    - title: "5th Place with a Highway Icing Risk Map"
       when: "DATA·AI Analysis Competition · Korea Coast Guard Commissioner's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-competition.jpg"
       photo_alt: "Team 1's icing risk map of the Jeonbuk expressways, from their final competition slides"

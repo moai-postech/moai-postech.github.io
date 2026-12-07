@@ -50,3 +50,6 @@
 
 ## 후속: 과목 간 통일 규칙
 - 교수: Data Engineering 과 AX 의 Project Highlights 양식은 일치해야 하고, 하나만 바꾸지 말고 바꿀 거면 통일감 있게. COURSE.md Highlights 절에 적었다.
+
+## 후속: 참가 규모는 본문에만
+- 교수: `5th of 1,099 ...` 는 다른 카드와 통일감이 없고 참가자 수를 제목에 넣으니 어색하다. → `5th Place with a Highway Icing Risk Map`. 1,099명은 설명 문장에 이미 있다. COURSE.md 에 "참가 규모는 제목에 넣지 않는다"를 적었다.

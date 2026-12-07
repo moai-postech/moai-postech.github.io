@@ -76,3 +76,6 @@
 - 길이 맞춤 규칙을 빼고 "사실 범위 안에서 가장 매력적으로"로 바꿨다.
 - 25F `It beat 224 other teams`(225팀), 26F 팀 8은 팀 자료의 문제 제기(해외 리콜 제품이 국내 온라인에 유통)를 첫 문장으로 두고 안전 기관용이라는 쓰임을 넣었다(Proposal 제목 "for Korean Product Safety Agencies"). 팀 1은 "even on stretches with no road sensor" 를 살렸다. 26S 는 "runs its own experiments", "In just 48 hours", 늦은 제출이라 순위를 "ranks 1st ... (late submission)" 으로.
 - 근거 밖의 수식(시장 규모, 사용자 수 등)은 넣지 않았다.
+
+## 마무리
+- 교수: 이대로 마무리. index 요약 줄을 최종 상태(세 과목 공통 구조)로 고쳤다.

@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | [Instruct2Alert 코드](2026-12-07-instruct2alert-code.md) | moai(sangwoomo) | Publications | WACV 2027 Instruct2Alert 항목에 공개 GitHub 코드 연결 |
 | 2026-12-07 | [Highlights 순위 제목·팀 8 대상](2026-12-07-de-highlight-1st-place.md) | Sangwoo Mo(sangwoomo) | 25F·26F·26S 프로젝트 Highlights | 세 과목 공통 구조 확정(제목 `순위, 대회명` / 회색 상 이름 / 본문), 26F 팀 8 데이터+AI 혁신 챌린지 대상(부총리상) 추가, 임팩트순, 사진은 그림만 잘라 넣음 |
 | 2026-12-07 | [26F 기말 발표 순서](2026-12-07-de-final-order.md) | Sangwoo Mo(sangwoomo) | 26F Data Engineering 프로젝트 | 17팀 무작위 배정(12/15 8팀, 12/17 9팀), Final 열에 날짜·순서, 평가 기준에 Presentation 추가 |
 | 2026-12-04 | [포스터 PDF 통일](2026-12-04-posters-to-pdf.md) | Sangwoo Mo(sangwoomo) | Publications, `AGENTS.md` | PNG 포스터 넷(LAMP, DPM-SNC, S-CLIP, PDS)을 PDF 로, 자료 형식은 HTML > PDF > 그림 규칙(HTML 발표는 그대로) |

@@ -349,7 +349,7 @@ project:
       when: "Private leaderboard, late submission"
       photo: "teaching/26s-programming-for-data-science/project/highlights/2026-kaggle-score-progression.svg"
       photo_alt: "Team 1's private leaderboard score over six phases of agent trials, from 0.6537 with a BiLSTM baseline to 0.7202 and rank 1"
-      text: "Team 1 built an AI agent that plans, trains and evaluates models on its own, learning from each trial. In 48 hours it raised the private score from 0.6537 to 0.7202, reaching rank 1 among 1,446 teams as a late submission."
+      text: "Team 1 built an AI agent that plans, trains and evaluates models on its own, learning from each trial. In 48 hours it lifted the private score from 0.6537 to 0.7202, rank 1 of 1,446 teams as a late submission."
   teams:
     - n: 1
       title: "VSB Power Line Fault Detection"

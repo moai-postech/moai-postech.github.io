@@ -356,7 +356,7 @@ project:
       when: "Korea Coast Guard Commissioner's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-competition.jpg"
       photo_alt: "Team 1's icing risk map of the Jeonbuk expressways, from their final competition slides"
-      text: "Team 1 grew their course project into an AI risk map that estimates road ice every 100 m along the Jeonbuk expressways, even where no road sensor exists. It placed 5th out of 1,099 participants in a national competition hosted by KISTI."
+      text: "Team 1 grew their course project into an AI map that estimates road ice every 100 m on Jeonbuk expressways, even without road sensors. It placed 5th out of 1,099 participants in a contest hosted by KISTI."
   teams:
     - n: 1
       title: "AI-based highway icing risk map integrating weather and road conditions"

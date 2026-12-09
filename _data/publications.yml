@@ -42,6 +42,7 @@
 - section: "2027"
   papers:
     - title: "Instruct2Alert: Decoupling Visual Verification from Temporal Alert Control in Video Safety Monitoring"
+      url: "https://arxiv.org/abs/2612.12805"
       authors: "Yoel Shin, Byung-In Kim, Sangwoo Mo"
       venue: "WACV 2027 (application)"
       links:

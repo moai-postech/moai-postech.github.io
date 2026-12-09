@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-09 | [Instruct2Alert arXiv](2026-12-09-instruct2alert-arxiv.md) | moai(sangwoomo) | Publications | WACV 2027 항목에 공개 arXiv 링크 추가 |
 | 2026-12-09 | [CAFT 포스터](2026-12-09-caft-poster.md) | moai(sangwoomo) | Publications | NeurIPS 2026 CAFT 최종 포스터 PDF 연결 |
 | 2026-12-07 | [Instruct2Alert 코드](2026-12-07-instruct2alert-code.md) | moai(sangwoomo) | Publications | WACV 2027 Instruct2Alert 항목에 공개 GitHub 코드 연결 |
 | 2026-12-07 | [Highlights 순위 제목·팀 8 대상](2026-12-07-de-highlight-1st-place.md) | Sangwoo Mo(sangwoomo) | 25F·26F·26S 프로젝트 Highlights | 세 과목 공통 구조 확정(제목 `순위, 대회명` / 회색 상 이름 / 본문), 26F 팀 8 데이터+AI 혁신 챌린지 대상(부총리상) 추가, 임팩트순, 사진은 그림만 잘라 넣음 |

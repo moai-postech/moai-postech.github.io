@@ -73,6 +73,7 @@
       links:
         project: "https://byeongju.me/CAFT/"
         code: "https://github.com/ByeongJuWoo/CAFT"
+        poster: "assets/publications/26_neurips_caft_poster.pdf"
     - title: "Understanding the Effects of Distractors on Reasoning Vision-Language Models"
       official: "https://aclanthology.org/2026.emnlp-main.1114/"
       url: "https://arxiv.org/abs/2511.21397"

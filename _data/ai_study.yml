@@ -236,6 +236,9 @@ terms:
           - { text: "DreamDojo", url: "https://arxiv.org/abs/2602.06949" }
         demos:
           - { text: "DreamDojo", url: "https://dreamdojo-world.github.io/" }
+        materials:
+          - { text: "Slides 1", url: "teaching/ai-study/fall-2026/11-world-model-slides.pdf" }
+          - { text: "Slides 2", url: "teaching/ai-study/fall-2026/11-world-model-slides-2.pdf" }
       - n: "A1"
         title: "RL"
         keywords: "policy gradient, on-policy, off-policy"

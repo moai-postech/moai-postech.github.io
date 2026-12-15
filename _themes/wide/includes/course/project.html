@@ -50,14 +50,17 @@
     </section>{% endif %}
 
     {% if pj.teams or pj.sheet %}<section class="content-section">
+    {% comment %} Sort sits at the end of the heading line, like Study sheet by the term name: stacked between the sheet notice and the table it pushed the two apart (교수 2026-12-15) {% endcomment %}<div class="project-teams-head">
     <h2>Teams</h2>
-    <div class="section-body">
-    {% if pj.sheet %}<p class="project-sheet-note">Teams edit their own entry in the <a href="{{ pj.sheet }}">project sheet <span aria-hidden="true">↗</span></a>.</p>{% endif %}
     {% if pj.teams %}<div class="filter-bar project-sort" role="group" aria-label="Sort teams by" hidden>
       <button type="button" class="filter-btn" data-sort="team" aria-pressed="true" aria-controls="project-teams">Team number</button>
       <button type="button" class="filter-btn" data-sort="proposal" aria-pressed="false" aria-controls="project-teams">Proposal order</button>
       <button type="button" class="filter-btn" data-sort="final" aria-pressed="false" aria-controls="project-teams">Final order</button>
+    </div>{% endif %}
     </div>
+    <div class="section-body">
+    {% if pj.sheet %}<p class="project-sheet-note">Teams edit their own entry in the <a href="{{ pj.sheet }}">project sheet <span aria-hidden="true">↗</span></a>.</p>{% endif %}
+    {% if pj.teams %}
     <table class="course-schedule project-teams" id="project-teams">
       <thead><tr><th scope="col" class="cs-n">#</th><th scope="col">Project</th>{% for rd in pj.rounds %}<th scope="col" class="project-round">{{ rd.name }}</th>{% endfor %}</tr></thead>
       <tbody>

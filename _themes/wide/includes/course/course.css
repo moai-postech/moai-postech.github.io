@@ -194,6 +194,8 @@ a.cs-title:hover { color: var(--accent); }
 }
 .course-sheet { display: inline-flex; align-items: baseline; gap: var(--space-1); margin-left: auto; color: var(--accent); white-space: nowrap; }
 .project-sort[hidden] { display: none; }
+.project-teams-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-bottom: var(--space-5); }  /* Teams on the left, sort at the end of the same line, so the sheet notice leads straight into the table (교수 2026-12-15) */
+.project-teams-head h2, .project-teams-head .project-sort { margin-bottom: 0; }
 .project-teams .cs-n { padding-left: var(--space-3); }
 .project-sheet-note { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); background: var(--accent-soft); border-radius: var(--radius-2); font-size: var(--text-body); }  /* students act here, so it reads as a notice */
 .project-sheet-note a { color: var(--accent); font-weight: var(--weight-heading);  white-space: nowrap; }

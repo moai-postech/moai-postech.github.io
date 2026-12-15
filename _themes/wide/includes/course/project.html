@@ -53,13 +53,10 @@
     <h2>Teams</h2>
     <div class="section-body">
     {% if pj.sheet %}<p class="project-sheet-note">Teams edit their own entry in the <a href="{{ pj.sheet }}">project sheet <span aria-hidden="true">↗</span></a>.</p>{% endif %}
-    {% if pj.teams %}<div class="project-sort" hidden>
-      <label for="project-sort">Sort by</label>
-      <select id="project-sort" aria-controls="project-teams">
-        <option value="team" selected>Team number</option>
-        <option value="proposal">Proposal presentation order</option>
-        <option value="final">Final presentation order</option>
-      </select>
+    {% if pj.teams %}<div class="filter-bar project-sort" role="group" aria-label="Sort teams by" hidden>
+      <button type="button" class="filter-btn" data-sort="team" aria-pressed="true" aria-controls="project-teams">Team number</button>
+      <button type="button" class="filter-btn" data-sort="proposal" aria-pressed="false" aria-controls="project-teams">Proposal order</button>
+      <button type="button" class="filter-btn" data-sort="final" aria-pressed="false" aria-controls="project-teams">Final order</button>
     </div>
     <table class="course-schedule project-teams" id="project-teams">
       <thead><tr><th scope="col" class="cs-n">#</th><th scope="col">Project</th>{% for rd in pj.rounds %}<th scope="col" class="project-round">{{ rd.name }}</th>{% endfor %}</tr></thead>
@@ -79,7 +76,8 @@
     <script>
     (function () {
       var table = document.getElementById('project-teams');
-      var select = document.getElementById('project-sort');
+      var controls = document.querySelector('.project-sort');
+      var buttons = Array.prototype.slice.call(controls.querySelectorAll('[data-sort]'));
       var body = table.tBodies[0];
       var rows = Array.prototype.slice.call(body.rows);
       function number(value) {
@@ -87,8 +85,7 @@
         return value && Number.isFinite(n) ? n : Infinity;
       }
       function team(a, b) { return number(a.dataset.team) - number(b.dataset.team); }
-      function sortTeams() {
-        var round = select.value;
+      function sortTeams(round) {
         rows.sort(function (a, b) {
           if (round === 'team') return team(a, b);
           var x = a.querySelector('[data-round-id="' + round + '"]');
@@ -102,10 +99,16 @@
         });
         rows.forEach(function (row) { body.appendChild(row); });
       }
-      select.value = 'team';
-      sortTeams();
-      select.addEventListener('change', sortTeams);
-      select.parentElement.hidden = false;
+      buttons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          sortTeams(button.dataset.sort);
+          buttons.forEach(function (other) {
+            other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
+          });
+        });
+      });
+      sortTeams('team');
+      controls.hidden = false;
     }());
     </script>{% endif %}
     </div>

@@ -193,9 +193,7 @@ a.cs-title:hover { color: var(--accent); }
   .project-evaluation-team, .project-evaluation-individual { grid-column: auto; }
 }
 .course-sheet { display: inline-flex; align-items: baseline; gap: var(--space-1); margin-left: auto; color: var(--accent); white-space: nowrap; }
-.project-sort { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: var(--space-2); margin-bottom: var(--space-4); font-size: var(--text-meta); }
 .project-sort[hidden] { display: none; }
-.project-sort select { max-width: 100%; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-1); padding: var(--space-2); }
 .project-teams .cs-n { padding-left: var(--space-3); }
 .project-sheet-note { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); background: var(--accent-soft); border-radius: var(--radius-2); font-size: var(--text-body); }  /* students act here, so it reads as a notice */
 .project-sheet-note a { color: var(--accent); font-weight: var(--weight-heading);  white-space: nowrap; }

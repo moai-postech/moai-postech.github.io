@@ -37,10 +37,11 @@
         <ol class="focus-flow" aria-label="From core to application">{% for g in site.data.focus %}{% if g.hint %}{% assign gid = g.name | slugify %}<li{% if g.name == f.name %} aria-current="step"{% endif %}><button type="button" data-focus-tab="tab-{{ sid }}-{{ gid }}" aria-label="{{ g.name }}">{{ g.hint }}</button></li>{% endif %}{% endfor %}</ol>
       </div>
       {% if f.papers %}<div class="focus-papers">
-        {% for p in f.papers limit: 3 %}{% if p.url %}<a class="focus-paper" href="{{ p.url }}">{% else %}<div class="focus-paper">{% endif %}
+        {% comment %} 링크는 publications.yml(정본)에서 같은 제목의 url(arXiv), 없으면 official 을 가져온다. focus.yml 의 url 은 정본에 없는 논문에만 쓴다(교수 2026-12-15: arXiv 가 생기면 Home·Research 에도 저절로 들어가야 한다). {% endcomment %}
+        {% for p in f.papers limit: 3 %}{% assign href = p.url %}{% unless href %}{% for g in site.data.publications %}{% for q in g.papers %}{% if q.title == p.title %}{% assign href = q.url | default: q.official %}{% endif %}{% endfor %}{% endfor %}{% endunless %}{% if href %}<a class="focus-paper" href="{{ href }}">{% else %}<div class="focus-paper">{% endif %}
           <span class="paper-title">{{ p.title }}</span>
           <span class="focus-venue">{{ p.venue }}</span>
-        {% if p.url %}</a>{% else %}</div>{% endif %}
+        {% if href %}</a>{% else %}</div>{% endif %}
         {% endfor %}
       </div>{% endif %}
       {% assign people = "" | split: "" %}{% for g in site.data.members.groups %}{% for person in g.people %}{% if person.focus == f.name %}{% assign people = people | push: person %}{% endif %}{% endfor %}{% endfor %}

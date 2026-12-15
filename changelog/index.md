@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | [논문 링크를 정본에서](2026-12-15-paper-links-from-publications.md) | Sangwoo Mo(sangwoomo) | Home, Research | Home·Research 칩이 publications.yml 의 arXiv 를 따라가게, ActPer·I2A 링크 복구 |
 | 2026-12-15 | [PDF·Demo 가로 배치](2026-12-15-project-materials-inline.md) | Sangwoo Mo(sangwoomo) | Project 발표 자료 | 같은 발표의 PDF와 Demo를 한 줄에 표시 |
 | 2026-12-15 | [프로젝트 자료 영구 보관](2026-12-15-project-permanent-archive.md) | Sangwoo Mo(sangwoomo) | 26F Project 자료·시트 | Final 8팀 PDF·데모 보관본과 사이트 링크 |
 | 2026-12-15 | [Final 프로젝트 제목](2026-12-15-final-project-titles.md) | Sangwoo Mo(sangwoomo) | 26F Project Teams | 2·9·12팀 Final 제목 및 시트 일치 |

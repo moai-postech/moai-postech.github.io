@@ -25,15 +25,15 @@
       </div>
     </div>
     <div class="topic-cards">
-      {% for t in area.topics %}{% assign titles = "" | split: "" %}{% assign papers = t.papers | reverse %}
+      {% for t in area.topics %}{% assign titles = "" | split: "" %}{% assign hrefs = "" | split: "" %}{% assign papers = t.papers | reverse %}
       {% for p in papers %}{% assign pt = "" %}{% assign pub = false %}
         {% for g in site.data.publications %}{% for q in g.papers %}{% if p.url %}{% if q.url == p.url or q.official == p.url %}{% assign pub = q %}{% endif %}{% elsif p.match %}{% if q.title contains p.match %}{% assign pub = q %}{% endif %}{% endif %}{% endfor %}{% endfor %}
-        {% if pub %}{% assign pt = pub.title %}{% endif %}
-        {% assign titles = titles | push: pt %}
+        {% assign href = p.url %}{% if pub %}{% assign pt = pub.title %}{% unless href %}{% assign href = pub.url | default: pub.official %}{% endunless %}{% endif %}
+        {% assign titles = titles | push: pt %}{% assign hrefs = hrefs | push: href %}
       {% endfor %}<div class="topic-card">
         <h4>{{ t.name }}</h4>
         <p>{{ t.summary }}</p>
-        <div class="paper-chips">{% for p in papers %}{% assign pt = titles[forloop.index0] %}{% if p.url %}<a class="chip" href="{{ p.url }}"{% if pt != "" %} title="{{ pt | escape }}"{% endif %}>{% else %}<span class="chip"{% if pt != "" %} title="{{ pt | escape }}"{% endif %}>{% endif %}{{ p.short }} <small>{{ p.venue }}</small>{% if p.url %}</a>{% else %}</span>{% endif %}{% endfor %}</div>
+        <div class="paper-chips">{% for p in papers %}{% assign pt = titles[forloop.index0] %}{% assign href = hrefs[forloop.index0] %}{% if href %}<a class="chip" href="{{ href }}"{% if pt != "" %} title="{{ pt | escape }}"{% endif %}>{% else %}<span class="chip"{% if pt != "" %} title="{{ pt | escape }}"{% endif %}>{% endif %}{{ p.short }} <small>{{ p.venue }}</small>{% if href %}</a>{% else %}</span>{% endif %}{% endfor %}</div>
       </div>
       {% endfor %}
     </div>

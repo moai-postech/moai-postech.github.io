@@ -503,6 +503,7 @@ a.cs-title:hover { color: var(--accent); }
   .project-teams .cs-n:not(:empty) ~ .project-round { grid-column: 2; }  /* PROPOSAL and FINAL start under the team title like PDF under a lecture title (2026-11-24 review) */
   .project-round:empty { display: none !important; }
   .project-round .project-when { display: inline-block; min-width: 4.8em; }  /* phones: PDF starts at the same place on every round line, whether it shows 12/15 · #7 or only #1 (2026-12-15 디자인 검토) */
+  .project-round.is-sort-key .project-when { min-width: 2.4em; }  /* phones: the sorted round shows only #n, so its PDF sits close to it instead of leaving the date's width empty; PDF still lines up across the sorted rows (2026-12-15 사용자) */
   .project-teams:not([data-sort="team"]) td.project-round:not(.is-sort-key) { order: 1; }  /* phones: the round the cards are sorted by comes first under the title */
   .project-round a { display: inline; margin: 0 0 0 var(--space-3); }  /* phones keep one line per round */
   .project-round .project-materials { display: inline-flex; justify-content: flex-start; margin: 0 0 0 var(--space-3); vertical-align: baseline; }

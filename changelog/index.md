@@ -26,6 +26,7 @@
 | 2026-12-03 | [서현우 세미나 자료](2026-12-03-seo-seminar-slides.md) | moai(sangwoomo) | Seminar | Drive 수정본으로 12/2 발표자료 교체 |
 | 2026-12-03 | [Publications 공식 링크](2026-12-03-publication-official-links.md) | Sangwoo Mo(sangwoomo) | Publications, Other Mentees | venue 공식 링크 빠진 4편 채움(워크숍은 홈페이지), 공식 링크는 Publications 에만·나머지 arXiv 로 통일 |
 | 2026-12-02 | [VLA 발표 PDF 1](2026-12-02-vla-slides-1.md) | moai(sangwoomo) | AI Study | 정윤의 12/1 VLA 발표 PDF 1을 사이트에 직접 게시 |
+| 2026-12-02 | [스터디 A5 Robot-Use Agent](2026-12-02-study-a5-robot-use-agent.md) | Sangwoo Mo(sangwoomo) | 스터디 시트 | Fall 2026 선택 주제 A5: Code as Policies, Isola 에세이, Demo Robocurve GPT-6 Astra |
 | 2026-12-02 | [ai-study-sync](2026-12-02-ai-study-sync.md) | GitHub Actions(ai-study-sync) | AI Study | 스터디 시트에서 자동 동기화 |
 | 2026-12-02 | [seminar-sync](2026-12-02-seminar-sync.md) | GitHub Actions(seminar-sync) | Seminar | 랩 세미나 시트에서 자동 동기화 |
 | 2026-12-01 | [Data Agents 개념 중심 개편](2026-12-01-lecture17-concepts.md) | Sangwoo Mo(sangwoomo) | 17강 HTML·PDF | 49장 핵심 메시지 명료화, 본문41장 리드·조건·그림 대응, 원문 그림7개 유지 |

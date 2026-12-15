@@ -60,8 +60,8 @@
   --callout-surface: color-mix(in srgb, var(--accent-soft) 45%, var(--bg));
   --callout-line: color-mix(in srgb, var(--accent) 15%, var(--bg));
   --callout-shadow: 0 var(--space-1) var(--space-4) color-mix(in srgb, var(--text) 4%, transparent);
-  --project-highlight-photo: 240px;
-  --project-highlight-photo-small: 112px;
+  --project-highlight-photo: 320px;
+  --project-highlight-photo-small: 224px;
   --text-small: var(--fs-1);
   --text-meta: var(--fs-2);
   --text-control: var(--fs-control);

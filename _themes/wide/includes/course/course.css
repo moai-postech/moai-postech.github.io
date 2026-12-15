@@ -232,6 +232,9 @@ a.cs-title:hover { color: var(--accent); }
 .project-teams thead th.project-round { position: relative; }
 .project-teams thead th.is-sort-key::after { content: "↓"; content: "↓" / ""; position: absolute; margin-left: var(--space-1); color: var(--accent); }  /* the sorted column says so in its head, not only through the bold #n below; floated so the column keeps its width and nothing under it moves (2026-12-15 디자인 검토) */
 .project-teams thead th.cs-n.is-sort-key::after { content: none; }  /* TEAM is the default order and its numbers already read 1, 2, 3; an arrow there ran into PROJECT. aria-sort still names it (2026-12-15 디자인 검토) */
+.project-th-sort { padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; }  /* TEAM, PROPOSAL and FINAL heads sort the table like the Sort by menu; they keep the head's look (교수 2026-12-15) */
+.project-th-sort:hover { color: var(--text); }
+.project-th-sort:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
 .project-round a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
 .project-teams td.is-sort-key .project-order { color: var(--text); font-weight: var(--weight-emphasis); }  /* sorted by a round: its column head and each team's slot in that round stand out, so the table itself says what it is ordered by; dark and bold at the date's own size, since the body size looked too big (교수 2026-12-15) */
 .project-teams td.is-sort-key .project-date { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }  /* the day heading above already gives the date, so the sorted round shows only its slot (#1); the date stays for screen readers, and the left column is headed Team, so the two numbers are not confused (2026-12-15 디자인 검토) */

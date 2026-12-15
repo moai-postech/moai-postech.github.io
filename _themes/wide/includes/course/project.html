@@ -149,10 +149,30 @@
           group.appendChild(row);
         });
       }
-      select.addEventListener('change', function () {
-        sortTeams(select.value);
+      function announce() {
         var dayCount = table.querySelectorAll('.project-day').length;
         status.textContent = 'Teams sorted by ' + select.options[select.selectedIndex].text.toLowerCase() + (dayCount ? ', ' + dayCount + (dayCount === 1 ? ' day.' : ' days.') : '.');
+      }
+      // The Team, Proposal and Final heads sort too: each becomes a button that sets the same menu (교수 2026-12-15)
+      Array.prototype.slice.call(table.tHead.querySelectorAll('th[data-round-id]')).forEach(function (th) {
+        if (!select.querySelector('option[value="' + th.dataset.roundId + '"]')) return;
+        var button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'project-th-sort';
+        button.textContent = th.textContent;
+        button.setAttribute('aria-label', 'Sort by ' + select.querySelector('option[value="' + th.dataset.roundId + '"]').text.toLowerCase());
+        th.textContent = '';
+        th.appendChild(button);
+        button.addEventListener('click', function () {
+          if (select.value === th.dataset.roundId) return;
+          select.value = th.dataset.roundId;
+          sortTeams(select.value);
+          announce();
+        });
+      });
+      select.addEventListener('change', function () {
+        sortTeams(select.value);
+        announce();
       });
       sortTeams(select.value);  // a browser that restores the menu on Back gets the matching order
       controls.hidden = false;

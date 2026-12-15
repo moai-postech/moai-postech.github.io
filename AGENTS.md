@@ -269,6 +269,7 @@ Seminar 페이지의 정본은 랩 세미나 구글시트(`_data/seminar.yml` �
 - 이메일은 `{first_name}.{last_name} [at] postech.ac.kr`, `id [at] domain` 처럼 가리고 mailto 링크를 걸지 않는다.
 - 링크에 밑줄을 넣지 않는다(hover 때만).
 - **절·묶음·단계 제목은 사이트 전체에서 단어마다 대문자로 쓴다**(교수 2026-11-25: 자연스럽고 예쁘게, 가능하면 통일감). `What We Study`, `Join Us`, `During Faculty`, `Contact Us Before You Apply` 처럼 관사·짧은 전치사(a, the, to, in, of)만 소문자이고 끝 낱말은 대문자다. 11-18 의 "문장 조각은 첫 단어만 대문자" 규칙은 한 페이지 안에서도 `During PhD`·`During faculty` 가 섞여 폐기했다. 본문 문장, 버튼, 안내 줄은 문장식 그대로다.
+- **수업 프로젝트 제목도 Title Case로 통일한다**(교수 2026-12-15). 주요 단어의 첫 글자를 대문자로 쓰고, 중간에 나오는 관사(a·an·the), 짧은 전치사(for·from·in·of·on·to·with 등), 등위접속사(and·but·or 등)는 소문자로 둔다. 첫 단어·마지막 단어·콜론 뒤 첫 단어는 대문자로 쓴다. 하이픈으로 연결된 주요 단어에도 적용하며 AI·LLM·EEG 같은 약어와 BenefitLens·RecallLink 같은 고유명사의 원래 표기는 보존한다. 아래 원문 표기 보존 규칙의 논문·초청 발표·워크숍 제목과 구분한다. 새 제목을 옮기거나 수정할 때 같은 기준을 적용한다.
 - 하이픈 단어의 대소문자: 단어마다 대문자로 시작하는 라벨(멤버 주제, 연구 분야·방향 이름, 절 제목)에서는 하이픈 뒤도 대문자로 쓴다(`Time-Series Analysis`, `Vision-Language Models`). 문장 안에서는 둘 다 소문자다(`time-series`, `real-world`, `test-time scaling`). 논문·발표·워크숍 제목, 사람 이름, 주소는 원문 그대로 둔다(교수 2026-10-26).
 - 교수 이름 링크는 그 교수의 개인 페이지나 연구실 사이트 안 교수 프로필로 건다.
 - Venue 의 track·발표 형식 표시(`(application)`, `(oral)`)는 Publications, News, Mentees 에만 붙인다. Research 는 `약칭 (학회'연도)` 만 쓴다.

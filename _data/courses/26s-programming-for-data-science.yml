@@ -416,7 +416,7 @@ project:
         order: 4
         slides: "teaching/26s-programming-for-data-science/project/final/final_team08.pdf"
     - n: 9
-      title: "Prediction for player movement when the ball is in the air"
+      title: "Prediction for Player Movement When the Ball Is in the Air"
       members: ["김정운", "이승아", "최승준", "신재윤"]
       url: "https://www.kaggle.com/competitions/nfl-big-data-bowl-2026-prediction/overview"
       final:

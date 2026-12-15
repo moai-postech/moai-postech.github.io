@@ -359,7 +359,7 @@ project:
       text: "Team 1 grew their course project into an AI map that estimates road ice every 100 m along the Jeonbuk expressways, even on stretches with no road sensor. It competed among 1,099 participants in a national competition hosted by KISTI."
   teams:
     - n: 1
-      title: "AI-based highway icing risk map integrating weather and road conditions"
+      title: "AI-Based Highway Icing Risk Map Integrating Weather and Road Conditions"
       members: ["추인곤", "이민수", "박희령", "최지안", "김태경"]
       proposal:
         date: "2026-10-22"
@@ -499,7 +499,7 @@ project:
         date: "2026-12-15"
         order: 3
     - n: 15
-      title: "Long-Tail analysis in Medical Dataset and Synthetic data generation"
+      title: "Long-Tail Analysis in Medical Dataset and Synthetic Data Generation"
       members: ["손장원", "구자빈", "엄희규"]
       proposal:
         date: "2026-10-22"

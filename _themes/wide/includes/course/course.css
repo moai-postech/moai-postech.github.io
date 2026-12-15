@@ -213,7 +213,7 @@ a.cs-title:hover { color: var(--accent); }
 .project-highlights p { margin: var(--space-3) 0 0; }
 @media (max-width: 680px) {
   .project-highlights > li { grid-template-columns: 1fr; gap: var(--space-4); align-items: start; }
-  .project-highlights img { width: min(100%, var(--project-highlight-photo-small)); }
+  .project-highlights img { width: min(100%, var(--project-highlight-photo-small)); justify-self: center; }
 }
 .project-round a { display: block; margin-top: var(--space-1); color: var(--accent); font-size: var(--text-meta); font-weight: var(--weight-emphasis); }  /* PDF under the date and order */
 

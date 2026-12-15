@@ -90,7 +90,7 @@ Schedule 의 자료 열도 모든 강의가 같은 규칙을 따른다(교수 20
 
 ## Project 정보와 발표 칸
 
-- Teams 정렬은 사이트 공통 `.filter-bar`·`.filter-btn`을 사용한다. Team number(기본값) · Proposal order · Final order를 짧은 텍스트 버튼으로 두고, 선택 항목은 공통 강조색·밑줄로 표시한다. 브라우저 기본 select나 별도 상자 스타일을 쓰지 않는다(2026-12-15 교수).
+- Teams 정렬은 사이트 공통 `.filter-bar`·`.filter-btn`을 사용한다. Team number(기본값) · Proposal order · Final order처럼 각 라벨을 최대 두 단어로 쓰는 텍스트 버튼으로 두고, 선택 항목은 공통 강조색·밑줄로 표시한다. 브라우저 기본 select나 별도 상자 스타일을 쓰지 않는다(2026-12-15 교수).
 - Teams는 Team number(기본값), Proposal presentation order, Final presentation order로 정렬한다. 발표순은 날짜 → 같은 날의 순서 → 팀 번호순이며 미정 값은 뒤에 둔다. JavaScript가 없어도 팀 번호순으로 표시한다(2026-12-15 교수).
 
 - 반복적인 Overview 제목·장문 소개 대신 Timeline → Evaluation → Teams 순으로 표시한다. 과제 요구사항은 단계 설명·평가 기준에 보존한다. `project.intro: false`이면 반복 소개를 생략한다.

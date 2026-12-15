@@ -34,3 +34,8 @@ Final 미제출 9팀은 이후 제출 때 같은 기준으로 보관한다. 시�
 ## 보관본 생성과 학교 꼬리말
 - tools/archive_demo.py가 원문 페이지·자산을 수집하고 지연 렌더링 본문을 정적 HTML로 복원한다. 사이트 빌드 결과의 공통 꼬리말을 재사용해 학교 로고·개인정보·연구실 홈 링크를 보존한다.
 - 재현 명령: `python3 tools/archive_demo.py https://navrift.vercel.app teaching/26f-data-engineering/project/demo/team12 --date 2026-12-15` (BeautifulSoup가 있는 Python, 기존 사이트 빌드 필요).
+
+## 최종 공개·시트 확인
+- 공개 버전 4a6786c에서 데모 일반 URL이 로컬 보관 HTML과 같은 SHA-256이며 공통 로고·개인정보 꼬리말을 포함함을 확인했다.
+- 공개 Proposal 17개와 Final 8개가 사이트 보관본의 SHA-256과 일치한다.
+- 시트 실제 href 26개(Proposal 17·Final 8·Demo 1)가 모두 사이트 보관 경로다. 17팀 제목이 데이터와 일치하고 2·8·9팀 note는 비어 있으며 12팀 주제 변경 이력은 유지된다.

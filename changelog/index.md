@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | [Project 팀 정렬](2026-12-15-project-sort.md) | Sangwoo Mo(sangwoomo) | 강의 Project Teams | 팀 번호(기본)·Proposal·Final 발표순서 선택 |
 | 2026-12-10 | [ai-study-sync](2026-12-10-ai-study-sync.md) | GitHub Actions(ai-study-sync) | AI Study | 스터디 시트에서 자동 동기화 |
 | 2026-12-09 | [Instruct2Alert arXiv](2026-12-09-instruct2alert-arxiv.md) | moai(sangwoomo) | Publications | WACV 2027 항목에 공개 arXiv 링크 추가 |
 | 2026-12-09 | [CAFT 포스터](2026-12-09-caft-poster.md) | moai(sangwoomo) | Publications | NeurIPS 2026 CAFT 최종 포스터 PDF 연결 |

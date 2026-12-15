@@ -88,6 +88,8 @@ Schedule 의 자료 열도 모든 강의가 같은 규칙을 따른다(교수 20
 
 ## Project 정보와 발표 칸
 
+- Teams는 Team number(기본값), Proposal presentation order, Final presentation order로 정렬한다. 발표순은 날짜 → 같은 날의 순서 → 팀 번호순이며 미정 값은 뒤에 둔다. JavaScript가 없어도 팀 번호순으로 표시한다(2026-12-15 교수).
+
 - 반복적인 Overview 제목·장문 소개 대신 Timeline → Evaluation → Teams 순으로 표시한다. 과제 요구사항은 단계 설명·평가 기준에 보존한다. `project.intro: false`이면 반복 소개를 생략한다.
 - 모든 수업의 팀 구성 마감은 첫 수업이 있는 주(월요일 시작)를 1주차로 센 3주차 일요일이다. 새 학기를 만들 때 첫 수업 날짜로 계산해 `project.team_formation.deadline`에 넣는다. 별도 마감 시각은 정하지 않는다.
 - Timeline은 팀 구성과 두 프로젝트 단계의 세 블록을 왼쪽부터 배치한다. 날짜·단계·핵심 할 일만 표시하고 주차 기준·배점은 반복하지 않는다. 모바일에서는 순서대로 세로로 접는다.

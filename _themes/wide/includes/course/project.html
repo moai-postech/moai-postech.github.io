@@ -53,20 +53,61 @@
     <h2>Teams</h2>
     <div class="section-body">
     {% if pj.sheet %}<p class="project-sheet-note">Teams edit their own entry in the <a href="{{ pj.sheet }}">project sheet <span aria-hidden="true">↗</span></a>.</p>{% endif %}
-    {% if pj.teams %}<table class="course-schedule project-teams">
+    {% if pj.teams %}<div class="project-sort" hidden>
+      <label for="project-sort">Sort by</label>
+      <select id="project-sort" aria-controls="project-teams">
+        <option value="team" selected>Team number</option>
+        <option value="proposal">Proposal presentation order</option>
+        <option value="final">Final presentation order</option>
+      </select>
+    </div>
+    <table class="course-schedule project-teams" id="project-teams">
       <thead><tr><th scope="col" class="cs-n">#</th><th scope="col">Project</th>{% for rd in pj.rounds %}<th scope="col" class="project-round">{{ rd.name }}</th>{% endfor %}</tr></thead>
       <tbody>
-      {% for t in pj.teams %}<tr class="tone-guest">
+      {% assign sorted_teams = pj.teams | sort: "n" %}
+      {% for t in sorted_teams %}<tr class="tone-guest" data-team="{{ t.n }}">
         <td class="cs-n">{{ t.n }}</td>
         <td class="cs-topic">{% if t.url %}<a class="cs-title" href="{{ t.url }}">{{ t.title }}</a>{% else %}<span class="cs-title">{{ t.title }}</span>{% endif %}{% if t.members %}<span class="cs-speaker">{{ t.members | join: ", " }}</span>{% endif %}</td>
-        {% for rd in pj.rounds %}{% assign x = t[rd.id] %}<td class="project-round" data-round="{{ rd.name }}">
+        {% for rd in pj.rounds %}{% assign x = t[rd.id] %}<td class="project-round" data-round="{{ rd.name }}" data-round-id="{{ rd.id }}" data-date="{% if x.date %}{{ x.date | date: "%Y-%m-%d" }}{% endif %}" data-order="{{ x.order }}">
           {% if x.date or x.order or rd.date_placeholder %}<span class="project-when">{% if x.date %}{{ x.date | date: "%m/%d" }}{% elsif rd.date_placeholder %}Date {{ rd.date_placeholder }}{% endif %}{% if x.order %}{% if x.date or rd.date_placeholder %} · {% endif %}#{{ x.order }}{% endif %}</span>{% endif %}
           {% if x.slides %}<a class="project-pdf" href="{{ x.slides }}">PDF</a>{% endif %}
         </td>{% endfor %}
       </tr>
       {% endfor %}
       </tbody>
-    </table>{% endif %}
+    </table>
+    <script>
+    (function () {
+      var table = document.getElementById('project-teams');
+      var select = document.getElementById('project-sort');
+      var body = table.tBodies[0];
+      var rows = Array.prototype.slice.call(body.rows);
+      function number(value) {
+        var n = Number(value);
+        return value && Number.isFinite(n) ? n : Infinity;
+      }
+      function team(a, b) { return number(a.dataset.team) - number(b.dataset.team); }
+      function sortTeams() {
+        var round = select.value;
+        rows.sort(function (a, b) {
+          if (round === 'team') return team(a, b);
+          var x = a.querySelector('[data-round-id="' + round + '"]');
+          var y = b.querySelector('[data-round-id="' + round + '"]');
+          var xd = x && x.dataset.date || '9999-12-31';
+          var yd = y && y.dataset.date || '9999-12-31';
+          if (xd !== yd) return xd < yd ? -1 : 1;
+          var xo = number(x && x.dataset.order);
+          var yo = number(y && y.dataset.order);
+          return (xo === yo ? 0 : xo - yo) || team(a, b);
+        });
+        rows.forEach(function (row) { body.appendChild(row); });
+      }
+      select.value = 'team';
+      sortTeams();
+      select.addEventListener('change', sortTeams);
+      select.parentElement.hidden = false;
+    }());
+    </script>{% endif %}
     </div>
     </section>{% endif %}
 

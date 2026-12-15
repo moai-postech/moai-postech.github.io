@@ -52,10 +52,11 @@
     {% if pj.teams or pj.sheet %}<section class="content-section">
     {% comment %} Sort sits at the end of the heading line, like Study sheet by the term name: stacked between the sheet notice and the table it pushed the two apart (교수 2026-12-15) {% endcomment %}<div class="project-teams-head">
     <h2 id="teams-heading">Teams</h2>
-    {% comment %} One button per presentation round of the course: 26S had a Proposal order button with no proposal round behind it (2026-12-15 디자인 검토) {% endcomment %}{% if pj.teams %}<div class="filter-bar project-sort" role="group" aria-label="Sort teams by" hidden>
-      <button type="button" class="filter-btn" data-sort="team" aria-pressed="true" aria-controls="project-teams">Team number</button>
-      {% for rd in pj.rounds %}<button type="button" class="filter-btn" data-sort="{{ rd.id }}" aria-pressed="false" aria-controls="project-teams">{{ rd.name }} order</button>{% endfor %}
-    </div>{% endif %}
+    {% comment %} One "Sort by" menu instead of a row of three buttons (교수 2026-12-15); one option per presentation round of the course, so 26S has no Proposal order {% endcomment %}{% if pj.teams %}<label class="project-sort" hidden><span class="project-sort-label">Sort by</span>
+      <select id="project-sort" aria-controls="project-teams">
+        <option value="team" selected>Team number</option>
+        {% for rd in pj.rounds %}<option value="{{ rd.id }}">{{ rd.name }} order</option>{% endfor %}
+      </select></label>{% endif %}
     </div>
     <div class="section-body">
     {% if pj.sheet %}<p class="project-sheet-note">Teams edit their own entry in the <a href="{{ pj.sheet }}">project sheet <span aria-hidden="true">↗</span></a>.</p>{% endif %}
@@ -80,7 +81,7 @@
     (function () {
       var table = document.getElementById('project-teams');
       var controls = document.querySelector('.project-sort');
-      var buttons = Array.prototype.slice.call(controls.querySelectorAll('[data-sort]'));
+      var select = document.getElementById('project-sort');
       var body = table.tBodies[0];
       var rows = Array.prototype.slice.call(body.rows);
       var status = document.getElementById('project-sort-status');
@@ -144,16 +145,11 @@
           body.appendChild(row);
         });
       }
-      buttons.forEach(function (button) {
-        button.addEventListener('click', function () {
-          sortTeams(button.dataset.sort);
-          status.textContent = 'Teams sorted by ' + button.textContent.toLowerCase() + '.';
-          buttons.forEach(function (other) {
-            other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
-          });
-        });
+      select.addEventListener('change', function () {
+        sortTeams(select.value);
+        status.textContent = 'Teams sorted by ' + select.options[select.selectedIndex].text.toLowerCase() + '.';
       });
-      sortTeams('team');
+      sortTeams(select.value);  // a browser that restores the menu on Back gets the matching order
       controls.hidden = false;
     }());
     </script>{% endif %}

@@ -156,13 +156,13 @@ a.cs-speaker-name:hover { color: var(--accent); }
   .lecture-schedule td.cs-topic[colspan] { padding-bottom: calc(var(--space-3) + 1px); }  /* one-line rows keep 20px under the baseline (their PDF and Reading cells add 2px); a guest row matches it */
   .lecture-schedule .cs-session-meta { margin-left: auto; }  /* if a long title wraps place and time, they stay at the right */
 }
-/* The project Teams table ends its last column on the same end line as the schedule, and its heading carries the same right
-   padding as its cells so the centred FINAL sits over its values (2026-11-03 디자인 검토). */
+/* The project Teams table runs its last column to the row's own 12px inset, so PROPOSAL and FINAL sit at the right edge under
+   the Sort by menu instead of 64px in (교수 2026-12-15); the heading carries the same right padding as its cells so the centred
+   FINAL sits over its values (2026-11-03 디자인 검토). */
 @media (min-width: 681px) {
   .project-teams { --cs-end: var(--space-3); }
   .project-teams :is(th, td):last-child { padding-right: var(--cs-end); }
 }
-@media (min-width: 1000px) { .project-teams { --cs-end: 64px; } }
 @media (min-width: 1000px) {
   .lecture-schedule { --cs-reading: 176px; --cs-end: 64px; }  /* PDF text to Reading text about 54px, 64px end margin; 176px holds "MLSD Lec 1 – 2" with thin-space ranges (2026-11-24) */
 }
@@ -196,9 +196,9 @@ a.cs-title:hover { color: var(--accent); }
 .project-sort[hidden] { display: none; }
 .project-teams-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-bottom: var(--space-5); }  /* Teams on the left, sort at the end of the same line, so the sheet notice leads straight into the table (교수 2026-12-15) */
 .project-teams-head h2, .project-teams-head .project-sort { margin-bottom: 0; }
-@media (max-width: 680px) { .project-teams-head { row-gap: var(--space-3); } .project-teams-head .project-sort { column-gap: var(--space-4); } }  /* phones: the sort drops under Teams; three buttons fit one line at 16px apart even on a 360px phone, where the site's 8px (kept for Seminar's four filters) ran the labels together (2026-12-15 디자인 검토) */
-.project-sort .filter-btn { position: relative; }
-.project-sort .filter-btn::before { content: ""; position: absolute; inset: -4px -8px; }  /* a 44px-tall touch area (36px button + 4px above and below) without moving the buttons; 8px each side meets but never overlaps at the 16px phone gap (교수 2026-12-15) */
+.project-sort { display: inline-flex; align-items: baseline; gap: var(--space-2); color: var(--muted); font-size: var(--text-meta); }
+.project-sort select { appearance: none; -webkit-appearance: none; min-height: 44px; margin: -12px 0; padding: 0 22px 0 0; border: 0; background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%23a61955' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right center; color: var(--accent); font: inherit; font-size: var(--text-control); font-weight: var(--weight-emphasis); text-align: right; text-align-last: right; cursor: pointer; }  /* Sort by [Team number v]: a native menu that reads as text with a chevron, like the site's text-only controls; as wide as its longest option and right-aligned, so Sort by and the chevron never move when the choice changes; 44px tall to touch, pulled back so the line stays the same height (교수 2026-12-15) */
+.project-sort select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--radius-1); }
 .project-teams .cs-n { padding-left: var(--space-3); }
 .project-sheet-note { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); background: var(--accent-soft); border-radius: var(--radius-2); font-size: var(--text-body); }  /* students act here, so it reads as a notice */
 .project-sheet-note a { color: var(--accent); font-weight: var(--weight-heading);  white-space: nowrap; }

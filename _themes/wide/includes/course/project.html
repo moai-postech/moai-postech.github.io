@@ -62,14 +62,14 @@
     {% if pj.sheet %}<p class="project-sheet-note">Teams edit their own entry in the <a href="{{ pj.sheet }}">project sheet <span aria-hidden="true">↗</span></a>.</p>{% endif %}
     {% if pj.teams %}
     <table class="course-schedule project-teams" id="project-teams" aria-labelledby="teams-heading" data-sort="team">
-      <thead><tr><th scope="col" class="cs-n">Team</th><th scope="col">Project</th>{% for rd in pj.rounds %}<th scope="col" class="project-round" data-round-id="{{ rd.id }}">{{ rd.name }}</th>{% endfor %}</tr></thead>
+      <thead><tr><th scope="col" class="cs-n" data-round-id="team">Team</th><th scope="col">Project</th>{% for rd in pj.rounds %}<th scope="col" class="project-round" data-round-id="{{ rd.id }}">{{ rd.name }}</th>{% endfor %}</tr></thead>
       <tbody>
       {% assign sorted_teams = pj.teams | sort: "n" %}
       {% for t in sorted_teams %}<tr class="tone-guest" data-team="{{ t.n }}">
         <td class="cs-n">{{ t.n }}</td>
         <td class="cs-topic">{% if t.url %}<a class="cs-title" href="{{ t.url }}">{{ t.title }}</a>{% else %}<span class="cs-title">{{ t.title }}</span>{% endif %}{% if t.members %}<span class="cs-speaker">{{ t.members | join: ", " }}</span>{% endif %}</td>
         {% for rd in pj.rounds %}{% assign x = t[rd.id] %}<td class="project-round" data-round="{{ rd.name }}" data-round-id="{{ rd.id }}" data-date="{% if x.date %}{{ x.date | date: "%Y-%m-%d" }}{% endif %}" data-order="{{ x.order }}">
-          {% if x.date or x.order or rd.date_placeholder %}<span class="project-when"><span class="project-date">{% if x.date %}{{ x.date | date: "%m/%d" }}{% elsif rd.date_placeholder %}Date {{ rd.date_placeholder }}{% endif %}{% if x.order %}{% if x.date or rd.date_placeholder %} · {% endif %}</span><span class="project-order">#{{ x.order }}</span>{% endif %}</span>{% endif %}
+          {% if x.date or x.order or rd.date_placeholder %}<span class="project-when"><span class="project-date">{% if x.date %}{{ x.date | date: "%m/%d" }}{% elsif rd.date_placeholder %}Date {{ rd.date_placeholder }}{% endif %}{% if x.order %}{% if x.date or rd.date_placeholder %}<span aria-hidden="true"> · </span>{% endif %}</span><span class="project-order"><span class="visually-hidden">order </span>#{{ x.order }}</span>{% endif %}</span>{% endif %}
           {% if x.slides or x.demo %}<span class="project-materials">{% if x.slides %}<a class="project-pdf" href="{{ x.slides }}" aria-label="Team {{ t.n }} {{ rd.name }} slides (PDF)">PDF</a>{% endif %}{% if x.demo %}<a class="project-pdf" href="{{ x.demo }}" aria-label="Team {{ t.n }} {{ rd.name }} demo">Demo</a>{% endif %}</span>{% endif %}
         </td>{% endfor %}
       </tr>
@@ -103,6 +103,7 @@
         tr.className = 'course-part-row tone-guest project-day';
         var th = document.createElement('th');
         th.colSpan = columns;
+        th.scope = 'rowgroup';
         th.innerHTML = '<span class="cp-name"></span><span class="cp-span"></span>';
         th.firstChild.textContent = dayName(iso);
         th.lastChild.textContent = count + (count === 1 ? ' team' : ' teams');
@@ -131,23 +132,27 @@
           cell.classList.toggle('is-sort-key', cell.dataset.roundId === round);
           if (cell.tagName === 'TH') { if (cell.dataset.roundId === round) cell.setAttribute('aria-sort', 'ascending'); else cell.removeAttribute('aria-sort'); }
         });
-        var numberHead = table.tHead.rows[0].cells[0];
-        if (round === 'team') numberHead.setAttribute('aria-sort', 'ascending'); else numberHead.removeAttribute('aria-sort');
-        Array.prototype.slice.call(body.querySelectorAll('.project-day')).forEach(function (row) { row.remove(); });
+        Array.prototype.slice.call(table.querySelectorAll('.project-day')).forEach(function (row) { row.remove(); });
+        Array.prototype.slice.call(table.tBodies, 1).forEach(function (group) { group.remove(); });  // one tbody per presentation day, so its header row (scope=rowgroup) labels exactly that day's teams
         var counts = {};
         if (round !== 'team') rows.forEach(function (row) { var d = dateOf(row, round); counts[d] = (counts[d] || 0) + 1; });
         var grouped = round !== 'team' && Object.keys(counts).some(Boolean);
-        var last = null;
+        var last = null, group = body, first = true;
         rows.forEach(function (row) {
           var d = grouped ? dateOf(row, round) : null;
-          if (grouped && d !== last) body.appendChild(dayRow(d, counts[d]));
+          if (grouped && (first || d !== last)) {
+            if (!first) { group = document.createElement('tbody'); table.appendChild(group); }
+            group.appendChild(dayRow(d, counts[d]));
+          }
+          first = false;
           last = d;
-          body.appendChild(row);
+          group.appendChild(row);
         });
       }
       select.addEventListener('change', function () {
         sortTeams(select.value);
-        status.textContent = 'Teams sorted by ' + select.options[select.selectedIndex].text.toLowerCase() + '.';
+        var dayCount = table.querySelectorAll('.project-day').length;
+        status.textContent = 'Teams sorted by ' + select.options[select.selectedIndex].text.toLowerCase() + (dayCount ? ', ' + dayCount + (dayCount === 1 ? ' day.' : ' days.') : '.');
       });
       sortTeams(select.value);  // a browser that restores the menu on Back gets the matching order
       controls.hidden = false;

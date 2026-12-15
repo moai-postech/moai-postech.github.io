@@ -194,21 +194,23 @@ a.cs-title:hover { color: var(--accent); }
 }
 .course-sheet { display: inline-flex; align-items: baseline; gap: var(--space-1); margin-left: auto; color: var(--accent); white-space: nowrap; }
 .project-sort[hidden] { display: none; }
-.project-teams-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-bottom: var(--space-5); }  /* Teams on the left, sort at the end of the same line, so the sheet notice leads straight into the table (교수 2026-12-15) */
+.project-teams-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-bottom: var(--space-4); }  /* Teams on the left, sort at the end of the same line, so the sheet notice leads straight into the table (교수 2026-12-15) */
 .project-teams-head h2, .project-teams-head .project-sort { margin-bottom: 0; }
-.project-sort { display: inline-flex; align-items: baseline; gap: var(--space-2); color: var(--muted); font-size: var(--text-meta); }
-.project-sort select { appearance: none; -webkit-appearance: none; min-height: 44px; margin: -12px 0; padding: 0 22px 0 0; border: 0; background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%23a61955' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right center; color: var(--accent); font: inherit; font-size: var(--text-control); font-weight: var(--weight-emphasis); text-align: right; text-align-last: right; cursor: pointer; }  /* Sort by [Team number v]: a native menu that reads as text with a chevron, like the site's text-only controls; as wide as its longest option and right-aligned, so Sort by and the chevron never move when the choice changes; 44px tall to touch, pulled back so the line stays the same height (교수 2026-12-15) */
-.project-sort select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--radius-1); }
+.project-sort { display: inline-flex; align-items: center; gap: var(--space-3); color: var(--muted); font-size: var(--text-meta); }  /* 12px between Sort by and the menu: at 8px the label ran into the value (교수 2026-12-15) */
+.project-sort select { appearance: none; -webkit-appearance: none; min-height: 44px; padding: 0 36px 0 var(--space-4); border: 1px solid color-mix(in srgb, var(--muted) 55%, white); border-radius: 999px; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%23a61955' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right var(--space-4) center; color: var(--text); font: inherit; font-size: var(--text-control); font-weight: var(--weight-emphasis); cursor: pointer; }  /* Sort by [Team number v] (교수 2026-12-15): a grey pill like the site's subnav with a hairline edge makes the menu read as one control next to its label without a heavy form-field look; the box is as wide as the longest option, so Sort by, the box and the chevron never move when the choice changes, and the spare width is inside the box instead of a gap after the label; dark text in the box so it reads as a control, not a link, with the accent kept for the chevron; 44px tall to touch on phones and centred on Teams (2026-12-15 디자인 검토) */
+.project-sort select:is(:hover, :focus-visible) { border-color: var(--muted); }  /* the resting edge is about 3:1 so the pill reads as a control (WCAG 1.4.11); hover and keyboard focus darken it alike */
+@media (min-width: 681px) { .project-sort select { min-height: 36px; } }  /* desktop: a pointer needs no 44px, and the pill stays lighter than Teams beside it */
+@media (max-width: 680px) { .project-sort select { font-size: 16px; font-weight: 500; } }  /* iOS Safari zooms the page into any form control under 16px and stays zoomed; a lighter weight keeps the larger pill from outweighing Teams (2026-12-15 디자인 검토) */
+.project-sort select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 999px; }
 .project-teams .cs-n { padding-left: var(--space-3); }
-.project-sheet-note { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); background: var(--accent-soft); border-radius: var(--radius-2); font-size: var(--text-body); }  /* students act here, so it reads as a notice */
+.project-sheet-note { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); background: var(--accent-soft); border-radius: var(--radius-2); font-size: var(--text-body); text-wrap: balance; }  /* students act here, so it reads as a notice; balanced so a phone does not leave "project sheet ↗." alone on line 2 */
 .project-sheet-note a { color: var(--accent); font-weight: var(--weight-heading);  white-space: nowrap; }
 .project-round { width: 1%; white-space: nowrap; }
 @media (min-width: 681px) {
   .project-teams .project-round { min-width: calc(var(--text-meta) * 8); padding-inline: var(--space-4); }
 }
 .project-when { color: var(--muted); font-size: var(--text-meta); font-variant-numeric: tabular-nums; }
-.project-teams td { vertical-align: middle; }  /* title and members on the left, one line per round on the right */
-.project-teams td.project-round { vertical-align: top; }  /* both rounds start on the same line: "Date TBD" sat half a line below "10/20 · #7" when only Proposal had a PDF under it (2026-11-24 review) */
+.project-teams td { vertical-align: baseline; }  /* team number, the title's first line and each round's date or #n share one baseline, so a two-line title no longer floats the number between its lines and the sorted #1 sits on the same line as 12/17 · #3; "Date TBD" stays level with "10/20 · #7" (2026-11-24 review, 2026-12-15 디자인 검토) */
 .project-highlights { display: grid; gap: var(--item-gap); margin: 0; padding: 0; list-style: none; }  /* one card per award: photo left, what and who right */
 .project-highlights > li { display: grid; grid-template-columns: minmax(0, min(32%, var(--project-highlight-photo))) minmax(0, 1fr); gap: var(--space-5); align-items: center; padding: var(--card-padding); background: var(--surface); border-radius: var(--radius-2); }
 .project-highlights img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 35%; border-radius: var(--radius-1); }  /* every highlight image uses the 16:9 slide frame */
@@ -223,13 +225,21 @@ a.cs-title:hover { color: var(--accent); }
 .project-round a { display: block; margin-top: var(--space-1); color: var(--accent); font-size: var(--text-meta); font-weight: var(--weight-emphasis); }  /* PDF under the date and order */
 .project-materials { display: flex; justify-content: center; gap: var(--space-3); margin-top: var(--space-1); }
 .project-materials a { display: inline; margin: 0; }
+@media (min-width: 681px) {
+  .project-materials { flex-direction: column; align-items: center; gap: 2px; }
+  .project-materials a:has(+ a)::before, .project-materials a + a::before { inset: -2px -8px; }  /* PDF over Demo: the two touch areas meet instead of Demo's covering PDF's baseline */  /* PDF keeps the centre of its column in every row and Demo goes under it, instead of the pair pulling PDF 30px left; hanging Demo to the right ran it past the table's edge in the last column (2026-12-15 디자인 검토) */
+}
 .project-day th { padding-top: var(--space-5); }  /* Proposal and Final order: a heading per presentation day, the course schedule's Part row, so the day change is read, not worked out from the dates (2026-12-15 디자인 검토) */
-.project-teams tbody > .project-day:first-child th { padding-top: var(--space-3); }
+.project-teams tbody:first-of-type > .project-day:first-child th { padding-top: var(--space-4); }  /* clear of the dark heading rule, so the two rules do not read as one double line */
 .project-teams thead th.is-sort-key { color: var(--text); }
-.project-teams td.is-sort-key .project-order { color: var(--text); font-size: var(--text-body); font-weight: var(--weight-emphasis); }  /* sorted by a round: its column head and each team's slot in that round stand out, so the table itself says what it is ordered by (2026-12-15 디자인 검토) */
+.project-teams thead th.project-round { position: relative; }
+.project-teams thead th.is-sort-key::after { content: "↓"; content: "↓" / ""; position: absolute; margin-left: var(--space-1); color: var(--accent); }  /* the sorted column says so in its head, not only through the bold #n below; floated so the column keeps its width and nothing under it moves (2026-12-15 디자인 검토) */
+.project-teams thead th.cs-n.is-sort-key::after { content: none; }  /* TEAM is the default order and its numbers already read 1, 2, 3; an arrow there ran into PROJECT. aria-sort still names it (2026-12-15 디자인 검토) */
+.project-round a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.project-teams td.is-sort-key .project-order { color: var(--text); font-weight: var(--weight-emphasis); }  /* sorted by a round: its column head and each team's slot in that round stand out, so the table itself says what it is ordered by; dark and bold at the date's own size, since the body size looked too big (교수 2026-12-15) */
 .project-teams td.is-sort-key .project-date { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }  /* the day heading above already gives the date, so the sorted round shows only its slot (#1); the date stays for screen readers, and the left column is headed Team, so the two numbers are not confused (2026-12-15 디자인 검토) */
 .project-round a { position: relative; }
-.project-round a::before { content: ""; position: absolute; inset: -4px -8px; }  /* PDF and Demo: a larger touch area that fills its own line and stops short of the next round's line; the text stays put (2026-12-15 디자인 검토) */
+.project-round a::before { content: ""; position: absolute; inset: -8px; }  /* PDF and Demo: a larger touch area that fills its own line and stops short of the next round's line; the text stays put (2026-12-15 디자인 검토) */
 
 /* Undergraduate AI Study Schedule: a tab per term. The table columns are fixed so switching terms never moves a column */
 .study-intro { padding-top: var(--space-7); }
@@ -507,7 +517,10 @@ a.cs-title:hover { color: var(--accent); }
   .project-teams:not([data-sort="team"]) td.project-round:not(.is-sort-key) { order: 1; }  /* phones: the round the cards are sorted by comes first under the title */
   .project-round a { display: inline; margin: 0 0 0 var(--space-3); }  /* phones keep one line per round */
   .project-round .project-materials { display: inline-flex; justify-content: flex-start; margin: 0 0 0 var(--space-3); vertical-align: baseline; }
-  .project-round .project-materials a { margin: 0; }
+  .project-round .project-materials a { display: inline-block; padding: 13px 6px; margin: -13px -6px; }  /* the Schedule's thumb-sized PDF target (about 44px tall) around the same text (교수 2026-11-05) */
+  .project-round .project-materials { column-gap: var(--space-3); }
+  .project-round a::before { content: none; }
+  .project-teams td.cs-topic { margin-bottom: 6px; }  /* 8px with the grid gap between the members line and the round lines */
   .project-round::before { display: inline-block; min-width: 6.5em; content: attr(data-round); color: var(--muted); font-size: var(--text-small); font-weight: var(--weight-emphasis); text-transform: uppercase; letter-spacing: .06em; }
 
   .study-table colgroup { display: none; }

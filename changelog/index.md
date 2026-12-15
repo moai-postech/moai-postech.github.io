@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | [Final 프로젝트 제목](2026-12-15-final-project-titles.md) | Sangwoo Mo(sangwoomo) | 26F Project Teams | 2·9·12팀 Final 제목 및 시트 일치 |
 | 2026-12-15 | [Highlights 수상 사진·기사](2026-12-15-project-highlights-news.md) | Sangwoo Mo(sangwoomo) | 26F Project Highlights | 팀 1 시상 사진·언론 기사 연결, 팀 8 기사·사진 미확인 |
 | 2026-12-15 | [Project 팀 정렬](2026-12-15-project-sort.md) | Sangwoo Mo(sangwoomo) | 강의 Project Teams | 팀 번호(기본)·Proposal·Final 발표순서 선택 |
 | 2026-12-10 | [ai-study-sync](2026-12-10-ai-study-sync.md) | GitHub Actions(ai-study-sync) | AI Study | 스터디 시트에서 자동 동기화 |

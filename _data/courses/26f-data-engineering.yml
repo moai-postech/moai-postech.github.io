@@ -370,7 +370,7 @@ project:
         date: "2026-12-15"
         order: 7
     - n: 2
-      title: "LLM-Assisted Financial Risk Monitoring"
+      title: "StockSignal: A Financial Risk Monitoring Application for Korean Stocks"
       members: ["Yassine Essakkati", "Luis Alan", "Jan Saal", "Marc David Sutjipto"]
       proposal:
         date: "2026-10-20"
@@ -440,7 +440,7 @@ project:
         date: "2026-12-15"
         order: 4
     - n: 9
-      title: "Performance History-Based Model Selection for Neonatal EEG Seizure Detection"
+      title: "NEOSelect: Performance History-Based Model Selection for Neonatal EEG Seizure Detection"
       members: ["박민호", "박성범", "이인규", "김민성"]
       proposal:
         date: "2026-10-22"
@@ -470,7 +470,7 @@ project:
         date: "2026-12-15"
         order: 8
     - n: 12
-      title: "Meme Coin Price Data Collection (Quantitative Analysis of Crypto Market)"
+      title: "Digital Asset Treasury Analysis Dashboard"
       members: ["정인하", "김재호", "오승준"]
       proposal:
         date: "2026-10-20"

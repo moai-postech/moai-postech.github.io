@@ -3,7 +3,7 @@
 
 > **한줄 결론: 제출된 Final 8팀 PDF와 12팀 데모 정적 보관본을 사이트에 저장하고 시트의 자료 링크도 사이트 보관본으로 교체한다.**
 
-POSTECH 요구사항: 영향 없음
+POSTECH 요구사항: 보관 데모에도 공통 꼬리말의 P3·P4·P5·P8 유지
 
 ## 요청
 교수가 새 메일을 반영하고 학생 원본 변경·삭제에 영향받지 않도록 자료를 직접 보관하며 시트 링크도 사이트로 바꾸도록 지시했다.
@@ -30,3 +30,7 @@ Final 미제출 9팀은 이후 제출 때 같은 기준으로 보관한다. 시�
 
 ## 동시 작업 분리
 - 같은 COURSE.md에서 진행 중이던 Highlights 규칙 변경은 이번 보관 작업과 무관해 작업 폴더에 보존하고 게시 변경에서 제외했다.
+
+## 보관본 생성과 학교 꼬리말
+- tools/archive_demo.py가 원문 페이지·자산을 수집하고 지연 렌더링 본문을 정적 HTML로 복원한다. 사이트 빌드 결과의 공통 꼬리말을 재사용해 학교 로고·개인정보·연구실 홈 링크를 보존한다.
+- 재현 명령: `python3 tools/archive_demo.py https://navrift.vercel.app teaching/26f-data-engineering/project/demo/team12 --date 2026-12-15` (BeautifulSoup가 있는 Python, 기존 사이트 빌드 필요).

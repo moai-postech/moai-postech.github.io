@@ -369,6 +369,7 @@ project:
       final:
         date: "2026-12-15"
         order: 7
+        slides: "teaching/26f-data-engineering/project/final/final_team01.pdf"
     - n: 2
       title: "StockSignal: A Financial Risk Monitoring Application for Korean Stocks"
       members: ["Yassine Essakkati", "Luis Alan", "Jan Saal", "Marc David Sutjipto"]
@@ -379,6 +380,7 @@ project:
       final:
         date: "2026-12-15"
         order: 2
+        slides: "teaching/26f-data-engineering/project/final/final_team02.pdf"
     - n: 3
       title: "Conference Networking Assistant"
       members: ["하준엽", "이진우", "김제성", "이중재"]
@@ -409,6 +411,7 @@ project:
       final:
         date: "2026-12-15"
         order: 6
+        slides: "teaching/26f-data-engineering/project/final/final_team05.pdf"
     - n: 6
       title: "Unsupervised Anomaly Detection and Analysis of Stable Operating Conditions in a Spot-Welding Process"
       members: ["조해인", "강태훈", "박태의", "이다연", "이희재"]
@@ -419,6 +422,7 @@ project:
       final:
         date: "2026-12-15"
         order: 9
+        slides: "teaching/26f-data-engineering/project/final/final_team06.pdf"
     - n: 7
       title: "Multi-Agent LLM System for Port Data Analytics"
       members: ["선신욱", "조성범", "이창희", "윤수원"]
@@ -430,7 +434,7 @@ project:
         date: "2026-12-17"
         order: 7
     - n: 8
-      title: "RecallLink: Cross-Border Recall Monitoring Database for Korean Safety Agencies"
+      title: "RecallLink: Cross-Border Recall Monitoring Database for Korean Product Safety Agencies"
       members: ["박준희", "이승아", "엄희선", "이신영", "박규진"]
       proposal:
         date: "2026-10-22"
@@ -439,6 +443,7 @@ project:
       final:
         date: "2026-12-15"
         order: 4
+        slides: "teaching/26f-data-engineering/project/final/final_team08.pdf"
     - n: 9
       title: "NEOSelect: Performance History-Based Model Selection for Neonatal EEG Seizure Detection"
       members: ["박민호", "박성범", "이인규", "김민성"]
@@ -449,6 +454,7 @@ project:
       final:
         date: "2026-12-15"
         order: 5
+        slides: "teaching/26f-data-engineering/project/final/final_team09.pdf"
     - n: 10
       title: "Parking Ordinance Impact Explorer"
       members: ["이다민", "김소현", "류지희"]
@@ -479,6 +485,8 @@ project:
       final:
         date: "2026-12-15"
         order: 1
+        slides: "teaching/26f-data-engineering/project/final/final_team12.pdf"
+        demo: "teaching/26f-data-engineering/project/demo/team12/index.html"
     - n: 13
       title: "Advice and Paper Recommendations from Experience Paths"
       members: ["김진오", "남승범", "강상훈", "안세혁"]
@@ -499,6 +507,7 @@ project:
       final:
         date: "2026-12-15"
         order: 3
+        slides: "teaching/26f-data-engineering/project/final/final_team14.pdf"
     - n: 15
       title: "Long-Tail Analysis in Medical Dataset and Synthetic Data Generation"
       members: ["손장원", "구자빈", "엄희규"]

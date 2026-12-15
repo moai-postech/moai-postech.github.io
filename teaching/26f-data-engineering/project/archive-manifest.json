@@ -1,0 +1,90 @@
+[
+  {
+    "team": 1,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team01.pdf",
+    "source": "https://drive.google.com/file/d/1GxLOsU-j77Mw38RMPRGm_b7vAD1nhUfm/view",
+    "received_date": "2026-12-15",
+    "original_sha256": "b70af54ede774ad5168b1aae4ab531166486a21830badb15d2069696cade292d",
+    "archived_sha256": "1c3883362982a14bea3c0191a91bfe82bf07e2412a6ea99d262c03f84c00a7af",
+    "archived_bytes": 989547,
+    "pages": 22
+  },
+  {
+    "team": 2,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team02.pdf",
+    "source": "https://drive.google.com/file/d/15C-pny3xw4zFCuPMjTB1m0MEBhFafzNb/view",
+    "received_date": "2026-12-15",
+    "original_sha256": "658e0fc941c787c1a198b719394e68d40a6d0d7cabc208f391f6479c77f9372a",
+    "archived_sha256": "9c8ad192ec35f9b41790a62a7411441e146e4b7a28f91a1cceba7577c3ee5a7f",
+    "archived_bytes": 1405745,
+    "pages": 25
+  },
+  {
+    "team": 5,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team05.pdf",
+    "source": "https://drive.google.com/file/d/1KXbAyGSUuY3_PWx3DVRBXv7FLN9FSW1o/view",
+    "received_date": "2026-12-15",
+    "original_sha256": "b294b4358b9f376f2987a712d74203a7a984cd073ad37db3fcc524904a9b2555",
+    "archived_sha256": "2b60dbba5610edab5ff2d6abd535c42966f5232674608a0f30f51f5030992eaa",
+    "archived_bytes": 2604611,
+    "pages": 19
+  },
+  {
+    "team": 6,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team06.pdf",
+    "source": "https://drive.google.com/file/d/1QKyh8j9qUnda8ZRDniXT6uG7a6kVEkO0/view",
+    "received_date": "2026-12-15",
+    "original_sha256": "6ea1d939b60e1ac59b067a7d585c687431c11d0b165d6add81515eeae6daf828",
+    "archived_sha256": "82a905871e73bfded5da42c3fedff13def609f43e1c7b11de0b3aa2b9a873660",
+    "archived_bytes": 723055,
+    "pages": 23
+  },
+  {
+    "team": 8,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team08.pdf",
+    "source": "Email attachment received 2026-12-15: Final_RecallLink_Junpark Presentation_261215.pdf",
+    "received_date": "2026-12-15",
+    "original_sha256": "067ee2e7f9c9494863906633fdef08f6ce4b084df612da291a3b28db4d9050e6",
+    "archived_sha256": "1c66cbc8c05600d8c3e14d592f0ecc76eda021472fa865eef5f49e908386e018",
+    "archived_bytes": 1926233,
+    "pages": 21
+  },
+  {
+    "team": 9,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team09.pdf",
+    "source": "https://drive.google.com/file/d/10B4GzYQosapD8uWK5TxaqnndjT7ky3QR/view",
+    "received_date": "2026-12-15",
+    "original_sha256": "0f20ad8e913a966e314412e73138a9404b7bc9ef2543b0a2f30dbad92b73393d",
+    "archived_sha256": "0f20ad8e913a966e314412e73138a9404b7bc9ef2543b0a2f30dbad92b73393d",
+    "archived_bytes": 1608913,
+    "pages": 20
+  },
+  {
+    "team": 12,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team12.pdf",
+    "source": "https://drive.google.com/file/d/1l0TleShyYRcPYWib2PsfOzY7CgrNIldc/view",
+    "received_date": "2026-12-15",
+    "original_sha256": "0ce85beb9a06871ad013e2c971b0b90f1e6db49c1ccdc18acfd35a8b750866c1",
+    "archived_sha256": "75fd4622977cad1bda12107eaf01387d0d094eed655240c91ce4370e97f692ed",
+    "archived_bytes": 419480,
+    "pages": 9
+  },
+  {
+    "team": 14,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team14.pdf",
+    "source": "https://drive.google.com/file/d/16pz48_I7ZcM_WVkOphHJVppsaheDv7U9/view",
+    "received_date": "2026-12-15",
+    "original_sha256": "62c18eff652235dedd80b8d346b1f116f1b6e29988be8a0e62d0c6c5a9ec9237",
+    "archived_sha256": "c1c1c931f160f352cc895265df7456f8ed3686087cc57229b7efe3f001a5a539",
+    "archived_bytes": 3911771,
+    "pages": 16
+  }
+]

@@ -1,0 +1,152 @@
+{
+  "source": "https://navrift.vercel.app",
+  "archived_date": "2026-12-15",
+  "mode": "static snapshot",
+  "limitations": [
+    "No live quotes, server API, or client-side interactive controls."
+  ],
+  "pages": [
+    {
+      "source": "https://navrift.vercel.app/",
+      "file": "index.html",
+      "sha256_original": "b7543154eecfaa9f22571517e06729ec549a3bd3d74c1619e072f1a1c9bff9db"
+    },
+    {
+      "source": "https://navrift.vercel.app/brief?date=2026-12-14&move=-20",
+      "file": "brief_f2b0614055.html",
+      "sha256_original": "373f239e5aea5cb742771597430095225add113b307e5dafa9313a893d063938"
+    },
+    {
+      "source": "https://navrift.vercel.app/company/DFDV",
+      "file": "company_DFDV.html",
+      "sha256_original": "27e1b3e75b34477153fb52d1044e5142264552ffa2aae71b31b0032eaf68d864"
+    },
+    {
+      "source": "https://navrift.vercel.app/company/FWDI",
+      "file": "company_FWDI.html",
+      "sha256_original": "57a7a6a4d756a2a7f3e546062a2b155ae77ea684fc41a74de9ac6a6be70d2895"
+    },
+    {
+      "source": "https://navrift.vercel.app/company/HSDT",
+      "file": "company_HSDT.html",
+      "sha256_original": "a4f9b4c72f015b9c04d8d90ee7e8ad1c8947c4aaf37e5cbb8ba4a513b3a759c6"
+    },
+    {
+      "source": "https://navrift.vercel.app/company/KIDZ",
+      "file": "company_KIDZ.html",
+      "sha256_original": "1bbe7a2861e0994415a94bbac8a3c449ea2f419c611700be902ed52c88a0d530"
+    },
+    {
+      "source": "https://navrift.vercel.app/company/STKE",
+      "file": "company_STKE.html",
+      "sha256_original": "25d3a5b7cf106d75f6539b4db7fe518cf672d7dcb840e4fba90c5899e7d818ef"
+    },
+    {
+      "source": "https://navrift.vercel.app/company/UPXI",
+      "file": "company_UPXI.html",
+      "sha256_original": "7f5c242bb4f6ddc3d4341af5e5d25b705a5a32dc4d8cd280dce570677445a6aa"
+    },
+    {
+      "source": "https://navrift.vercel.app/disclaimer",
+      "file": "disclaimer.html",
+      "sha256_original": "c771279de0d93ec1f92f4074568c7324affdc891ec7374ca61cb993da0d835eb"
+    },
+    {
+      "source": "https://navrift.vercel.app/methodology",
+      "file": "methodology.html",
+      "sha256_original": "f7f85e505c38e9ba5a36425c33f6c4fd0e5844fbbbaf8822160a5fe71da11cd4"
+    },
+    {
+      "source": "https://navrift.vercel.app/onchain",
+      "file": "onchain.html",
+      "sha256_original": "54873f5565aff0360e93a1bd5cdc6e7091a5b3164b09fcd516ab579c50bd5063"
+    },
+    {
+      "source": "https://navrift.vercel.app/stress",
+      "file": "stress.html",
+      "sha256_original": "80edf121913158a7c9dc93efef1b8c16b66c45deea470f1425dbfee175bf2809"
+    }
+  ],
+  "assets": [
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/chunks/44wbx6xan99h6.css",
+      "file": "assets/10d0a6626b0239.css",
+      "sha256_original": "72052fcb0c0d63e565d5d5ddb9ae142ed7fa8790ea5c85212b1a9066b3ffdb24"
+    },
+    {
+      "source": "https://navrift.vercel.app/apple-icon.png?apple-icon.3nz162hpqoq9y.png",
+      "file": "assets/deff1743d83f2e.png",
+      "sha256_original": "50cd895ba100285554c6f09987404ad325509080a79c1751d72e36b8d8a06e5e"
+    },
+    {
+      "source": "https://navrift.vercel.app/coingecko.svg",
+      "file": "assets/974ab51d1ec37d.svg",
+      "sha256_original": "b7ff10ad01a7ecb3714fcd8f069f7df6a44c4e72229e8f7fe662c0305ce523e9"
+    },
+    {
+      "source": "https://navrift.vercel.app/favicon.ico?favicon.1ln-p523t2gz3.ico",
+      "file": "assets/659e7a031843c1.ico",
+      "sha256_original": "aaa291421130a5f701d3e4877773025cc4c6012deee7c11bd79e54993b3c0aea"
+    },
+    {
+      "source": "https://navrift.vercel.app/icon.svg",
+      "file": "assets/14cf2fbfe36258.svg",
+      "sha256_original": "e968a895f2d67e0a10bb2df030bb7c41d3f9d2a2f8032f049b2ab607865eb0c2"
+    },
+    {
+      "source": "https://navrift.vercel.app/icon.svg?icon.3oovru3pph280.svg",
+      "file": "assets/224db6a630adce.svg",
+      "sha256_original": "e968a895f2d67e0a10bb2df030bb7c41d3f9d2a2f8032f049b2ab607865eb0c2"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-mono-latin-400-normal.13np95saf7dt6.woff2",
+      "file": "assets/df831aee0e61c0.woff2",
+      "sha256_original": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-mono-latin-400-normal.3wwvr_vgpyyuf.woff",
+      "file": "assets/8fe22ab8f5b894.woff",
+      "sha256_original": "57650dc92f3665d38e6090ee3bd94d083add53a2e8f54eb7d7c89bad63b2c578"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-mono-latin-500-normal.0zwnq27r-j9vw.woff",
+      "file": "assets/d2a657a6988e7c.woff",
+      "sha256_original": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-mono-latin-500-normal.2dt2jg2ufszhu.woff2",
+      "file": "assets/e4e7f0ad47b353.woff2",
+      "sha256_original": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-sans-cyrillic-ext-wght-normal.2v1o51uc2kchm.woff2",
+      "file": "assets/a3458606a2aabf.woff2",
+      "sha256_original": "7d0037a170882a49e65a45c38ef195237bb07b1cc791d078379f0ac0d7ae1935"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-sans-cyrillic-wght-normal.40fhna1udykyx.woff2",
+      "file": "assets/bbef9b55f7439c.woff2",
+      "sha256_original": "9409ee21811f0f5272b7e1d828fe8838005b0573481ef906e7e55b63f6610ab0"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-sans-greek-wght-normal.27bif0w39buap.woff2",
+      "file": "assets/8e5c3d9e8014c2.woff2",
+      "sha256_original": "f598dd0700f155e2facfaa8ecfacace397d4c2c153e9ce37ab7ad310e8505bc2"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-sans-latin-ext-wght-normal.1l408xhqv1p1x.woff2",
+      "file": "assets/9a465a3030124c.woff2",
+      "sha256_original": "d160e20920ae4d6556518d352d3af27a74e9b0de3d8fe17b1c1044fc75aa2f81"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-sans-latin-wght-normal.1-vxdsykms0gx.woff2",
+      "file": "assets/3ae31a9373a365.woff2",
+      "sha256_original": "e2291e842cf5af167122a22881a740c7f2dda7716f1e8cd76680264f4a859470"
+    },
+    {
+      "source": "https://navrift.vercel.app/_next/static/immutable/media/ibm-plex-sans-vietnamese-wght-normal.2j8_frj6hvgv_.woff2",
+      "file": "assets/82f174ac7b09f2.woff2",
+      "sha256_original": "73e7f7b1c980416ae0c2461268b14c7cfcce0668e683dc43fbb11a82a227b9f2"
+    }
+  ]
+}

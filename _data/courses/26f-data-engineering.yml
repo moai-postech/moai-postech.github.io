@@ -355,7 +355,8 @@ project:
     - title: "5th Place, DATA·AI Analysis Competition"
       when: "Korea Coast Guard Commissioner's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-competition.jpg"
-      photo_alt: "Team 1's icing risk map of the Jeonbuk expressways, from their final competition slides"
+      photo_alt: "Team 1 holding the Korea Coast Guard Commissioner's Award at the DATA·AI Analysis Competition ceremony"
+      url: "https://ccnnews.co.kr/news/articleView.html?idxno=418543"
       text: "Team 1 grew their course project into an AI map that estimates road ice every 100 m along the Jeonbuk expressways, even on stretches with no road sensor. It competed among 1,099 participants in a national competition hosted by KISTI."
   teams:
     - n: 1

@@ -197,6 +197,8 @@ a.cs-title:hover { color: var(--accent); }
 .project-teams-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-bottom: var(--space-5); }  /* Teams on the left, sort at the end of the same line, so the sheet notice leads straight into the table (교수 2026-12-15) */
 .project-teams-head h2, .project-teams-head .project-sort { margin-bottom: 0; }
 @media (max-width: 680px) { .project-teams-head { row-gap: var(--space-3); } .project-teams-head .project-sort { column-gap: var(--space-4); } }  /* phones: the sort drops under Teams; three buttons fit one line at 16px apart even on a 360px phone, where the site's 8px (kept for Seminar's four filters) ran the labels together (2026-12-15 디자인 검토) */
+.project-sort .filter-btn { position: relative; }
+.project-sort .filter-btn::before { content: ""; position: absolute; inset: -4px -8px; }  /* a 44px-tall touch area (36px button + 4px above and below) without moving the buttons; 8px each side meets but never overlaps at the 16px phone gap (교수 2026-12-15) */
 .project-teams .cs-n { padding-left: var(--space-3); }
 .project-sheet-note { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); background: var(--accent-soft); border-radius: var(--radius-2); font-size: var(--text-body); }  /* students act here, so it reads as a notice */
 .project-sheet-note a { color: var(--accent); font-weight: var(--weight-heading);  white-space: nowrap; }
@@ -221,6 +223,13 @@ a.cs-title:hover { color: var(--accent); }
 .project-round a { display: block; margin-top: var(--space-1); color: var(--accent); font-size: var(--text-meta); font-weight: var(--weight-emphasis); }  /* PDF under the date and order */
 .project-materials { display: flex; justify-content: center; gap: var(--space-3); margin-top: var(--space-1); }
 .project-materials a { display: inline; margin: 0; }
+.project-day th { padding-top: var(--space-5); }  /* Proposal and Final order: a heading per presentation day, the course schedule's Part row, so the day change is read, not worked out from the dates (2026-12-15 디자인 검토) */
+.project-teams tbody > .project-day:first-child th { padding-top: var(--space-3); }
+.project-teams thead th.is-sort-key { color: var(--text); }
+.project-teams td.is-sort-key .project-order { color: var(--text); font-size: var(--text-body); font-weight: var(--weight-emphasis); }  /* sorted by a round: its column head and each team's slot in that round stand out, so the table itself says what it is ordered by (2026-12-15 디자인 검토) */
+.project-teams td.is-sort-key .project-date { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }  /* the day heading above already gives the date, so the sorted round shows only its slot (#1); the date stays for screen readers, and the left column is headed Team, so the two numbers are not confused (2026-12-15 디자인 검토) */
+.project-round a { position: relative; }
+.project-round a::before { content: ""; position: absolute; inset: -4px -8px; }  /* PDF and Demo: a larger touch area that fills its own line and stops short of the next round's line; the text stays put (2026-12-15 디자인 검토) */
 
 /* Undergraduate AI Study Schedule: a tab per term. The table columns are fixed so switching terms never moves a column */
 .study-intro { padding-top: var(--space-7); }
@@ -493,6 +502,8 @@ a.cs-title:hover { color: var(--accent); }
   .project-round { grid-column: 1 / -1; }
   .project-teams .cs-n:not(:empty) ~ .project-round { grid-column: 2; }  /* PROPOSAL and FINAL start under the team title like PDF under a lecture title (2026-11-24 review) */
   .project-round:empty { display: none !important; }
+  .project-round .project-when { display: inline-block; min-width: 4.8em; }  /* phones: PDF starts at the same place on every round line, whether it shows 12/15 · #7 or only #1 (2026-12-15 디자인 검토) */
+  .project-teams:not([data-sort="team"]) td.project-round:not(.is-sort-key) { order: 1; }  /* phones: the round the cards are sorted by comes first under the title */
   .project-round a { display: inline; margin: 0 0 0 var(--space-3); }  /* phones keep one line per round */
   .project-round .project-materials { display: inline-flex; justify-content: flex-start; margin: 0 0 0 var(--space-3); vertical-align: baseline; }
   .project-round .project-materials a { margin: 0; }

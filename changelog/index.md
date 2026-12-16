@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | [Winter School 빼기](2026-12-16-talks-drop-winter-school.md) | Sangwoo Mo(sangwoomo) | Research | Invited Talks 에서 2025 KSS Winter School 을 다시 뺌 |
 | 2026-12-16 | [Instruct2Alert 링크](2026-12-16-instruct2alert-links.md) | Sangwoo Mo(sangwoomo) | Home, People | News·Other Mentees 에 WACV'27 arXiv, 손으로 거는 예외 규칙 |
 | 2026-12-16 | [Media 기사 추가](2026-12-16-media-veritas.md) | Sangwoo Mo(sangwoomo) | Home | NeurIPS 2026 공동연구팀 기사 추가(한국기술뉴스) |
 | 2026-12-15 | [논문 링크를 정본에서](2026-12-15-paper-links-from-publications.md) | Sangwoo Mo(sangwoomo) | Home, Research | Home·Research 칩이 publications.yml 의 arXiv 를 따라가게, ActPer·I2A 링크 복구 |

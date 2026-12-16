@@ -5,7 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
-| 2026-12-16 | [News 링크 범위](2026-12-16-news-link-scope.md) | Sangwoo Mo(sangwoomo) | Home | WACV'27 소식의 링크를 safety monitoring 에만 |
+| 2026-12-16 | [News 링크 범위](2026-12-16-news-link-scope.md) | Sangwoo Mo(sangwoomo) | Home | 링크 안 괄호 덧말을 모두 링크 밖으로(News, Mentees) |
 | 2026-12-16 | [Focus 제목 줄바꿈](2026-12-16-focus-title-wrap.md) | Sangwoo Mo(sangwoomo) | Home | 줄바꿈 세 안 렌더 비교, 지금 방식 유지 |
 | 2026-12-16 | [Fall 2025 3단계 이름](2026-12-16-study-fall-2025-unified.md) | Sangwoo Mo(sangwoomo) | Teaching | AI Study Fall 2025 Part 3 를 Unified Models 로 |
 | 2026-12-16 | [Winter School 빼기](2026-12-16-talks-drop-winter-school.md) | Sangwoo Mo(sangwoomo) | Research | Invited Talks 에서 2025 KSS Winter School 을 다시 뺌 |

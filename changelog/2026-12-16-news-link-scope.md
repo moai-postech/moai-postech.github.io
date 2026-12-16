@@ -1,7 +1,11 @@
 # 2026-12-16 News 링크 범위
-작성자: Sangwoo Mo(sangwoomo) | 대상: `_data/news.yml` | 도구: Claude Code
+작성자: Sangwoo Mo(sangwoomo) | 대상: `_data/news.yml`, `_data/members.yml`, `_themes/wide/includes/theme.css` | 도구: Claude Code
 
-> **한줄 결론: WACV'27 소식의 arXiv 링크를 `safety monitoring` 에만 걸고 `(application)` 은 링크 밖으로 뺐다.**
+> **한줄 결론: 링크 안의 괄호 덧말을 모두 링크 밖으로 뺐다. 링크는 이름에만 걸린다.**
 
 - 교수 요청: "링크는 safety monitoring 에만 다는 걸로".
-- 같은 꼴의 EMNLP'26 `VLM reasoning (oral)` 은 요청 범위가 아니라 그대로 두었다.
+- 첫 push 는 WACV'27 소식 하나만 고쳤다. 이어서 교수 "나머지 () 도 마찬가지".
+- 고친 곳: News `VLM reasoning (oral)`, `SP4V (structural priors for vision)`, Other Mentees `WACV'27 (application)`, `EMNLP'26 (oral)`, `CVPR'24 (highlight)`.
+- 쓰이지 않게 된 `.link-aside` 스타일(`_themes/wide/includes/theme.css`)을 지웠다. 10-21 결정(괄호는 링크 안에 두되 색칠하지 않음)을 대체한다.
+- 그대로 둔 것: 이름의 일부인 워크숍 약칭 `(SP4V)`, `(PixFoundation)`, `(POETS)` 와 `X (Twitter)`.
+- 규칙: `AGENTS.md` 논문 링크 항목에 한 줄 보탰다.

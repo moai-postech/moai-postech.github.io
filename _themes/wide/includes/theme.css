@@ -285,7 +285,6 @@ a.focus-paper:hover { color: var(--accent); text-decoration: none; }
 .media-source { margin-inline-start: var(--space-2); color: var(--muted); font-size: var(--text-meta); white-space: nowrap; }
 .news li:first-child { padding-top: 0; }
 .news time { color: var(--muted); font-size: var(--text-meta); font-variant-numeric: tabular-nums; }
-.link-aside { color: var(--text); }  /* a parenthetical inside a link, e.g. "(oral)": part of the link, but not painted */
 .news .muted { margin-left: var(--space-2); font-size: var(--text-meta); }
 .item-list li { display: flex; align-items: baseline; gap: var(--space-1) var(--space-6); padding: var(--row-gap) 0; }
 .item-list li:first-child { padding-top: 0; }

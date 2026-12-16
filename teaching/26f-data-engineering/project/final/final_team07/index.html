@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Agent LLM System for Port Data Analytics</title>
+<meta name="claude:search" content="A final project slide deck about a multi-agent LLM system that answers plain-language questions on Busan Port statistics with cited documents, validated SQL, tables and charts. It opens with a hypothetical scenario, an analyst who receives one simple request and has to build the table by hand from two Excel files, says what the team built (a chat assistant in which four agents share the work), shows how the Supervisor sends each question to the handbook, the database or both, then goes through the system stage by stage and its measured results, and closes by setting the old way beside the new one. A contents slide and a section line on every slide show which part of the talk is on screen. Page through 28 slides and 2 backup slides with the arrow keys, play a 35-second recording of the system, and open speaker notes, a timer and a run sheet. Large black type on a neutral grey page, with a three.js clay model of a container terminal in which a crane carries each question to the stations it needs; a presentation, talk or pitch deck.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+
+<div id="backdrop"></div>
+
+<!-- Fixed 16:9 layer behind the slides: the three.js terminal model and the labels pinned to it -->
+<div id="fixed" class="stagebox" aria-hidden="true">
+  <canvas id="scene"></canvas>
+  <div id="scrim"></div>
+  <div id="anchors">
+    <!-- question -->
+    <div class="anchor a-name" data-anchor="qTop" data-for="question" style="--d:1.3s"><div class="inner">The question</div></div>
+    <!-- the system map: who does what. The crane is the Supervisor. -->
+    <div class="anchor a-name" data-anchor="craneTop" data-for="stages" style="--d:.5s"><div class="inner">Supervisor<span>Solar Open 2 250B</span></div></div>
+    <div class="anchor a-col map ask" data-anchor="askG" data-for="stages" data-y="640" style="--d:.3s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="k" d="M16 12h64a10 10 0 0 1 10 10v34a10 10 0 0 1-10 10H46L26 86V66H16A10 10 0 0 1 6 56V22a10 10 0 0 1 10-10z"/><path class="w" d="M24 31h48M24 47h30"/></svg><b>The question</b></div></div>
+    <div class="anchor a-col map k1" data-anchor="s1G" data-for="stages" data-y="640" style="--d:1.0s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M48 28C38 20 24 18 6 20v58c18-2 32 0 42 8 10-8 24-10 42-8V20c-18-2-32 0-42 8z"/><path class="p" d="M48 28c-8-6-18-8-30-7v44c12-1 22 1 30 7 8-6 18-8 30-7V21c-12-1-22 1-30 7z"/><path d="M48 28v44M27 36c5 0 9 1 12 2M27 49c5 0 9 1 12 2M57 38c3-1 7-2 12-2M57 51c3-1 7-2 12-2"/></svg><b>Stage 1</b><span>The domain expert agent searches the handbook.</span></div></div>
+    <div class="anchor a-col map k2" data-anchor="s2G" data-for="stages" data-y="640" style="--d:1.3s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M14 22v52c0 8 15 14 34 14s34-6 34-14V22"/><ellipse class="p" cx="48" cy="22" rx="34" ry="13"/><path d="M14 40c0 8 15 14 34 14s34-6 34-14M14 57c0 8 15 14 34 14s34-6 34-14"/></svg><b>Stage 2</b><span>The SQL agent queries the database.</span></div></div>
+    <div class="anchor a-col map k3" data-anchor="s3G" data-for="stages" data-y="640" style="--d:1.6s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M24 86V58h14v28zM46 86V40h14v46zM68 86V20h14v66z"/><path d="M10 8v78h80"/></svg><b>Stage 3</b><span>After checks, the visualization agent draws the charts.</span></div></div>
+    <div class="anchor a-name" data-anchor="ansTop" data-for="stages" style="--d:2.0s"><div class="inner">The answer</div></div>
+    <!-- the Supervisor's routes: a station's label takes its colour when the crane sets the question down there -->
+    <div class="anchor a-name" data-anchor="craneTop" data-for="route" style="--d:.3s"><div class="inner">Supervisor</div></div>
+    <div class="anchor a-col map ask ph-a" data-anchor="askG" data-for="route" data-y="640" style="--d:.3s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="k" d="M16 12h64a10 10 0 0 1 10 10v34a10 10 0 0 1-10 10H46L26 86V66H16A10 10 0 0 1 6 56V22a10 10 0 0 1 10-10z"/><path class="w" d="M24 31h48M24 47h30"/></svg><i>&ldquo;What does TEU mean?&rdquo;</i></div></div>
+    <div class="anchor a-col map ask ph-b" data-anchor="askG" data-for="route" data-y="640" style="--d:0s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="k" d="M16 12h64a10 10 0 0 1 10 10v34a10 10 0 0 1-10 10H46L26 86V66H16A10 10 0 0 1 6 56V22a10 10 0 0 1 10-10z"/><path class="w" d="M24 31h48M24 47h30"/></svg><b>The analyst&rsquo;s<br>request</b></div></div>
+    <div class="anchor a-col map wait k1" data-anchor="s1G" data-for="route" data-y="640" style="--d:.4s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M48 28C38 20 24 18 6 20v58c18-2 32 0 42 8 10-8 24-10 42-8V20c-18-2-32 0-42 8z"/><path class="p" d="M48 28c-8-6-18-8-30-7v44c12-1 22 1 30 7 8-6 18-8 30-7V21c-12-1-22 1-30 7z"/><path d="M48 28v44M27 36c5 0 9 1 12 2M27 49c5 0 9 1 12 2M57 38c3-1 7-2 12-2M57 51c3-1 7-2 12-2"/></svg><b>Handbook</b></div></div>
+    <div class="anchor a-col map wait k2" data-anchor="s2G" data-for="route" data-y="640" style="--d:.5s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M14 22v52c0 8 15 14 34 14s34-6 34-14V22"/><ellipse class="p" cx="48" cy="22" rx="34" ry="13"/><path d="M14 40c0 8 15 14 34 14s34-6 34-14M14 57c0 8 15 14 34 14s34-6 34-14"/></svg><b>Database</b></div></div>
+    <div class="anchor a-col map wait k3" data-anchor="s3G" data-for="route" data-y="640" style="--d:.6s"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M24 86V58h14v28zM46 86V40h14v46zM68 86V20h14v66z"/><path d="M10 8v78h80"/></svg><b>Checks and charts</b></div></div>
+    <div class="anchor a-name got" data-anchor="ansTop" data-for="route" style="--d:0s"><div class="inner">The answer</div></div>
+    <div class="anchor legend" data-for="route" style="--d:.9s"><p>A question about a term goes to the handbook only.</p><p class="rb">The analyst&rsquo;s request goes to both, and then to checks and charts.</p></div>
+    <!-- each stage opens on the map, with its own column shown for a moment -->
+    <div class="anchor a-col map k1 blink" data-anchor="s1G" data-for="handbook" data-y="640"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M48 28C38 20 24 18 6 20v58c18-2 32 0 42 8 10-8 24-10 42-8V20c-18-2-32 0-42 8z"/><path class="p" d="M48 28c-8-6-18-8-30-7v44c12-1 22 1 30 7 8-6 18-8 30-7V21c-12-1-22 1-30 7z"/><path d="M48 28v44M27 36c5 0 9 1 12 2M27 49c5 0 9 1 12 2M57 38c3-1 7-2 12-2M57 51c3-1 7-2 12-2"/></svg><b>Stage 1</b><span>The domain expert agent searches the handbook.</span></div></div>
+    <div class="anchor a-col map k2 blink" data-anchor="s2G" data-for="data" data-y="640"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M14 22v52c0 8 15 14 34 14s34-6 34-14V22"/><ellipse class="p" cx="48" cy="22" rx="34" ry="13"/><path d="M14 40c0 8 15 14 34 14s34-6 34-14M14 57c0 8 15 14 34 14s34-6 34-14"/></svg><b>Stage 2</b><span>The SQL agent queries the database.</span></div></div>
+    <div class="anchor a-col map k3 blink" data-anchor="s3G" data-for="checks" data-y="640"><div class="inner"><svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><path class="t" d="M24 86V58h14v28zM46 86V40h14v46zM68 86V20h14v66z"/><path d="M10 8v78h80"/></svg><b>Stage 3</b><span>After checks, the visualization agent draws the charts.</span></div></div>
+    <!-- stage 2: the database -->
+    <div class="anchor a-count" data-anchor="yardStat" data-for="data" style="--d:3.3s"><div class="inner"><b>7</b><span>statistics tables</span></div></div>
+    <div class="anchor a-count" data-anchor="yardCode" data-for="data" style="--d:3.7s"><div class="inner"><b>5</b><span>code tables</span></div></div>
+    <!-- handbook -->
+    <div class="anchor a-count" data-anchor="pagesTop" data-for="handbook" style="--d:3.4s"><div class="inner"><b>46</b><span>pages</span></div></div>
+    <div class="anchor a-count" data-anchor="tilesTop" data-for="handbook" style="--d:3.9s"><div class="inner"><b>307</b><span>chunks</span></div></div>
+    <!-- search -->
+    <div class="anchor a-name" data-anchor="winTop" data-for="search" style="--d:4.9s"><div class="inner">Best passage</div></div>
+    <!-- teu -->
+    <div class="anchor a-count" data-anchor="teu20" data-for="teu"><div class="inner"><b>1 TEU</b></div></div>
+    <div class="anchor a-count" data-anchor="teu40" data-for="teu" style="--d:1.1s"><div class="inner"><b>2 TEU</b></div></div>
+    <!-- pairs -->
+    <div class="anchor a-count" data-anchor="pairsA" data-for="pairs"><div class="inner"><b>827</b><span>variations of those questions</span></div></div>
+    <div class="anchor a-count" data-anchor="pairsB" data-for="pairs" style="--d:1.1s"><div class="inner"><b>173</b><span>new</span></div></div>
+    <!-- split -->
+    <div class="anchor a-count" data-anchor="splitA" data-for="split" style="--d:1.2s"><div class="inner"><b>600</b><span>training</span></div></div>
+    <div class="anchor a-count" data-anchor="splitB" data-for="split" style="--d:1.5s"><div class="inner"><b>200</b><span>validation</span></div></div>
+    <div class="anchor a-count" data-anchor="splitC" data-for="split" style="--d:1.8s"><div class="inner"><b>200</b><span>test</span></div></div>
+    <!-- match -->
+    <div class="anchor a-count" data-anchor="matchA" data-for="match" style="--d:1.3s"><div class="inner"><b>63%</b><span>Base Gemma 4</span></div></div>
+    <div class="anchor a-count" data-anchor="matchB" data-for="match" style="--d:2.9s"><div class="inner"><b>89%</b><span>With the LoRA adapter</span></div></div>
+  </div>
+  <!-- The running section line: which part of the talk this slide belongs to -->
+  <div id="secbar"></div>
+</div>
+
+<main id="deck" tabindex="0" aria-label="Slides">
+
+  <!-- 01 TITLE -->
+  <section class="slide s-title" data-id="title" data-label="Title" data-budget="8">
+    <div class="stage">
+      <h1 class="r" style="--i:0">Multi-Agent LLM System<br>for Port Data Analytics</h1>
+      <p class="lede r" style="--i:1">A traceable workflow for natural-language port analytics</p>
+      <p class="team r" style="--i:2">Team 7, Data Engineering final project<span>Shinwook Seon, Sungbeom Cho, Changhee Lee, Suwon Yoon</span></p>
+    </div>
+    <aside>
+      <p>Hello, everyone. We are Team 7. We will present our multi-agent LLM system for port data analytics.</p>
+    </aside>
+  </section>
+
+  <!-- CONTENTS -->
+  <section class="slide s-toc" data-id="contents" data-label="Contents" data-budget="9">
+    <div class="stage">
+      <p class="say r" style="--i:0">Contents</p>
+      <div class="rows toc">
+        <p class="r" style="--d:.30s"><b>Problem</b>A scenario: a simple request that is hard to answer</p>
+        <p class="r" style="--d:.40s"><b>System</b>The chat assistant we built, and a recording of it</p>
+        <p class="r" style="--d:.50s"><b><u class="s1">Stage 1</u></b>Searchable domain knowledge</p>
+        <p class="r" style="--d:.60s"><b><u class="s2">Stage 2</u></b>Domain-adapted NL2SQL</p>
+        <p class="r" style="--d:.70s"><b><u class="s3">Stage 3</u></b>Verified outputs</p>
+        <p class="r" style="--d:.80s"><b>Results</b>Three measurements and one limitation</p>
+        <p class="r" style="--d:.90s"><b>Conclusion</b>Three proposed next steps</p>
+      </div>
+    </div>
+    <aside>
+      <p>This is what we will cover: the problem, the system we built, its three stages, the results, and the conclusion.</p>
+    </aside>
+  </section>
+
+  <!-- 02 THE REQUEST -->
+  <section class="slide s-question" data-id="question" data-sec="problem" data-label="Scenario: a simple request" data-budget="12">
+    <div class="stage">
+      <p class="lead r" style="--i:0">Imagine an analyst at the port who receives one simple request.</p>
+      <p class="ask r" style="--i:1">&ldquo;Show Busan Port&rsquo;s monthly container throughput and cargo weight for 2025 in one table.&rdquo;</p>
+      <p class="ko r" style="--i:2" lang="ko">2025년 부산항 월별 컨테이너 처리량과 화물 무게를 한 표로 보여줘</p>
+    </div>
+    <aside>
+      <p>Let&rsquo;s begin with the problem. Imagine an analyst who receives one simple request: show Busan Port&rsquo;s monthly container throughput and cargo weight for 2025, in one table.</p>
+    </aside>
+  </section>
+
+  <!-- 03 THE ATTEMPT -->
+  <section class="slide s-dia s-attempt" data-id="attempt" data-sec="problem" data-label="Scenario: what he goes through" data-budget="12">
+    <div class="stage">
+      <p class="lead r" style="--i:0">He opens the Busan Port Authority (<span lang="ko">부산항만공사</span>) statistics portal.</p>
+      <p class="say r" style="--i:1">The portal offers only fixed tables, so he has to build this one himself.</p>
+      <svg class="dia" viewBox="0 0 1696 560" aria-hidden="true">
+        <g class="r" style="--d:.5s">
+          <rect class="f" x="3" y="3" width="400" height="380" rx="22"/>
+          <path class="g" d="M6 90h394V25a19 19 0 0 0-19-19H25A19 19 0 0 0 6 25z"/>
+          <text class="hb" x="32" y="63">Statistics portal</text>
+          <rect class="g" x="32" y="128" width="300" height="30" rx="15"/>
+          <rect class="k" x="32" y="190" width="336" height="30" rx="15"/>
+          <rect class="g" x="32" y="252" width="250" height="30" rx="15"/>
+          <rect class="k" x="32" y="314" width="300" height="30" rx="15"/>
+          <rect class="o" x="3" y="3" width="400" height="380" rx="22"/>
+          <text class="h" x="0" y="470"><tspan class="n">1</tspan> Open the portal</text>
+        </g>
+        <g class="r" style="--d:1.3s">
+          <path class="a" d="M428 193h76m-34-36 34 36-34 36"/>
+          <path class="f" d="M555 3h428l70 70v78a22 22 0 0 1-22 22H555a22 22 0 0 1-22-22V25a22 22 0 0 1 22-22z"/>
+          <path class="e" d="M983 3v48a22 22 0 0 0 22 22h48"/>
+          <text class="fn" x="563" y="118">container_2025.xlsx</text>
+          <path class="f" d="M555 213h428l70 70v78a22 22 0 0 1-22 22H555a22 22 0 0 1-22-22V235a22 22 0 0 1 22-22z"/>
+          <path class="e" d="M983 213v48a22 22 0 0 0 22 22h48"/>
+          <text class="fn" x="563" y="328">cargo_2025.xlsx</text>
+          <text class="h" x="533" y="470"><tspan class="n">2</tspan> Download two files</text>
+        </g>
+        <g class="r" style="--d:2.1s">
+          <path class="a" d="M1078 193h76m-34-36 34 36-34 36"/>
+          <rect class="f" x="1183" y="3" width="510" height="380" rx="22"/>
+          <path class="g" d="M1186 90h504V25a19 19 0 0 0-19-19h-466a19 19 0 0 0-19 19z"/>
+          <text class="fn" x="1211" y="63">summary_2025.xlsx</text>
+          <path class="l" d="M1186 90h504M1186 187h504M1186 284h504M1312 90v290M1438 90v290M1564 90v290"/>
+          <rect class="o" x="1183" y="3" width="510" height="380" rx="22"/>
+          <rect class="o" style="stroke-width:10" x="1438" y="187" width="126" height="97"/>
+          <path class="k" style="stroke:#fff;stroke-width:6;stroke-linejoin:round" d="M1520 236l18 132 34-40 40 66 32-20-40-64 52-8z"/>
+          <text class="h" x="1183" y="470"><tspan class="n">3</tspan> Merge them by hand</text>
+        </g>
+      </svg>
+    </div>
+    <aside>
+      <p class="cue">[The file, menu and column names on this slide and the next three are made up for illustration.]</p>
+      <p>Here is what he goes through with the current Busan Port Authority statistics portal. He finds only fixed tables, downloads two files, and merges them by hand.</p>
+    </aside>
+  </section>
+
+  <!-- 04 DIFFICULTY 1 -->
+  <section class="slide s-menu" data-id="fixed-table" data-sec="problem" data-label="Difficulty 1: fixed tables" data-budget="13">
+    <div class="stage">
+      <p class="say r" style="--i:0">Every menu item is a fixed table.</p>
+      <p class="sub r" style="--i:1">Here, the two measures he needs are in two different tables.</p>
+      <div class="menu r" style="--i:3">
+        <p class="bar">Statistics portal</p>
+        <p class="hit"><span>Container throughput by shipping agent</span><b>TEU</b></p>
+        <p><span>Vessel arrivals by ship type</span></p>
+        <p class="hit"><span>Cargo volume by cargo type</span><b>tonnes</b></p>
+        <p><span>Passengers by route</span></p>
+        <p><span>Berth occupancy by terminal</span></p>
+      </div>
+    </div>
+    <aside>
+      <p>His case shows three common difficulties with the current setup. The first is that every menu item is a fixed table. Here, his two measures are in two different tables.</p>
+    </aside>
+  </section>
+
+  <!-- 05 DIFFICULTY 2 -->
+  <section class="slide s-names" data-id="own-names" data-sec="problem" data-label="Difficulty 2: names and basis" data-budget="15">
+    <div class="stage">
+      <p class="say r" style="--i:0">Each table has its own column names and its own aggregation basis.</p>
+      <div class="two">
+        <div class="xl r" style="--d:.5s">
+          <p class="fn">container_2025.xlsx</p>
+          <table>
+            <tr><th>YR</th><th class="d">MON</th><th>AGENT</th><th>TOT_TEU</th></tr>
+            <tr><td>2025</td><td class="d">01</td><td>Agent A</td><td>40</td></tr>
+            <tr><td>2025</td><td class="d">01</td><td>Agent B</td><td>60</td></tr>
+          </table>
+          <p class="cap">One row per shipping agent</p>
+        </div>
+        <p class="ne r" style="--d:1.5s">&ne;</p>
+        <div class="xl r" style="--d:1s">
+          <p class="fn">cargo_2025.xlsx</p>
+          <table>
+            <tr><th class="d">PERIOD</th><th>CARGO_TYPE</th><th>WEIGHT_TON</th></tr>
+            <tr><td class="d">2025-01</td><td>Grain</td><td>300</td></tr>
+            <tr><td class="d">2025-01</td><td>Steel</td><td>500</td></tr>
+          </table>
+          <p class="cap">One row per cargo type</p>
+        </div>
+      </div>
+    </div>
+    <aside>
+      <p>The second difficulty is that tables often do not match: each has its own column names and aggregation basis. Here, the month has two names, and one file counts agents, the other cargo types.</p>
+    </aside>
+  </section>
+
+  <!-- 06 DIFFICULTY 3 -->
+  <section class="slide s-hand" data-id="by-hand" data-sec="problem" data-label="Difficulty 3: merged by hand" data-budget="12">
+    <div class="stage">
+      <p class="say r" style="--i:0">Files are opened separately and merged by hand in Excel.</p>
+      <p class="fline r" style="--i:2">container_2025.xlsx + cargo_2025.xlsx &rarr; summary_2025.xlsx</p>
+      <div class="g24 hand r" id="gHand" style="--i:3" aria-label="A table of 12 months by 2 measures. Only January is filled in."></div>
+      <p class="cap24 r" style="--i:5">Here, the table needs 24 values: 12 months and two measures.</p>
+    </div>
+    <aside>
+      <p>The third difficulty is that files are opened separately and merged by hand in Excel. Here, the table needs 24 values: twelve months and two measures.</p>
+    </aside>
+  </section>
+
+  <!-- THREE DIFFICULTIES AND OUR GOAL -->
+  <section class="slide s-goal" data-id="goal" data-sec="problem" data-label="Three difficulties and our goal" data-budget="18">
+    <div class="stage">
+      <p class="say m r" style="--i:0">Any question that needs more than one table meets three difficulties.</p>
+      <div class="rows num">
+        <p class="r" style="--d:.5s"><b>1</b>Every menu item is a fixed table.</p>
+        <p class="r" style="--d:.9s"><b>2</b>Each table has its own column names and aggregation basis.</p>
+        <p class="r" style="--d:1.3s"><b>3</b>Files are merged by hand in Excel.</p>
+      </div>
+      <div class="aim r" style="--d:2.2s">
+        <p class="k">Our goal</p>
+        <p class="g">We set out to answer plain-language questions about Busan Port statistics with cited documents, validated SQL, tables and charts.</p>
+        <p class="src">The questions come from Busan Port Authority, and the data is Port-MIS.</p>
+      </div>
+    </div>
+    <aside>
+      <p>To sum up, any question that needs more than one table meets these three difficulties.</p>
+      <p>That is why our goal for this project was to answer plain-language questions about Busan Port statistics with cited documents, validated SQL, tables and charts.</p>
+    </aside>
+  </section>
+
+  <!-- WHAT WE BUILT -->
+  <section class="slide s-built" data-id="built" data-sec="system" data-label="What we built" data-budget="16">
+    <div class="stage">
+      <p class="say r" style="--i:0">We built a chat assistant for Busan Port statistics.</p>
+      <div class="chat r" style="--d:.7s">
+        <p class="hi"><span lang="ko">부산항 통계, 무엇이 궁금하세요?</span><em>Busan Port statistics: what would you like to know?</em></p>
+        <p class="in"><span lang="ko">2025년 부산항 월별 컨테이너 처리량과 화물 무게를 한 표로 보여줘</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="48"/><path d="M48 70V28m-19 19 19-20 19 20"/></svg></p>
+      </div>
+      <p class="sub r" style="--d:1.5s">He types the request as it is. The answer is one table, with charts and an explanation.</p>
+    </div>
+    <aside>
+      <p class="cue">[The drawing follows the assistant&rsquo;s start screen. The recording comes three slides later.]</p>
+      <p>So, what did we build? We built a chat assistant for Busan Port statistics. The user can just type the request as it is, and the answer comes back as one table, with charts and an explanation.</p>
+    </aside>
+  </section>
+
+  <!-- THE SYSTEM: FOUR AGENTS -->
+  <section class="slide s-system" data-id="stages" data-sec="system" data-label="Four agents" data-budget="25">
+    <div class="stage">
+      <p class="say r" style="--i:0">Inside, four agents share the work.</p>
+    </div>
+    <aside>
+      <p>Now, let&rsquo;s look inside the system. Four agents share the work. The first is the Supervisor, driven by a language model called Solar Open 2 250B.</p>
+      <p>In stage one, the domain expert agent searches the handbook. In stage two, the SQL agent queries the database. And in stage three, after checks, the visualization agent draws the charts.</p>
+    </aside>
+  </section>
+
+  <!-- THE SYSTEM: THE SUPERVISOR CHOOSES THE ROUTE -->
+  <section class="slide s-system" data-id="route" data-sec="system" data-label="The Supervisor chooses the route" data-budget="20">
+    <div class="stage">
+      <p class="say r" style="--i:0">The Supervisor chooses the route.</p>
+    </div>
+    <aside>
+      <p class="cue">[The picture plays two questions in turn, about 17 seconds in all.]</p>
+      <p>This animation shows how the Supervisor chooses the route. A question that can be answered from the handbook alone goes to stage one only.</p>
+      <p>A request like the analyst&rsquo;s goes to both the handbook and the database, then to checks and charts, to create the answer.</p>
+    </aside>
+  </section>
+
+  <!-- DEMO -->
+  <section class="slide s-demo" data-id="demo" data-sec="system" data-label="Demo recording" data-budget="41">
+    <div class="stage">
+      <p class="lab r" style="--i:0">This is a recording of the working system. The waiting time is shortened.</p>
+      <div class="vframe r" id="vframe" style="--i:1">
+        <video id="demoVideo" playsinline muted preload="auto" aria-label="Screen recording of the system answering the question, with a Korean interface and English captions"></video>
+        <div class="vmissing" id="demoMissing" hidden>
+          <p>The recording did not load. Choose the 35-second file to play it here.</p>
+          <label>Choose recording<input type="file" id="demoFile" accept="video/mp4,video/webm"></label>
+        </div>
+        <button class="vplay" id="demoPlay" type="button" aria-label="Play the recording">
+          <span><svg viewBox="0 0 24 24"><path d="M5 3.5v17l15-8.500z"/></svg></span>
+        </button>
+      </div>
+      <p class="vnow r" id="demoNow" style="--i:2">Press &rarr; to play the recording.</p>
+      <div class="vtrack r" id="demoTrack" style="--i:2" role="slider" aria-label="Recording position" aria-valuemin="0" aria-valuemax="35" aria-valuenow="0" tabindex="-1"><i id="demoFill"></i></div>
+    </div>
+    <aside>
+      <p class="cue">[Press &rarr; to play. 35 seconds. Talk over it, following the sentence under the video. Press &rarr; again to move on.]</p>
+      <p>Next is a demo of the working system. We shortened the waiting time.</p>
+      <p>The analyst types the question. The Supervisor chooses the route. Stage two queries the database, and stage one searches the handbook.</p>
+      <p>Stage three returns one table with twelve rows, both measures side by side. Then it draws two charts, one for each unit: TEU and tonnes.</p>
+      <p>After that, the analyst asks which month was highest. The answer comes from the same monthly result, in the original units.</p>
+      <p class="cue">[On screen at the end: May for containers, January for cargo weight.]</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 1: HANDBOOK -->
+  <section class="slide s-handbook" data-id="handbook" data-sec="s1" data-label="Stage 1: handbook to chunks" data-budget="14">
+    <div class="stage">
+      <p class="say r" style="--i:0"><u class="s1">Stage 1</u> makes domain knowledge searchable.</p>
+      <p class="sub r" style="--d:2.8s">The 46-page Busan Port statistics handbook (<span lang="ko">부산항 통계책자</span>) becomes 307 chunks.</p>
+    </div>
+    <aside>
+      <p>Now, let&rsquo;s take a closer look at each stage. Stage one&rsquo;s role is to make domain knowledge searchable. To do that, we created 307 chunks from the 46-page Busan Port statistics handbook.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 1: A TERM QUESTION AND THE SEARCH -->
+  <section class="slide s-search" data-id="search" data-sec="s1" data-label="Stage 1: a term question" data-budget="19">
+    <div class="stage">
+      <p class="lead r" style="--i:0"><u class="s1">Stage 1</u> answers questions about port terms, such as:</p>
+      <p class="ask r" style="--i:1">&ldquo;What does TEU mean?&rdquo;</p>
+      <div class="rows">
+        <p class="r" style="--d:.9s">BM25 matches words.</p>
+        <p class="r" style="--d:2.3s">BGE-M3 matches meaning.</p>
+        <p class="r" style="--d:3.9s">BGE reranker v2-m3 puts the best passage first.</p>
+      </div>
+    </div>
+    <aside>
+      <p>Stage one can answer questions about port terms, such as &ldquo;What does TEU mean?&rdquo;</p>
+      <p>We used BM25 to match words, for exact terms, and BGE-M3 to match meaning, for everyday phrasing. Then we used the BGE reranker to put the best passage first.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 1: THE ANSWER -->
+  <section class="slide s-teu" data-id="teu" data-sec="s1" data-label="Stage 1: the cited answer" data-budget="10">
+    <div class="stage">
+      <p class="askline r" style="--i:0">&ldquo;What does TEU mean?&rdquo;</p>
+      <p class="say r" style="--i:1">The answer cites the handbook: one 20-foot container is 1 TEU, and one 40-foot container is 2 TEU.</p>
+    </div>
+    <aside>
+      <p>Then the agent returns an answer that cites the handbook: one 20-foot container is one TEU, and one 40-foot container is two TEU.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 2: THE DATABASE -->
+  <section class="slide s-data" data-id="data" data-sec="s2" data-label="Stage 2: the database" data-budget="16">
+    <div class="stage">
+      <p class="say r" style="--i:0"><u class="s2">Stage 2</u> answers from Port-MIS monthly finalized statistics, stored in PostgreSQL.</p>
+      <div class="big r" style="--d:2.8s"><small>about</small><b>29.13</b><span>million rows</span><em>from 1992 to 2026</em></div>
+    </div>
+    <aside>
+      <p>Next, stage two&rsquo;s role is to answer from the data: Port-MIS monthly finalized statistics, stored in PostgreSQL.</p>
+      <p>We worked with seven statistics tables and five code tables, about 29.13 million rows from 1992 to 2026.</p>
+      <p class="cue">[If asked: the latest month is June to September 2026, depending on the table.]</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 2: SQL -->
+  <section class="slide s-sql" data-id="sql" data-sec="s2" data-label="Stage 2: question to SQL" data-budget="14">
+    <div class="stage">
+      <p class="say m r" style="--i:0"><u class="s2">Stage 2</u>: the SQL agent turns the question into SQL.</p>
+      <div class="pair">
+        <p class="q r" style="--d:.6s">&ldquo;Monthly container throughput in Busan Port in 2025&rdquo;</p>
+        <p class="by r" style="--d:1s"><svg viewBox="0 0 40 56" aria-hidden="true"><path d="M20 4v44m-15-15 15 16 15-16"/></svg>Gemma 4 (26B A4B IT) with a LoRA adapter</p>
+        <pre class="sql r" style="--d:1.4s"><b>SELECT</b> mon, <b>SUM</b>(tot_teu) <b>AS</b> teu
+<b>FROM</b>   bi_ioprt_cntr_agnt_s
+<b>WHERE</b>  yr = '2025' <b>AND</b> port_area <b>IN</b> (&hellip;)
+<b>GROUP BY</b> mon <b>ORDER BY</b> mon;</pre>
+      </div>
+    </div>
+    <aside>
+      <p>Here, the SQL agent turns the question into SQL, as in this example.</p>
+      <p>We used Gemma 4 and trained a LoRA adapter, a small add-on, so that the SQL fits this database.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 2: PAIRS -->
+  <section class="slide s-pairs" data-id="pairs" data-sec="s2" data-label="Stage 2: 1,000 pairs" data-budget="12">
+    <div class="stage">
+      <p class="say r" style="--i:0">We built 1,000 question&ndash;SQL pairs from Busan Port Authority work questions.</p>
+      <p class="sub r" style="--i:1">The pairs train the LoRA adapter, a small add-on to Gemma 4.</p>
+    </div>
+    <aside>
+      <p>To train the adapter, we built 1,000 question&ndash;SQL pairs from Busan Port Authority work questions: 827 are variations of those questions, and 173 are new.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 2: SPLIT -->
+  <section class="slide s-split" data-id="split" data-sec="s2" data-label="Stage 2: checked and split" data-budget="14">
+    <div class="stage">
+      <p class="say m r" style="--i:0">Each pair was checked for meaning, and all 1,000 reference queries passed execution. The pairs are split into three sets.</p>
+    </div>
+    <aside>
+      <p>Then each pair was checked for meaning, and all 1,000 reference queries passed execution.</p>
+      <p>We split the pairs into three sets: 600 for training, 200 for validation and 200 for testing.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 3: CHECKS AND REPAIR -->
+  <section class="slide s-checks" data-id="checks" data-sec="s3" data-label="Stage 3: checks and repair" data-budget="24">
+    <div class="stage">
+      <p class="say r" style="--i:0"><u class="s3">Stage 3</u> checks the SQL before it runs.</p>
+      <div class="rows r" style="--d:2.6s">
+        <p class="r" style="--d:2.8s">The query is checked against the actual schema.</p>
+        <p class="r" style="--d:3.7s">Only read-only SQL is allowed.</p>
+        <p class="r" style="--d:4.6s">Old Excel column names are mapped to current database names.</p>
+        <p class="r" style="--d:5.8s">A column error sends the real schema back, and the SQL is repaired.</p>
+      </div>
+    </div>
+    <aside>
+      <p>Now, stage three&rsquo;s role is to verify the output, because fluent SQL can still be wrong.</p>
+      <p>Before a query runs, it is checked against the actual schema. Only read-only SQL is allowed. Old Excel column names are mapped to current database names. A column error sends the real schema back, so the SQL is repaired.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 3: THE JOIN -->
+  <section class="slide s-dia s-join" data-id="join" data-sec="s3" data-label="Stage 3: total, then join" data-budget="15">
+    <div class="stage">
+      <p class="say r" style="--i:0"><u class="s3">Stage 3</u> totals each source by month before it joins them.</p>
+      <svg class="dia" viewBox="0 0 1696 500" aria-hidden="true">
+        <g class="r" style="--d:.6s">
+          <text class="h2" x="0" y="44">Join first</text>
+          <path class="x" d="M330 138H470M330 138L470 283M330 283L470 138M330 283H470"/>
+          <rect class="f" x="3" y="80" width="327" height="116" rx="6"/><text class="v2" x="166" y="160" text-anchor="middle">40 TEU</text>
+          <rect class="f" x="3" y="225" width="327" height="116" rx="6"/><text class="v2" x="166" y="305" text-anchor="middle">60 TEU</text>
+          <rect class="f" x="470" y="80" width="327" height="116" rx="6"/><text class="v2" x="633" y="160" text-anchor="middle">300 t</text>
+          <rect class="f" x="470" y="225" width="327" height="116" rx="6"/><text class="v2" x="633" y="305" text-anchor="middle">500 t</text>
+          <text class="h" x="3" y="402">January total</text>
+          <text class="t2 bad" x="0" y="490">200 TEU</text><text class="t2 bad" x="467" y="490">1,600 t</text>
+        </g>
+        <g class="r" style="--d:2.8s">
+          <text class="h2" x="896" y="44">Total first</text>
+          <path class="y" d="M1226 210H1366"/>
+          <rect class="f" x="899" y="80" width="327" height="261" rx="6"/>
+          <text class="s2" x="1062" y="186" text-anchor="middle">40 + 60</text><text class="v2" x="1062" y="270" text-anchor="middle">100 TEU</text>
+          <rect class="f" x="1366" y="80" width="327" height="261" rx="6"/>
+          <text class="s2" x="1529" y="186" text-anchor="middle">300 + 500</text><text class="v2" x="1529" y="270" text-anchor="middle">800 t</text>
+          <text class="h" x="899" y="402">January total</text>
+          <text class="t2 good" x="896" y="490">100 TEU</text><text class="t2 good" x="1363" y="490">800 t</text>
+        </g>
+      </svg>
+    </div>
+    <aside>
+      <p>Stage three also totals each source by month before it joins them.</p>
+      <p>If we join first, each January value is counted twice. If we total first, January is correct: 100 TEU and 800 tonnes.</p>
+    </aside>
+  </section>
+
+  <!-- STAGE 3: OUTPUTS -->
+  <section class="slide s-dia s-outputs" data-id="outputs" data-sec="s3" data-label="Stage 3: outputs" data-budget="11">
+    <div class="stage">
+      <p class="say m r" style="--i:0">In <u class="s3">Stage 3</u>, analysis and visualization return a table, Vega-Lite charts with a separate scale for each unit, and an explanation.</p>
+      <svg class="dia r" style="--i:2" viewBox="0 0 1696 500" aria-hidden="true">
+        <rect class="f" x="3" y="3" width="474" height="400" rx="6"/>
+        <path class="k" d="M3 37h474V9a6 6 0 0 0-6-6H9a6 6 0 0 0-6 6z"/>
+        <path class="l" style="stroke-width:3" d="M6 67.500h468M6 98h468M6 128.500h468M6 159h468M6 189.500h468M6 220h468M6 250.500h468M6 281h468M6 311.500h468M6 342h468M6 372.500h468M150 37v366M314 37v366"/>
+        <rect class="o" x="3" y="3" width="474" height="400" rx="6"/>
+        <text class="h2" x="0" y="478">Table</text>
+        <path class="e" d="M612 6v172h470M612 228v172h470"/>
+        <polyline class="c" points="640,118 678,128 717,104 755,92 793,52 832,84 870,98 909,88 947,110 985,94 1024,104 1062,114"/>
+        <polyline class="c" points="640,262 678,312 717,296 755,322 793,304 832,330 870,338 909,318 947,344 985,330 1024,352 1062,340"/>
+        <text class="ax" x="1102" y="112">TEU</text>
+        <text class="ax" x="1102" y="334">tonnes</text>
+        <text class="h2" x="606" y="478">Charts</text>
+        <rect class="k" x="1296" y="20" width="400" height="26" rx="13"/><rect class="k" x="1296" y="82" width="372" height="26" rx="13"/><rect class="k" x="1296" y="144" width="400" height="26" rx="13"/>
+        <rect class="k" x="1296" y="206" width="326" height="26" rx="13"/><rect class="k" x="1296" y="268" width="388" height="26" rx="13"/><rect class="k" x="1296" y="330" width="236" height="26" rx="13"/>
+        <text class="h2" x="1296" y="478">Explanation</text>
+      </svg>
+    </div>
+    <aside>
+      <p>Finally, stage three returns a table, Vega-Lite charts and an explanation. Each unit has its own scale, because TEU and tonnes cannot share an axis.</p>
+    </aside>
+  </section>
+
+  <!-- RESULT: EXECUTION MATCH -->
+  <section class="slide s-match" data-id="match" data-sec="results" data-label="Result: execution match" data-budget="23">
+    <div class="stage">
+      <p class="say r" style="--i:0">On the same 200 test questions, SQL execution-result match rose from 63% to 89%.</p>
+    </div>
+    <aside>
+      <p>Now, let&rsquo;s turn to the results. First, on the same 200 test questions, SQL execution-result match rose from 63 percent with base Gemma 4 to 89 percent with the LoRA adapter.</p>
+      <p>Here, a match means the generated query returns the same result as the reference query. Each raised cube is one matched question.</p>
+    </aside>
+  </section>
+
+  <!-- RESULT: DEMO QUESTION -->
+  <section class="slide s-values" data-id="values" data-sec="results" data-label="Result: demo question" data-budget="10">
+    <div class="stage">
+      <p class="say r" style="--i:0">For the demo question, all 24 values matched two independent reference queries.</p>
+      <div class="g24 r" id="g24" style="--i:2" aria-label="12 months by 2 measures, all 24 matched"></div>
+    </div>
+    <aside>
+      <p>Second, for the demo question, all 24 values matched two independent reference queries: the same 24 the analyst filled in by hand.</p>
+    </aside>
+  </section>
+
+  <!-- RESPONSE TIME -->
+  <section class="slide s-time" data-id="time" data-sec="results" data-label="Response time" data-budget="15">
+    <div class="stage">
+      <p class="say r" style="--i:0">Response time grows with the work.</p>
+      <div class="times">
+        <div class="trow r" style="--i:2;--w:15"><p>Term explanation</p><div><i></i><b><small>about</small>15 s</b></div></div>
+        <div class="trow r" style="--i:3;--w:50"><p>Monthly statistics table</p><div><i></i><b><small>about</small>50 s</b></div></div>
+        <div class="trow r" style="--i:4;--w:135"><p>Two-measure comparison table with trend charts</p><div><i></i><b><small>about</small>135 s</b></div></div>
+      </div>
+    </div>
+    <aside>
+      <p>Third, response time grows with the work. A term explanation takes about 15 seconds, a monthly statistics table about 50, and a two-measure comparison table with trend charts, like our demo, about 135.</p>
+    </aside>
+  </section>
+
+  <!-- LIMITATION -->
+  <section class="slide s-limit" data-id="limit" data-sec="results" data-label="Limitation" data-budget="15">
+    <div class="stage">
+      <p class="say r" style="--i:0">Among similarly named statistics, the system has chosen a table narrower than the request.</p>
+      <div class="scope r" style="--i:2">
+        <p>Asked: all ports in Busan</p>
+        <div class="got"><p>Returned: Busan New Port (<span lang="ko">부산 신항</span>) only</p></div>
+      </div>
+    </div>
+    <aside>
+      <p>We also found a limitation. Among similarly named statistics, the system has chosen a table narrower than the request.</p>
+      <p>We asked for all ports in Busan, and it returned Busan New Port only.</p>
+    </aside>
+  </section>
+
+  <!-- NEXT STEPS -->
+  <section class="slide s-next" data-id="next" data-sec="end" data-label="Next steps" data-budget="14">
+    <div class="stage">
+      <p class="say r" style="--i:0">We propose three next steps.</p>
+      <div class="rows num">
+        <p class="r" style="--i:2"><b>1</b>Describe what each table covers, for the SQL agent.</p>
+        <p class="r" style="--i:3"><b>2</b>Add test questions that check the table choice.</p>
+        <p class="r" style="--i:4"><b>3</b>Reduce the longest response times.</p>
+      </div>
+    </div>
+    <aside>
+      <p>To conclude, we propose three next steps. For the limitation: describe what each table covers, and add test questions that check the table choice. For speed: reduce the longest response times.</p>
+    </aside>
+  </section>
+
+  <!-- CLOSING: THE OLD WAY BESIDE THE NEW ONE -->
+  <section class="slide s-close" data-id="close" data-sec="end" data-label="Closing: before and now" data-budget="23">
+    <div class="stage">
+      <p class="say m r" style="--i:0">We set out to let an analyst ask one question and get one table that can be traced and checked.</p>
+      <div class="was">
+        <p class="k r" style="--d:.5s">Before</p>
+        <svg class="dia" viewBox="0 0 900 650" aria-hidden="true">
+          <g class="r" style="--d:.7s"><g transform="rotate(-5 210 195)">
+            <rect class="f" x="10" y="50" width="400" height="290" rx="18"/>
+            <path class="g" d="M13 126h394V68a15 15 0 0 0-15-15H28a15 15 0 0 0-15 15z"/>
+            <text class="hb" x="36" y="104">Statistics portal</text>
+            <rect class="k" x="36" y="158" width="310" height="26" rx="13"/>
+            <rect class="g" x="36" y="212" width="240" height="26" rx="13"/>
+            <rect class="k" x="36" y="266" width="330" height="26" rx="13"/>
+            <rect class="o" x="10" y="50" width="400" height="290" rx="18"/>
+          </g></g>
+          <g class="r" style="--d:1.0s"><g transform="rotate(4 630 135)">
+            <path class="f" d="M388 14h452l50 50v172a18 18 0 0 1-18 18H388a18 18 0 0 1-18-18V32a18 18 0 0 1 18-18z"/>
+            <path class="g" d="M373 130h514v62H373z"/>
+            <path class="l" d="M373 222h514M494 130v121M650 130v121"/>
+            <text class="fn" x="394" y="106">container_2025.xlsx</text>
+            <text class="fn" x="394" y="175">MON</text><text class="fn" x="512" y="175">AGENT</text><text class="fn" x="668" y="175">TOT_TEU</text>
+            <path class="e" d="M840 14v32a18 18 0 0 0 18 18h32"/>
+            <path class="o" d="M388 14h452l50 50v172a18 18 0 0 1-18 18H388a18 18 0 0 1-18-18V32a18 18 0 0 1 18-18z"/>
+          </g></g>
+          <g class="r" style="--d:1.3s"><g transform="rotate(-4 600 340)">
+            <path class="f" d="M348 222h452l50 50v172a18 18 0 0 1-18 18H348a18 18 0 0 1-18-18V240a18 18 0 0 1 18-18z"/>
+            <path class="g" d="M333 338h514v62H333z"/>
+            <path class="l" d="M333 430h514M518 338v121"/>
+            <text class="fn" x="354" y="314">cargo_2025.xlsx</text>
+            <text class="fn" x="354" y="383">PERIOD</text><text class="fn" x="536" y="383">WEIGHT_TON</text>
+            <path class="e" d="M800 222v32a18 18 0 0 0 18 18h32"/>
+            <path class="o" d="M348 222h452l50 50v172a18 18 0 0 1-18 18H348a18 18 0 0 1-18-18V240a18 18 0 0 1 18-18z"/>
+          </g></g>
+          <g class="r" style="--d:1.7s"><g transform="rotate(3 380 520)">
+            <rect class="f" x="60" y="400" width="640" height="240" rx="18"/>
+            <path class="g" d="M63 470h634V418a15 15 0 0 0-15-15H78a15 15 0 0 0-15 15z"/>
+            <text class="fn" x="84" y="451">summary_2025.xlsx</text>
+            <path class="l" d="M63 553h634M115.8 470v167M168.7 470v167M221.5 470v167M274.3 470v167M327.2 470v167M380.0 470v167M432.8 470v167M485.7 470v167M538.5 470v167M591.3 470v167M644.2 470v167"/>
+            <rect class="k" x="74.0" y="501" width="31" height="20" rx="6"/><rect class="k" x="126.8" y="501" width="31" height="20" rx="6"/><rect class="k" x="179.7" y="501" width="31" height="20" rx="6"/><rect class="k" x="74.0" y="585" width="31" height="20" rx="6"/><rect class="k" x="126.8" y="585" width="31" height="20" rx="6"/><rect class="k" x="179.7" y="585" width="31" height="20" rx="6"/>
+            <rect class="o" x="60" y="400" width="640" height="240" rx="18"/>
+            <rect class="o" style="stroke-width:9" x="221.5" y="470" width="52.8" height="83"/>
+            <path class="k" style="stroke:#fff;stroke-width:5;stroke-linejoin:round" transform="translate(252 512) scale(.62)" d="M0 0l18 132 34-40 40 66 32-20-40-64 52-8z"/>
+          </g></g>
+        </svg>
+      </div>
+      <i class="split r" style="--d:2.3s"></i>
+      <div class="now">
+        <p class="k r" style="--d:2.5s">Now</p>
+        <p class="bub r" style="--d:2.8s">&ldquo;Show Busan Port&rsquo;s monthly container throughput and cargo weight for 2025 in one table.&rdquo;</p>
+        <svg class="dia r" style="--d:3.5s" viewBox="0 0 708 244" aria-hidden="true">
+          <rect class="f" x="3" y="3" width="702" height="238" rx="14"/>
+          <path class="k" d="M3 62h702V17a14 14 0 0 0-14-14H17A14 14 0 0 0 3 17z"/>
+          <text class="wt" x="28" y="47">Month</text><text class="wt" x="288" y="47">TEU</text><text class="wt" x="498" y="47">Tonnes</text>
+          <path class="l" style="stroke-width:3" d="M6 76.7h696M6 91.3h696M6 106.0h696M6 120.7h696M6 135.3h696M6 150.0h696M6 164.7h696M6 179.3h696M6 194.0h696M6 208.7h696M6 223.3h696M262 62v176M472 62v176"/>
+          <rect class="o" x="3" y="3" width="702" height="238" rx="14"/>
+        </svg>
+        <div class="refs">
+          <p class="r" style="--d:4.2s">With <u class="s1">cited documents</u></p>
+          <p class="r" style="--d:4.6s">With <u class="s2">validated SQL</u></p>
+        </div>
+      </div>
+    </div>
+    <aside>
+      <p class="cue">[The file and column names on the left are the made-up ones from the opening.]</p>
+      <p>Let&rsquo;s end where we began: one simple request.</p>
+      <p>Before, it took a portal, two files, and 24 values merged by hand.</p>
+      <p class="cue">[Pause.]</p>
+      <p>Now, it takes one question. And the answer is one table that can be traced and checked.</p>
+      <p>That is what we set out to build. Thank you.</p>
+    </aside>
+  </section>
+
+  <!-- B1 TRAINING SETUP -->
+  <section class="slide s-spec" data-id="backup-training" data-label="Backup: LoRA training setup" data-budget="0" data-backup="1">
+    <div class="stage">
+      <p class="say m r" style="--i:0">LoRA training setup for Gemma 4 (26B A4B IT)</p>
+      <dl class="spec">
+        <div class="r" style="--i:2"><dt>LoRA rank</dt><dd>16</dd></div>
+        <div class="r" style="--i:2"><dt>LoRA alpha</dt><dd>32</dd></div>
+        <div class="r" style="--i:3"><dt>Learning rate</dt><dd>5e-5</dd></div>
+        <div class="r" style="--i:3"><dt>Training length</dt><dd>3 epochs, 114 steps</dd></div>
+        <div class="r" style="--i:4"><dt>Hardware</dt><dd>2 &times; RTX A6000, 48 GB each</dd></div>
+        <div class="r" style="--i:4"><dt>Run to the final checkpoint</dt><dd>about 6 h 55 min</dd></div>
+      </dl>
+    </div>
+    <aside>
+      <p class="cue">[Backup. Use only if asked about training.]</p>
+      <p>This backup slide shows the training setup. We trained a LoRA adapter on Gemma 4 with rank 16, alpha 32 and a learning rate of 5e-5, for 3 epochs, which is 114 steps. We used two RTX A6000 cards with 48 gigabytes each. The run that led to the final checkpoint took about 6 hours 55 minutes.</p>
+    </aside>
+  </section>
+
+  <!-- B2 METRIC -->
+  <section class="slide s-metric" data-id="backup-metric" data-label="Backup: dataset and metric" data-budget="0" data-backup="1">
+    <div class="stage">
+      <p class="say m r" style="--i:0">A generated query counts as a match when it returns the same result as the reference query.</p>
+      <div class="rows">
+        <p class="r" style="--i:2">Both models were scored on the same 200 test questions.</p>
+        <p class="r" style="--i:3">The 1,000 pairs were split 600, 200 and 200 for training, validation and testing.</p>
+        <p class="r" style="--i:4">827 pairs are variations of Busan Port Authority work questions, and 173 are new.</p>
+      </div>
+    </div>
+    <aside>
+      <p class="cue">[Backup. Use only if asked about the dataset or the metric.]</p>
+      <p>This backup slide shows the metric and the dataset. A generated query counts as a match when it returns the same result as the reference query. Both models were scored on the same 200 test questions: 63 percent with base Gemma and 89 percent with the adapter.</p>
+      <p>The 1,000 pairs were split 600, 200 and 200 for training, validation and testing. 827 pairs are variations of Busan Port Authority work questions, and 173 are new. Each pair was checked for meaning, and every reference query passed execution.</p>
+    </aside>
+  </section>
+
+</main>
+
+<div id="hud">
+  <button type="button" id="btnPrev" aria-label="Previous slide">&larr;</button>
+  <button type="button" id="btnNext" aria-label="Next slide">&rarr;</button>
+  <button type="button" id="btnNotes">Notes</button>
+  <button type="button" id="btnSheet">Run sheet</button>
+  <button type="button" id="btnFull">Full screen</button>
+</div>
+
+<aside id="notes" aria-label="Speaker notes">
+  <div class="body" id="notesBody"></div>
+  <div class="clock">
+    <div class="t" id="clockT">0:00</div>
+    <div class="l" id="clockL"></div>
+    <div class="st" id="clockS">Timer starts on first advance</div>
+    <button type="button" id="clockReset">Reset timer</button>
+  </div>
+</aside>
+
+<div id="sheet" role="dialog" aria-label="Run sheet" aria-modal="true">
+  <div class="panel" id="sheetPanel"></div>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="scene.js"></script>
+<script src="deck.js"></script>
+</body>
+</html>

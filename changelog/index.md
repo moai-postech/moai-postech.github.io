@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [DE 7팀 Final HTML](2026-12-17-de-final-team07-html.md) | Sangwoo Mo(sangwoomo) | 26F Project 자료 | 7팀 HTML 덱을 사이트에 보관하고 Final 링크 |
 | 2026-12-17 | [News oral 괄호](2026-12-17-news-oral-link.md) | Sangwoo Mo(sangwoomo) | Home | VLM reasoning 소식의 (oral) 을 링크 밖으로 |
 | 2026-12-16 | [News 링크 범위](2026-12-16-news-link-scope.md) | Sangwoo Mo(sangwoomo) | Home | safety monitoring 소식만 괄호를 링크 밖으로 |
 | 2026-12-16 | [Focus 제목 줄바꿈](2026-12-16-focus-title-wrap.md) | Sangwoo Mo(sangwoomo) | Home | 줄바꿈 세 안 렌더 비교, 지금 방식 유지 |

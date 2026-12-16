@@ -433,6 +433,7 @@ project:
       final:
         date: "2026-12-17"
         order: 7
+        slides: "teaching/26f-data-engineering/project/final/final_team07/index.html"
     - n: 8
       title: "RecallLink: Cross-Border Recall Monitoring Database for Korean Product Safety Agencies"
       members: ["박준희", "이승아", "엄희선", "이신영", "박규진"]

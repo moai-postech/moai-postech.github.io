@@ -86,5 +86,15 @@
     "archived_sha256": "c1c1c931f160f352cc895265df7456f8ed3686087cc57229b7efe3f001a5a539",
     "archived_bytes": 3911771,
     "pages": 16
+  },
+  {
+    "team": 7,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team07/index.html",
+    "source": "email attachment port-analytics-deck.zip (Suwon Yoon, 2026-12-16); author-hosted copy https://slides.suwonyoon.com/view/3c5d4013daab859f14df",
+    "received_date": "2026-12-16",
+    "original_sha256": "04521b917417fc830a56f5841b98d12fc556feae3ab458edb485e4d3d37befa7",
+    "archived_sha256": "f99674c858963c38e2a0c5bb2370a92a0beeee2585f3b26d0ea336ada4000cb8",
+    "format": "html deck (self-contained folder, unzipped as submitted)"
   }
 ]

@@ -401,6 +401,7 @@ project:
       final:
         date: "2026-12-17"
         order: 3
+        slides: "teaching/26f-data-engineering/project/final/final_team04.pdf"
     - n: 5
       title: "Anomaly-Based Hydraulic Pump Predictive Maintenance with Field Knowledge Accumulation"
       members: ["장해원", "김동근", "김명건", "윤성규"]
@@ -519,6 +520,7 @@ project:
       final:
         date: "2026-12-17"
         order: 2
+        slides: "teaching/26f-data-engineering/project/final/final_team15.pdf"
     - n: 16
       title: "Lab Recommendation Service for Prospective Graduate Students"
       members: ["이승언", "박제현"]
@@ -539,4 +541,5 @@ project:
       final:
         date: "2026-12-17"
         order: 4
+        slides: "teaching/26f-data-engineering/project/final/final_team17.pdf"
 

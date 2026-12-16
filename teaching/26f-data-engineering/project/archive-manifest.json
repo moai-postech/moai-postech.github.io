@@ -96,5 +96,36 @@
     "original_sha256": "04521b917417fc830a56f5841b98d12fc556feae3ab458edb485e4d3d37befa7",
     "archived_sha256": "f99674c858963c38e2a0c5bb2370a92a0beeee2585f3b26d0ea336ada4000cb8",
     "format": "html deck (self-contained folder, unzipped as submitted)"
+  },
+  {
+    "team": 4,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team04.pdf",
+    "source": "Student submission through the Fall 2026 course project sheet",
+    "original_sha256": "48f6e68b8ef831c6c065163b12cc855ae4b89b1e7e35d8aafd01356730d29f8c",
+    "archived_sha256": "46c57830d2ddb29d7966eaa5bd4a6f10aed5eff8b2641874786e79c479722ad2",
+    "archived_bytes": 1729777,
+    "pages": 21
+  },
+  {
+    "team": 15,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team15.pdf",
+    "source": "Student submission through the Fall 2026 course project sheet",
+    "original_sha256": "85b34a3e4c75c914366c7fde725616910a3f9d5a2fc4fced9d29f5038d74ed87",
+    "archived_sha256": "9432836bd9af44765abe789c03cd9be8b1fc8a4010cbff7a00041b89a1b92995",
+    "archived_bytes": 864970,
+    "pages": 24
+  },
+  {
+    "team": 17,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team17.pdf",
+    "source": "Student submission through the Fall 2026 course project sheet",
+    "original_sha256": "9609074186097794966b72e72cd12271d0df938abb521466a4020b62a7a665a2",
+    "archived_sha256": "dde21ada1ff7c02fce3837b1ec43773360384e70b52513ed71d334ab3f07dd57",
+    "archived_bytes": 302509,
+    "pages": 11,
+    "public_copy_note": "Student number removed from the public PDF; original retained in Drive."
   }
 ]

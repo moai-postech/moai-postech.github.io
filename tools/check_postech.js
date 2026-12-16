@@ -8,21 +8,15 @@
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
-const { ROOT, SITE, serve, configBlock } = require('./lib/site');
+const { ROOT, SITE, serve, configBlock, templatePages } = require('./lib/site');
 
 const POSTECH = configBlock('postech');
 const FOOTER = configBlock('footer');
 const LAB = ['index', 'overview', 'seminar', 'funding', 'publications',
   'faculty', 'members', 'other-mentees', 'courses', 'talks', 'contact', 'news', '404'].map(n => n + '.html');
-// 강의 사이트와 스터디 페이지(layouts/course.html): teaching/<id>/index.html 과 그 아래 페이지
-const COURSE = [];
-(function walk(dir) {
-  for (const e of fs.readdirSync(path.join(SITE, dir), { withFileTypes: true })) {
-    const rel = path.join(dir, e.name);
-    if (e.isDirectory() && e.name !== 'slides') walk(rel);
-    else if (e.name === 'index.html') COURSE.push(rel);
-  }
-})('teaching');
+// 강의 사이트와 스터디 페이지(layouts/course.html): teaching/ 아래에서 사이트 틀(assets/style.css)을 쓰는 페이지만 잰다.
+// 강의 사이트에서 연결되는 자료(슬라이드·학생 덱·데모 HTML, PDF)는 사이트 페이지가 아니라 검사하지 않는다(교수 2026-12-17)
+const COURSE = templatePages().filter(p => p.startsWith('teaching' + path.sep));
 
 // 브라우저 안에서 도는 측정. 요소가 있고, 보이고, 링크가 맞고, 로고 비율이 원본과 같은지 본다.
 function inspect({ kind, P, F }) {

@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [Focus 제목 여백](2026-12-17-focus-title-margins.md) | Sangwoo Mo(sangwoomo) | Home | 여백·venue 간격 축소 안 렌더 비교, 한 줄 안 돼 유지 |
 | 2026-12-17 | [Project Slide 글자](2026-12-17-project-slide-label.md) | Sangwoo Mo(sangwoomo) | Teaching Project | 발표 칸 링크 글자 PDF·HTML 을 Slide 로 |
 | 2026-12-17 | [DE 7팀 Final HTML](2026-12-17-de-final-team07-html.md) | Sangwoo Mo(sangwoomo) | 26F Project 자료 | 7팀 HTML 덱을 사이트에 보관하고 Final 링크 |
 | 2026-12-17 | [News oral 괄호](2026-12-17-news-oral-link.md) | Sangwoo Mo(sangwoomo) | Home | VLM reasoning 소식의 (oral) 을 링크 밖으로 |

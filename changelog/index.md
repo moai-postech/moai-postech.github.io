@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | [Focus 제목 줄바꿈](2026-12-16-focus-title-wrap.md) | Sangwoo Mo(sangwoomo) | Home | 줄바꿈 세 안 렌더 비교, 지금 방식 유지 |
 | 2026-12-16 | [Fall 2025 3단계 이름](2026-12-16-study-fall-2025-unified.md) | Sangwoo Mo(sangwoomo) | Teaching | AI Study Fall 2025 Part 3 를 Unified Models 로 |
 | 2026-12-16 | [Winter School 빼기](2026-12-16-talks-drop-winter-school.md) | Sangwoo Mo(sangwoomo) | Research | Invited Talks 에서 2025 KSS Winter School 을 다시 뺌 |
 | 2026-12-16 | [Instruct2Alert 링크](2026-12-16-instruct2alert-links.md) | Sangwoo Mo(sangwoomo) | Home, People | News·Other Mentees 에 WACV'27 arXiv, 손으로 거는 예외 규칙 |

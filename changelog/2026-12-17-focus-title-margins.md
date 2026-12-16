@@ -15,8 +15,11 @@
 ## 결정
 - 지금 배치를 유지하고 판단 근거를 템플릿 머리 주석에 한 줄 더했다.
 
-## 이슈
-- 1024px 에서 Manufacturing AI 탭의 Instruct2Alert 제목이 세 줄이다(어제 기록은 1100px 까지만 봤다). 카드 여백 24px·간격 16px 안을 쓰면 두 줄이 된다. 교수 판단을 기다린다.
+## 후속: 1024px 세 줄 제목(교수 "두 줄로 고쳐")
+- 1024px 에서 Manufacturing AI 탭의 Instruct2Alert 제목이 세 줄이었다(어제 기록은 1100px 까지만 봤다).
+- 961~1199px(원과 카드가 나란하고 카드가 좁은 구간)에서만 카드 여백 32 → 24px, 제목·venue 간격 24 → 16px(`theme.css`). 1200px 이상과 960px 이하는 그대로.
+- 결과(줄 수): 1199·1100·1024px 모두 222 | 221 | 22, 카드 높이 1100px 383 → 367px. 1000px 이상은 세 줄이 없다.
+- 남은 것: 961~999px 에서는 Instruct2Alert 가 아직 세 줄이다. 여백 16px, 간격 8px 로도 안 되고, 원을 4칸으로 줄이면 되지만 원 이름이 띠 밖으로 넘쳐(2026-11 기각 사유) 쓰지 않았다. 흔한 기기 폭이 아니라 그대로 둔다.
 
 ## 검사
-- 읽은 규칙: 저장소 `AGENTS.md`. 렌더 측정: scratchpad playwright 스크립트(시스템 Chrome).
+- 읽은 규칙: 저장소 `AGENTS.md`. 렌더 측정: scratchpad playwright 스크립트(시스템 Chrome). `tools/check_design.js`(시스템 Chrome): 홈·Focus 실패 없음. 실패는 강의 project 표 머리 색, `course.css` 의 `.project-sort select` 글자 크기, `final_team07/script.html` 꼬리말로 이번 변경과 무관.

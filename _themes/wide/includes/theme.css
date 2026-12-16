@@ -533,6 +533,10 @@ a.person-name:hover { color: var(--accent); }
   .focus-rings { grid-column: 1 / span 5; }  /* narrower desktops: four columns made the rings ~250px and the names spilled out of their bands; five keep them near 330–360px */
   .focus-explorer > h2, .focus-panels { grid-column: 6 / -1; }
 }
+@media (min-width: 961px) and (max-width: 1199px) {
+  .focus-explorer { --focus-pad: var(--space-5); }
+  .focus-paper { column-gap: var(--space-4); }  /* narrow side-by-side card: 24px padding and a 16px title–venue gap keep every title within two lines (1024px left Instruct2Alert on three, 교수 2026-12-17) */
+}
 @media (max-width: 960px) {
   :root { --gutter: var(--space-6); --page-margin: 32px; }
   .focus-explorer { --focus-pad: var(--space-6); }

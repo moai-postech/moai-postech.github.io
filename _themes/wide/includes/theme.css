@@ -566,7 +566,7 @@ a.person-name:hover { color: var(--accent); }
   .subnav a { padding-inline: var(--space-3); }  /* People's three tabs stay on one line on a phone instead of leaving Other Mentees alone below */
   .filter-bar { position: relative; column-gap: var(--space-3); row-gap: var(--space-2); }  /* Seminar: the four filters share one line on a phone */
   .filter-link { position: absolute; right: 0; top: calc(100% + var(--space-6) + var(--space-1) / 2); }  /* phones: Full schedule leaves the filter line and sits at the right end of the first year heading, on its baseline, so the filter line is one row on both Seminar tabs and the first year does not jump 24px when switching tabs (교수 2026-11-26) */
-  .person-photo { max-width: 120px; }
+  .person-photo { max-width: 150px; }  /* phones: two members per row are about 174px wide, so a 150px photo fills the card instead of leaving its right third empty; three per row broke names and topics onto two lines (교수 2026-12-17) */
   .mentee-aff { display: block; margin-left: 0; }  /* phones: name and papers on the first line, the affiliation under them at full width */
   .mentee-list .item-main { display: contents; }
   .mentee-list .mentee-name { grid-column: 1; }

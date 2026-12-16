@@ -5,7 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
-| 2026-12-17 | [Project 발표 열 왼쪽 정렬](2026-12-17-project-round-left-align.md) | Sangwoo Mo(sangwoomo) | course.css, COURSE.md | Slide Demo 줄의 Slide 가 25px 당겨지던 것을 열 왼쪽 정렬로 맞춤 |
+| 2026-12-17 | [Project 발표 열 정렬](2026-12-17-project-round-left-align.md) | Sangwoo Mo(sangwoomo) | course.css, COURSE.md | 열 왼쪽 정렬을 적용했다가 비교 뒤 가운데 정렬로 되돌림 |
 | 2026-12-17 | [디자인 검사 정리](2026-12-17-design-check-course-pages.md) | Sangwoo Mo(sangwoomo) | Teaching Project | 7팀 script.md 틀 제거, 정렬 열 머리 조정 등록, 연결 자료는 POSTECH 검사 제외 |
 | 2026-12-17 | [Focus 제목 여백](2026-12-17-focus-title-margins.md) | Sangwoo Mo(sangwoomo) | Home | 한 줄 안 기각, 961~1199px 여백 줄여 세 줄 제목 해소 |
 | 2026-12-17 | [Project Slide 글자](2026-12-17-project-slide-label.md) | Sangwoo Mo(sangwoomo) | Teaching Project | 발표 칸 링크 글자 PDF·HTML 을 Slide 로 |

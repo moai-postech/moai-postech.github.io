@@ -9,3 +9,6 @@
 - 쓰이지 않게 된 `.link-aside` 스타일(`_themes/wide/includes/theme.css`)을 지웠다. 10-21 결정(괄호는 링크 안에 두되 색칠하지 않음)을 대체한다.
 - 그대로 둔 것: 이름의 일부인 워크숍 약칭 `(SP4V)`, `(PixFoundation)`, `(POETS)` 와 `X (Twitter)`.
 - 규칙: `AGENTS.md` 논문 링크 항목에 한 줄 보탰다.
+
+## 이어서
+- 교수: "SP4V (structural priors for vision) 이거는 그냥 전체에 거는 걸로". 워크숍 이름과 풀이는 한 덩어리라 링크를 전체에 다시 걸었다. 논문 소식의 `(oral)` 같은 덧말만 링크 밖이다.

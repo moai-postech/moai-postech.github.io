@@ -25,6 +25,7 @@
 | teaching-term-navigation | `courses.html`, `study-group.html`, `talks.html` | 세 목록 탭(Courses·Study Group·Talks)의 오른쪽 정보(학기·발표 장소) 14→15px. 학수번호는 14px 유지. | 학기와 발표 장소는 해당 강의·기관으로 이동하는 선택지이고, 형제 탭끼리 오른쪽 정보 크기가 같아야 탭을 오갈 때 흔들리지 않는다(교수 2026-11-18). |
 | focus-card-rhythm | `index.html` | Research Focus 카드: 방향 이름(h3) 자체 여백은 0, 방향 이름과 BRAIN → BODY → IMPACT 를 묶은 머리 덩어리(.focus-head) 아래를 묶음 제목 기본 16px 대신 24px 로. 논문 사이 12→16px, 목록→People 선 16→24px. | 카드가 원 높이(360px) 고정에서 내용 높이로 바뀌어 남는 여백이 사라졌다. 논문 사이 16px 보다 한 단계 큰 24px 로 머리와 목록, 목록과 People 을 갈라 위계가 서고 위아래로 붙어 보이지 않는다(교수 2026-11-24). 카드는 여전히 원보다 작다. |
 | talks-seminar-bands | `talks.html` | Invited Talks 줄을 Lab Seminar 와 같은 띠(Research 초록, Education 회색)로 두고 제목을 600→500. | Seminar 두 탭이 한 가족으로 읽히게 Lab Seminar 의 띠와 제목 굵기(seminar-title 500)를 그대로 쓴다. 띠 안에서 600 은 무겁다(교수 2026-11-26). |
+| project-sort-key-head | `teaching/25f-data-engineering/project/index.html`, `teaching/26f-data-engineering/project/index.html`, `teaching/26s-programming-for-data-science/project/index.html` | Teams 표에서 지금 정렬 기준인 열 머리(TEAM, PROPOSAL, FINAL)만 회색 → 본문색. | 표가 무엇으로 정렬됐는지 머리에서 읽히게 한다. 정렬된 회차 칸의 굵은 #n 과 짝이다(교수 2026-12-15). |
 
 ## 전체 페이지 검토
 
@@ -46,13 +47,13 @@
 | `404.html` | 연구실 · 짧은 안내 | 기본 유지 | 문장 하나와 홈 이동 링크16px. 넓은 빈 공간은 오류 안내 페이지의 의도된 구성. |
 | `teaching/25f-data-engineering/index.html` | 강의 · Home | 공통 컴포넌트 조정 | 소개18px·본문16px 유지. 운영 정보는16px로 읽기 쉽게 확대하고 3열 파트 카드 설명14px은 밀도에 맞춰 유지. |
 | `teaching/25f-data-engineering/schedule/index.html` | 강의 · Schedule | 공통 컴포넌트 조정 | 행 수가 많은 일정 표는 제목16px·날짜14px·표 머리13px 유지. 자료 동작15px와 초청 연사 이름16px로 식별 강화. 초청 일정도 Project와 같은 스티커를 사용하고 연사와 시간·장소를 묶어 배치. |
-| `teaching/25f-data-engineering/project/index.html` | 강의 · Project | 기본 유지 | Timeline 본문16px·설명14px, 팀 제목16px·팀원14px의 위계 유지. 시트 이동은 공통 동작15px 적용. Timeline은 세 블록 가로 배치, 발표 열은 가운데 정렬.  평가 방식은 합산 흐름, 기준은 카드로 구조화. |
+| `teaching/25f-data-engineering/project/index.html` | 강의 · Project | 조정 | Timeline 본문16px·설명14px, 팀 제목16px·팀원14px의 위계 유지. 시트 이동은 공통 동작15px 적용. Timeline은 세 블록 가로 배치, 발표 열은 왼쪽 정렬(교수 2026-12-17). 정렬 기준 열 머리만 본문색. 평가 방식은 합산 흐름, 기준은 카드로 구조화. |
 | `teaching/26f-data-engineering/index.html` | 강의 · Home | 공통 컴포넌트 조정 | 소개18px·본문16px 유지. 운영 정보는16px로 읽기 쉽게 확대하고 3열 파트 카드 설명14px은 밀도에 맞춰 유지. |
 | `teaching/26f-data-engineering/schedule/index.html` | 강의 · Schedule | 공통 컴포넌트 조정 | 행 수가 많은 일정 표는 제목16px·날짜14px·표 머리13px 유지. 자료 동작15px와 초청 연사 이름16px로 식별 강화. 초청 일정도 Project와 같은 스티커를 사용하고 연사와 시간·장소를 묶어 배치. |
-| `teaching/26f-data-engineering/project/index.html` | 강의 · Project | 기본 유지 | Timeline 본문16px·설명14px, 팀 제목16px·팀원14px의 위계 유지. 시트 이동은 공통 동작15px 적용. Timeline은 세 블록 가로 배치, 발표 열은 가운데 정렬.  평가 방식은 합산 흐름, 기준은 카드로 구조화. |
+| `teaching/26f-data-engineering/project/index.html` | 강의 · Project | 조정 | Timeline 본문16px·설명14px, 팀 제목16px·팀원14px의 위계 유지. 시트 이동은 공통 동작15px 적용. Timeline은 세 블록 가로 배치, 발표 열은 왼쪽 정렬(교수 2026-12-17). 정렬 기준 열 머리만 본문색. 평가 방식은 합산 흐름, 기준은 카드로 구조화. |
 | `teaching/26s-programming-for-data-science/index.html` | 강의 · Home | 공통 컴포넌트 조정 | 소개18px·본문16px 유지. 운영 정보는16px로 읽기 쉽게 확대하고 3열 파트 카드 설명14px은 밀도에 맞춰 유지. |
 | `teaching/26s-programming-for-data-science/schedule/index.html` | 강의 · Schedule | 공통 컴포넌트 조정 | 행 수가 많은 일정 표는 제목16px·날짜14px·표 머리13px 유지. 자료 동작15px와 초청 연사 이름16px로 식별 강화. 초청 일정도 Project와 같은 스티커를 사용하고 연사와 시간·장소를 묶어 배치. |
-| `teaching/26s-programming-for-data-science/project/index.html` | 강의 · Project | 기본 유지 | Timeline 본문16px·설명14px, 팀 제목16px·팀원14px의 위계 유지. 시트 이동은 공통 동작15px 적용. Timeline은 세 블록 가로 배치, 발표 열은 가운데 정렬.  평가 방식은 합산 흐름, 기준은 카드로 구조화. |
+| `teaching/26s-programming-for-data-science/project/index.html` | 강의 · Project | 조정 | Timeline 본문16px·설명14px, 팀 제목16px·팀원14px의 위계 유지. 시트 이동은 공통 동작15px 적용. Timeline은 세 블록 가로 배치, 발표 열은 왼쪽 정렬(교수 2026-12-17). 정렬 기준 열 머리만 본문색. 평가 방식은 합산 흐름, 기준은 카드로 구조화. |
 | `teaching/27s-programming-for-ax/index.html` | 강의 · Home | 공통 컴포넌트 조정 | 소개18px·본문16px 유지. 운영 정보는16px로 읽기 쉽게 확대하고 3열 파트 카드 설명14px은 밀도에 맞춰 유지. |
 | `teaching/27s-programming-for-ax/schedule/index.html` | 강의 · Schedule | 공통 컴포넌트 조정 | 행 수가 많은 일정 표는 제목16px·날짜14px·표 머리13px 유지. 자료 동작15px와 초청 연사 이름16px로 식별 강화. 초청 일정도 Project와 같은 스티커를 사용하고 연사와 시간·장소를 묶어 배치. |
 | `teaching/27s-programming-for-ax/project/index.html` | 강의 · Project | 기본 유지 | Timeline 본문16px·설명14px, 팀 제목16px·팀원14px의 위계 유지. 시트 이동은 공통 동작15px 적용. Timeline은 세 블록 가로 배치, 발표 열은 가운데 정렬.  평가 방식은 합산 흐름, 기준은 카드로 구조화. |

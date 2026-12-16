@@ -83,3 +83,11 @@ exclude:
   - visual-review-bundle   # 검수용 로컬 묶음(gitignore). 빼지 않으면 로컬 빌드가 153MB 를 iCloud 에서 읽어 5분 넘게 걸렸다(2026-11-10)
   - assets/publications/22_iclr_digan_slides.pdf   # project·slides·poster 가 모두 있어 화면에 slides 를 안 내는 논문. 저장소 보관용(교수 2026-11-09)
   - assets/publications/25_cvpr_oak_slides.pdf
+
+# 학생이 낸 자료 보관본(project/<회차>/<팀>/)의 md 는 원본 그대로 두고 사이트 틀을 씌우지 않는다. GitHub Pages 의 optional-front-matter 가
+# 7팀 script.md 를 사이트 틀의 script.html 로 올려 디자인 검사가 수천 건 실패했다(2026-12-17). 원본 script.md 는 그대로 함께 올라간다
+defaults:
+  - scope:
+      path: "teaching/*/project/*/*"
+    values:
+      layout: null

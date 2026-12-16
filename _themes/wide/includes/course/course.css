@@ -225,7 +225,11 @@ a.cs-title:hover { color: var(--accent); }
 .project-round a { display: block; margin-top: var(--space-1); color: var(--accent); font-size: var(--text-meta); font-weight: var(--weight-emphasis); }  /* PDF under the date and order */
 .project-materials { display: flex; justify-content: center; gap: var(--space-3); margin-top: var(--space-1); }
 .project-materials a { display: inline; margin: 0; }
-.project-materials a:has(+ a)::before, .project-materials a + a::before { inset: -8px -6px; }  /* Slide and Demo side by side on one line, so a row with a demo is no taller than the rest; the pair is centred, so its Slide sits left of the column's other Slide links (교수 2026-12-15). The touch areas meet in the 12px gap instead of overlapping */
+.project-materials a:has(+ a)::before, .project-materials a + a::before { inset: -8px -6px; }  /* Slide and Demo side by side on one line, so a row with a demo is no taller than the rest (교수 2026-12-15). The touch areas meet in the 12px gap instead of overlapping */
+@media (min-width: 681px) {
+  .project-teams :is(th, td).project-round { text-align: left; }
+  .project-teams .project-materials { justify-content: flex-start; }
+}  /* desktop: PROPOSAL and FINAL, each date and each Slide start at one x down the column, so a row with Slide Demo keeps its Slide in line instead of the centred pair pulling it 25px left (교수 2026-12-17, replaces the centred pair of 2026-12-15); the dates are all one width, so the column still reads as before. Demo runs on to the right inside the cell */
 .project-day th { padding-top: var(--space-5); }  /* Proposal and Final order: a heading per presentation day, the course schedule's Part row, so the day change is read, not worked out from the dates (2026-12-15 디자인 검토) */
 .project-teams tbody:first-of-type > .project-day:first-child th { padding-top: var(--space-4); }  /* clear of the dark heading rule, so the two rules do not read as one double line */
 .project-teams thead th.is-sort-key { color: var(--text); }

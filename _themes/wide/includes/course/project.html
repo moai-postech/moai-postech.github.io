@@ -150,6 +150,9 @@
           group.appendChild(row);
         });
       }
+      // Remember the chosen order per course page, so a reload keeps it instead of falling back to Team number (교수 2026-12-17)
+      var key = 'project-sort:' + location.pathname;
+      function save(value) { try { localStorage.setItem(key, value); } catch (e) {} }
       function announce() {
         var dayCount = table.querySelectorAll('.project-day').length;
         status.textContent = 'Teams sorted by ' + select.options[select.selectedIndex].text.toLowerCase() + (dayCount ? ', ' + dayCount + (dayCount === 1 ? ' day.' : ' days.') : '.');
@@ -167,14 +170,19 @@
         button.addEventListener('click', function () {
           if (select.value === th.dataset.roundId) return;
           select.value = th.dataset.roundId;
+          save(select.value);
           sortTeams(select.value);
           announce();
         });
       });
       select.addEventListener('change', function () {
+        save(select.value);
         sortTeams(select.value);
         announce();
       });
+      var saved = null;
+      try { saved = localStorage.getItem(key); } catch (e) {}
+      if (saved && select.querySelector('option[value="' + saved + '"]')) select.value = saved;
       sortTeams(select.value);  // a browser that restores the menu on Back gets the matching order
       controls.hidden = false;
     }());

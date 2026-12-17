@@ -1,5 +1,5 @@
 # 2026-12-17 26F 데이터엔지니어링 최종 발표자료 3팀 추가
-작성자: Sangwoo Mo(sangwoomo) | 대상: `_data/courses/26f-data-engineering.yml`, `teaching/26f-data-engineering/project/final/`, `teaching/26f-data-engineering/project/archive-manifest.json` | 도구: Codex
+작성자: Sangwoo Mo(sangwoomo) | 대상: `_data/courses/26f-data-engineering.yml`, `teaching/26f-data-engineering/project/final/`, `teaching/26f-data-engineering/project/archive-manifest.json`, `_themes/wide/includes/course/COURSE.md` | 도구: Codex
 
 > **한줄 결론: 4·15·17팀이 제출한 최종 슬라이드 PDF를 보관하고 강의 홈페이지 Final 칸에 연결했다.**
 
@@ -19,3 +19,4 @@ Drive 원본 링크 대신 사이트에 PDF 사본을 두었다. 17팀 학생번
 교수 요청에 따라 17팀 최종 공개 PDF를 학생이 제출한 파일 그대로 교체했다. 기존 링크와 제안서는 그대로 두었다.
 4팀과 15팀도 압축본 대신 원본 PDF로 교체했다. 세 최종 공개본의 해시는 각 제출본과 일치한다.
 3팀이 메일로 제출한 최종 발표 PDF도 원본 그대로 Final 칸에 연결했다.
+3팀은 데모 소스 없이 URL만 제출해, 교수 결정에 따라 팀의 Streamlit URL을 Final의 Demo에 연결했다. 소스를 받으면 사이트에 보관·임베드하고, 링크만 받으면 팀 링크를 쓰는 기준을 COURSE.md에 남겼다.

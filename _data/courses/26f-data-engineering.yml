@@ -397,6 +397,7 @@ project:
         date: "2026-12-17"
         order: 1
         slides: "teaching/26f-data-engineering/project/final/final_team03.pdf"
+        demo: "https://informs-2026-assistant.streamlit.app/"
     - n: 4
       title: "BenefitLens: An End-to-End Data Pipeline for Personalized Student Support Discovery and Application Drafting"
       members: ["장신형", "김혜빈", "서재은"]

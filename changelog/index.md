@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | [IPIU 발표 제목 대소문자](2026-12-18-ipiu-title.md) | Sangwoo Mo(sangwoomo) | Talks | are·is 소문자 |
 | 2026-12-18 | [8팀 Highlight 사진](2026-12-18-de-highlight-recalllink-photo.md) | Sangwoo Mo(sangwoomo) | 강의 Highlights | 최종 발표의 대상 수상 배너로 사진 교체 |
 | 2026-12-18 | [8팀 수상 기사 링크](2026-12-18-de-highlight-recalllink-article.md) | Sangwoo Mo(sangwoomo) | 강의 Highlights | Data+AI Innovation Challenge 대상에 디지털투데이 기사 링크, 시상 사진 없음 |
 | 2026-12-18 | [DE 최종 데모·시트 맞춤](2026-12-18-de-final-demos-sheet-sync.md) | Sangwoo Mo(sangwoomo) | 강의 Project | 2팀 YouTube·4팀 HTML 데모를 Final 에 추가, 4팀 데모 원본 보관 |

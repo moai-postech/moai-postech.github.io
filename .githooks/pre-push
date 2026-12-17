@@ -55,6 +55,12 @@ while read -r local_ref local_sha remote_ref remote_sha; do
       echo "[pre-push] PDF 압축 검사"
       (cd "$wt" && printf '%s\n' "$pdfs" | tr '\n' '\0' | xargs -0 "$MOAI_PY" tools/compress_pdf.py --check) </dev/null || fail=1
     fi
+    # 그림(PNG·JPG·WebP)도 같은 기준으로 본다(교수 2026-12-17)
+    imgs=$(git diff --name-only --diff-filter=AM "$base" "$local_sha" -- '*.png' '*.jpg' '*.jpeg' '*.webp' '*.PNG' '*.JPG' '*.JPEG')
+    if [ -n "$imgs" ]; then
+      echo "[pre-push] 그림 압축 검사"
+      (cd "$wt" && printf '%s\n' "$imgs" | tr '\n' '\0' | xargs -0 "$MOAI_PY" tools/compress_img.py --check) </dev/null || fail=1
+    fi
   fi
   echo "[pre-push] ${local_sha%"${local_sha#???????}"} 빌드 중"
   if ! (cd "$wt" && bundle exec jekyll build -q -d "$MOAI_CACHE/prepush-site" >"$MOAI_CACHE/prepush-build.log" 2>&1); then

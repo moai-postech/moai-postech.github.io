@@ -157,5 +157,15 @@
     "archived_sha256": "cf754ff5f117ec9ab2829cd822f32f4194f30e9a46e04b6a82a18729d8b6a8e1",
     "archived_bytes": 2552875,
     "pages": 34
+  },
+  {
+    "team": 13,
+    "round": "demo",
+    "path": "teaching/26f-data-engineering/project/demo/team13/index.html",
+    "source": "email attachment Stride_Demo_version.zip (Sanghoon Kang, 2026-12-17 22:27 KST), public version with synthetic data replacing hospital-collected data; replaces the 2026-12-17 15:50 KST submission",
+    "received_date": "2026-12-17",
+    "original_sha256": "c4101737e9836c66e8456da6134f1f1fbc96336704abcbbe66d224e437f013f6",
+    "archived_sha256": "eb2b9765c2798fc8f12ca309b240bb2e783911f36de3b99c5cb63c4e62522132",
+    "format": "self-contained html (submitted index.html saved as stride.html) with stride_device.sqlite and stride_server.sqlite, unzipped as submitted"
   }
 ]

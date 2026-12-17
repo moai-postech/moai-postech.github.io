@@ -7,7 +7,7 @@
 | --- | --- | --- | --- | --- |
 | 2026-12-17 | [로컬 환경 iCloud 밖으로](2026-12-17-local-env-outside-icloud.md) | Sangwoo Mo(sangwoomo) | 도구 | vendor·.bundle 치움, playwright 는 캐시에 두고 node_modules 는 링크 |
 | 2026-12-17 | [그림 압축 규칙](2026-12-17-image-compression.md) | Sangwoo Mo(sangwoomo) | `tools/compress_img.py`, `assets/img/` | 그림도 PDF 와 같은 화질 기준으로 압축하고 push 전에 검사, 안 쓰는 스케치 PNG·아이콘 삭제, 덜 줄어든 PDF 4개 압축 |
-| 2026-12-17 | [팀원 연구실 페이지 링크](2026-12-17-student-lab-pages.md) | Sangwoo Mo(sangwoomo) | 강의 Project Teams | 개인 사이트 없는 팀원은 연구실 구성원 페이지로(71명 연결) |
+| 2026-12-17 | [팀원 연구실 페이지 링크](2026-12-17-student-lab-pages.md) | Sangwoo Mo(sangwoomo) | 강의 Project Teams | 개인 사이트 없는 팀원은 연구실 구성원 페이지로(72명 연결) |
 | 2026-12-17 | [DE Highlights 팀 4](2026-12-17-de-highlight-posid.md) | Sangwoo Mo(sangwoomo) | 26F Project Highlights | 팀 4 PoSID 아이디어톤 1등을 Highlights 맨 아래에, 수업 전 수상임을 밝혀 씀 |
 | 2026-12-17 | [IPIU 2027 제목](2026-12-17-talks-ipiu-title.md) | Sangwoo Mo(sangwoomo) | `_data/talks.yml` | IPIU 2027 발표 제목 TBD 를 확정 제목으로 |
 | 2026-12-17 | [Project 정렬 기억](2026-12-17-project-sort-remember.md) | Sangwoo Mo(sangwoomo) | 강의 Project Teams | 고른 Sort by 를 새로고침 뒤에도 유지 |

@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | [8팀 수상 기사 링크](2026-12-18-de-highlight-recalllink-article.md) | Sangwoo Mo(sangwoomo) | 강의 Highlights | Data+AI Innovation Challenge 대상에 디지털투데이 기사 링크, 시상 사진 없음 |
 | 2026-12-18 | [DE 최종 데모·시트 맞춤](2026-12-18-de-final-demos-sheet-sync.md) | Sangwoo Mo(sangwoomo) | 강의 Project | 2팀 YouTube·4팀 HTML 데모를 Final 에 추가, 4팀 데모 원본 보관 |
 | 2026-12-17 | [논문 순서 통일](2026-12-17-paper-order.md) | Sangwoo Mo(sangwoomo) | Home, Other Mentees, 데이터 주석 | 대표 논문·멘티 논문을 publications 순서로 |
 | 2026-12-17 | [INDI·T-PRH ICLR 2027](2026-12-17-iclr27-indi-tprh.md) | Sangwoo Mo(sangwoomo) | Publications, Research, Home, News | 두 논문을 ICLR 2027 로 옮기고 OpenReview 링크, News 소식 |

@@ -8,6 +8,7 @@
   - `_data/focus.yml`: 대표 논문 데이터를 publications.yml 순서로(정방향). 화면은 `focus.html` 이 `reversed` 로 뒤집어 연구 흐름이 보이게 한다(교수: accept 논문이 위, arXiv 가 아래). 화면 순서 Agentic: Distractors(EMNLP'26) → Why Where How → Loud and Clear. Physical: Bring My Cup(ICML'26) → INDI(ICLR'27) → Rethinking Active Perception. Manufacturing: Instruct2Alert → PRISM.
   - `_data/members.yml` Other Mentees: Woomin Song(TMLR'25, ICLR'24), Hyunwoo Kang(CVPRW'22, NeurIPS'21)을 최신이 앞으로.
   - `news.yml`, `research.yml`, `focus.yml`, `members.yml` 머리 주석에 방향 규칙 한 줄.
+- News 문구(교수): ICLR'27 소식의 `VLA models` → `intent distillation for VLAs`, `representation convergence` → `the Platonic representation hypothesis`(너무 모호하고 PRH 가 안 보인다는 지적). NeurIPS'26 소식의 `VLM learning` → `VLM adaptation`(learning 은 너무 일반적).
 - 그대로인 것: publications.yml(새 규칙으로도 순서가 같음), Research 칩(역순 유지, 2026-10-26 결정), 개인 사이트, CV.
 - 기각: 저자 역할 없이 impact → 성 순만 쓰는 안(NeurIPS 2023 S-CLIP, NeurIPS 2026 TARA 가 아래로 감). Home 대표 논문을 정방향(preprint 가 위)으로 보이는 안(교수가 흐름이 보이는 역순으로 바꿈).
 - 검사: `tools/paper_sync_check.py`(순서 검사 추가) "세 결과물 일치: 논문 38편", Jekyll 빌드.

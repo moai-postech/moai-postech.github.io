@@ -5,7 +5,7 @@
 # 2025 KSS Winter School(Foundation Models for Vision and Language (with Code))은 올리지 않는다(교수 2026-12-16, 10-22 에 뺐다가 11-17 에 되살린 뒤 다시 뺌). 다시 넣자고 하지 않는다.
 - year: "2027"
   talks:
-    - title: "TBD"  # IPIU 2027 신진연구자 발표. 제목·자료가 정해지면 바꾸고 url 을 단다(교수 2026-11-26)
+    - title: "If Agents Are the Answer in Robotics, What Is the Question?"  # IPIU 2027 신진연구자 발표(2027-02-18 또는 19). 자료가 나오면 url 을 단다(교수 2026-12-17)
       venues: [{name: "IPIU Invited Talk", url: "https://www.ipiu.or.kr/"}]
 - year: "2026"
   talks:

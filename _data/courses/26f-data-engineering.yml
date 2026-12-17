@@ -345,7 +345,7 @@ project:
       name: "Proposal"
     - id: "final"
       name: "Final"
-  # Highlights: title 은 `순위, 대회명`(연도·회차 없이), when(아래 작은 회색 글씨)은 상 이름, 무엇을 했는지는 text 에만 둔다. 세 과목(25F·26F·26S) 양식을 함께 맞춘다(교수 2026-12-07). 여러 개면 팀 번호순이 아니라 임팩트순(높은 순위가 위)으로 둔다(교수 2026-12-07). 임팩트는 순위만이 아니라 대회 규모와 상의 격으로 본다. 한 기관 아이디어톤 1등(팀 4)은 전국 대회 5등(팀 1) 아래다(교수 2026-12-17). 수업 전에 받은 상은 프로젝트가 낳은 성과처럼 읽히지 않게 순서를 밝혀 쓴다(교수 2026-12-17). 기사가 나오면 url 을, 시상 사진이 오면 photo 를 바꾼다.
+  # Highlights: title 은 `순위, 대회명`(연도·회차 없이), when(아래 작은 회색 글씨)은 상 이름, 무엇을 했는지는 text 에만 둔다. 세 과목(25F·26F·26S) 양식을 함께 맞춘다(교수 2026-12-07). 여러 개면 팀 번호순이 아니라 임팩트순(높은 순위가 위)으로 둔다(교수 2026-12-07). 수업 전에 받은 상은 넣지 않는다(교수 2026-12-17, 팀 4 PoSID 아이디어톤). 기사가 나오면 url 을, 시상 사진이 오면 photo 를 바꾼다.
   highlights:
     - title: "1st Place, Data+AI Innovation Challenge"
       when: "Deputy Prime Minister's Award"
@@ -358,11 +358,6 @@ project:
       photo_alt: "Team 1 holding the Korea Coast Guard Commissioner's Award at the DATA·AI Analysis Competition ceremony"
       url: "https://ccnnews.co.kr/news/articleView.html?idxno=418543"
       text: "Team 1 grew their course project into an AI map that estimates road ice every 100 m along the Jeonbuk expressways, even on stretches with no road sensor. It competed among 1,099 participants in a national competition hosted by KISTI."
-    - title: "1st Place, PoSID Postal Finance Innovation Ideathon"
-      when: "Top Excellence Award"
-      photo: "teaching/26f-data-engineering/project/highlights/2026-posid-ideathon.jpg"
-      photo_alt: "BenefitLens screen listing the PoSID Postal Finance Innovation Ideathon as an archived competition, from Team 4's final slides"
-      text: "Before this course, Team 4 took first place at a Korea Post finance ideathon with a savings account that protects older customers from scams through a funds lock and branch checks. In the course they built BenefitLens, which finds funding notices for students and helps draft applications, and tested it on that ideathon's notice."
   teams:
     - n: 1
       title: "AI-Based Highway Icing Risk Map Integrating Weather and Road Conditions"

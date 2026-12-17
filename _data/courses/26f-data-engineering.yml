@@ -469,6 +469,8 @@ project:
       final:
         date: "2026-12-17"
         order: 5
+        slides: "teaching/26f-data-engineering/project/final/final_team10.pdf"
+        demo: "https://youtu.be/aO1ZUQKQKr4"
     - n: 11
       title: "Personalized Meal Recommendation System Based on Dietary Restrictions"
       members: ["박채원", "이상형", "조은찬", "황보겸"]

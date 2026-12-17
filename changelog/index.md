@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [Project 팀원 개인 사이트](2026-12-17-student-sites.md) | Sangwoo Mo(sangwoomo) | 강의 Project Teams | 팀원 이름을 공개 개인 사이트·LinkedIn 으로 링크(8명) |
 | 2026-12-17 | [DE 최종 발표자료 3팀](2026-12-17-de-final-slides.md) | Sangwoo Mo(sangwoomo) | 26F Project 자료 | 4·15·17팀 최종 슬라이드 PDF 추가 |
 | 2026-12-17 | [Members 폰 사진](2026-12-17-members-phone-photo.md) | Sangwoo Mo(sangwoomo) | People Members | 폰 사진 120→150px 로 2열 카드 채움, 작은 디자인 개선은 알아서 반영 |
 | 2026-12-17 | [Project 발표 열 정렬](2026-12-17-project-round-left-align.md) | Sangwoo Mo(sangwoomo) | course.css, COURSE.md | 열 왼쪽 정렬을 적용했다가 비교 뒤 가운데 정렬로 되돌림 |

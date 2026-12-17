@@ -12,3 +12,4 @@
 - 그대로인 것: publications.yml(새 규칙으로도 순서가 같음), Research 칩(역순 유지, 2026-10-26 결정), 개인 사이트, CV.
 - 기각: 저자 역할 없이 impact → 성 순만 쓰는 안(NeurIPS 2023 S-CLIP, NeurIPS 2026 TARA 가 아래로 감). Home 대표 논문을 정방향(preprint 가 위)으로 보이는 안(교수가 흐름이 보이는 역순으로 바꿈).
 - 검사: `tools/paper_sync_check.py`(순서 검사 추가) "세 결과물 일치: 논문 38편", Jekyll 빌드.
+- 고침: 처음 넣은 `limit: 3 reversed` 는 Liquid 가 무시해 배포본이 뒤집히지 않았다. `reversed limit: 3` 으로 바꿨다(배포본에서 확인).

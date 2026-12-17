@@ -494,7 +494,7 @@ project:
         slides: "teaching/26f-data-engineering/project/final/final_team12.pdf"
         demo: "teaching/26f-data-engineering/project/demo/team12/index.html"
     - n: 13
-      title: "Advice and Paper Recommendations from Experience Paths"
+      title: "Stride: Gait-Based Screening for Physical Frailty in Older Adults"
       members: ["김진오", "남승범", "강상훈", "안세혁"]
       proposal:
         date: "2026-10-20"
@@ -503,6 +503,7 @@ project:
       final:
         date: "2026-12-17"
         order: 8
+        slides: "teaching/26f-data-engineering/project/final/final_team13.pdf"
     - n: 14
       title: "Difficulty-Aware Active 3D Scanning: An Object Difficulty Database for Curriculum-Guided NBV Learning"
       members: ["김민규", "박수영", "임도유"]

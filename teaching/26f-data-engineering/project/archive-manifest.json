@@ -146,5 +146,16 @@
     "archived_sha256": "921d9bcd4e8ec8edfacb7d5671b31a69e9da5e31dba0a807747986e5f3b82128",
     "archived_bytes": 1471665,
     "pages": 49
+  },
+  {
+    "team": 13,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team13.pdf",
+    "source": "Student submission through the Fall 2026 course final presentation email",
+    "received_date": "2026-12-17",
+    "original_sha256": "cf754ff5f117ec9ab2829cd822f32f4194f30e9a46e04b6a82a18729d8b6a8e1",
+    "archived_sha256": "cf754ff5f117ec9ab2829cd822f32f4194f30e9a46e04b6a82a18729d8b6a8e1",
+    "archived_bytes": 2552875,
+    "pages": 34
   }
 ]

@@ -28,7 +28,7 @@
     - name: "Learning in the Wild"
       summary: "Statistical priors for learning from an imperfect, open-ended world."
       papers:
-        - { short: "T-PRH", venue: "arXiv'26", url: "https://arxiv.org/abs/2609.27252" }
+        - { short: "T-PRH", venue: "ICLR'27", url: "https://arxiv.org/abs/2609.27252" }
         - { short: "ToMA", venue: "NeurIPS'26", url: "https://arxiv.org/abs/2604.26370" }
         - { short: "PDS", venue: "ICLR'26", url: "https://arxiv.org/abs/2602.19756" }
         - { short: "OAK", venue: "CVPR'25", url: "https://arxiv.org/abs/2512.16202" }
@@ -80,7 +80,7 @@
       summary: "Behavioral priors for robots that understand the people they serve."
       papers:
         - { short: "ActPer", venue: "arXiv'26", match: "Rethinking Active Perception with Passive VLMs" }
-        - { short: "INDI", venue: "arXiv'26", url: "https://arxiv.org/abs/2608.23478" }
+        - { short: "INDI", venue: "ICLR'27", url: "https://arxiv.org/abs/2608.23478" }
         - { short: "VAP", venue: "ICML'26", url: "https://arxiv.org/abs/2512.20014" }
     - name: "Multisensory Learning"
       summary: "Sensory priors for robots that touch, hear, and feel the world."

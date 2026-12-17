@@ -28,19 +28,23 @@
       authors: "Suchan Lee, Woomin Song, Hwanjo Yu†, Sangwoo Mo†"
       links:
         code: "https://github.com/isuchan0212/why-where-how"
-    - title: "What Converges in the Platonic Representation Hypothesis? Structure over Geometry"
-      url: "https://arxiv.org/abs/2609.27252"
-      authors: "Junwon You, Mihyun Jang, Sangwoo Mo†, Jae-Hun Jung†"
-      links:
-        code: "https://github.com/junwon0/what-converges-prh"
+- section: "2027"
+  papers:
     - title: "Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models"
+      official: "https://openreview.net/forum?id=lDlCL1Dee8"
       url: "https://arxiv.org/abs/2608.23478"
       authors: "Sangoh Lee, Sangwoo Mo†, Wook-Shin Han†"
+      venue: "ICLR 2027"
       links:
         project: "https://leesangoh.github.io/indi-project-page/"
         code: "https://github.com/Leesangoh/INDI"
-- section: "2027"
-  papers:
+    - title: "What Converges in the Platonic Representation Hypothesis? Structure over Geometry"
+      official: "https://openreview.net/forum?id=RLI68bLghd"
+      url: "https://arxiv.org/abs/2609.27252"
+      authors: "Junwon You, Mihyun Jang, Sangwoo Mo†, Jae-Hun Jung†"
+      venue: "ICLR 2027"
+      links:
+        code: "https://github.com/junwon0/what-converges-prh"
     - title: "Instruct2Alert: Decoupling Visual Verification from Temporal Alert Control in Video Safety Monitoring"
       url: "https://arxiv.org/abs/2612.12805"
       authors: "Yoel Shin, Byung-In Kim, Sangwoo Mo"

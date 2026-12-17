@@ -1,5 +1,7 @@
 # Home 의 Research news. 위가 최신이다. text 는 마크다운(링크는 [글](주소)).
 # 논문 주제는 논문 링크(강조색), venue 는 학회 공식 페이지 링크를 class="news-quiet" 로 건다(글자색 그대로, hover 때만 강조색, 교수 2026-10-27).
+- date: "2026/12"
+  text: "Papers on [VLA models](https://arxiv.org/abs/2608.23478) and [representation convergence](https://arxiv.org/abs/2609.27252) accepted at <a class=\"news-quiet\" href=\"https://iclr.cc/Conferences/2027\">ICLR'27</a>."
 - date: "2026/10"
   text: "Paper on [safety monitoring](https://arxiv.org/abs/2612.12805) (application) accepted at <a class=\"news-quiet\" href=\"https://wacv.thecvf.com/Conferences/2027\">WACV'27</a>."
 - date: "2026/10"

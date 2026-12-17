@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [INDI·T-PRH ICLR 2027](2026-12-17-iclr27-indi-tprh.md) | Sangwoo Mo(sangwoomo) | Publications, Research, Home, News | 두 논문을 ICLR 2027 로 옮기고 OpenReview 링크, News 소식 |
 | 2026-12-17 | [로컬 환경 iCloud 밖으로](2026-12-17-local-env-outside-icloud.md) | Sangwoo Mo(sangwoomo) | 도구 | vendor·.bundle 치움, playwright 는 캐시에 두고 node_modules 는 링크 |
 | 2026-12-17 | [그림 압축 규칙](2026-12-17-image-compression.md) | Sangwoo Mo(sangwoomo) | `tools/compress_img.py`, `assets/img/` | 그림도 PDF 와 같은 화질 기준으로 압축하고 push 전에 검사, 안 쓰는 스케치 PNG·아이콘 삭제, 덜 줄어든 PDF 4개 압축 |
 | 2026-12-17 | [팀원 연구실 페이지 링크](2026-12-17-student-lab-pages.md) | Sangwoo Mo(sangwoomo) | 강의 Project Teams | 개인 사이트 없는 팀원은 연구실 구성원 페이지로(78명 연결) |

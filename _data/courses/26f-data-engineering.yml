@@ -381,6 +381,7 @@ project:
         date: "2026-12-15"
         order: 2
         slides: "teaching/26f-data-engineering/project/final/final_team02.pdf"
+        demo: "https://www.youtube.com/watch?v=GwchXEKmJ9k"
     - n: 3
       title: "Conference Networking Assistant"
       members: ["하준엽", "이진우", "김제성", "이중재"]
@@ -404,6 +405,7 @@ project:
         date: "2026-12-17"
         order: 3
         slides: "teaching/26f-data-engineering/project/final/final_team04.pdf"
+        demo: "teaching/26f-data-engineering/project/demo/team04/index.html"
     - n: 5
       title: "Anomaly-Based Hydraulic Pump Predictive Maintenance with Field Knowledge Accumulation"
       members: ["장해원", "김동근", "김명건", "윤성규"]

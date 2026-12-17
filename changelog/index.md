@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | [DE 최종 데모·시트 맞춤](2026-12-18-de-final-demos-sheet-sync.md) | Sangwoo Mo(sangwoomo) | 강의 Project | 2팀 YouTube·4팀 HTML 데모를 Final 에 추가, 4팀 데모 원본 보관 |
 | 2026-12-17 | [논문 순서 통일](2026-12-17-paper-order.md) | Sangwoo Mo(sangwoomo) | Home, Other Mentees, 데이터 주석 | 대표 논문·멘티 논문을 publications 순서로 |
 | 2026-12-17 | [INDI·T-PRH ICLR 2027](2026-12-17-iclr27-indi-tprh.md) | Sangwoo Mo(sangwoomo) | Publications, Research, Home, News | 두 논문을 ICLR 2027 로 옮기고 OpenReview 링크, News 소식 |
 | 2026-12-17 | [로컬 환경 iCloud 밖으로](2026-12-17-local-env-outside-icloud.md) | Sangwoo Mo(sangwoomo) | 도구 | vendor·.bundle 치움, playwright 는 캐시에 두고 node_modules 는 링크 |

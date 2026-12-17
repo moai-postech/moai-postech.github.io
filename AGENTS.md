@@ -149,7 +149,7 @@ Seminar 페이지의 정본은 랩 세미나 구글시트(`_data/seminar.yml` �
 2. **논의가 필요한 수정인지 먼저 판정한다(아래 "논의가 필요한 수정").** 해당하면 고치지 않고 `discussions/` 에 안건을 올린 뒤 멈춘다. 고칠 파일마다 `python3 tools/check_changelog.py --who 파일` 로 최근 30일 안에 누가 왜 고쳤는지 본다(아래 "공동 작업: 서로 되돌리기 막기").
 3. **POSTECH 요구사항에 걸리는지 본다(`POSTECH.md` 의 검토 절차).** 머리글·꼬리말·강의 바닥·로고·`_config.yml` 을 바꾸는 요청이면 걸리는 항목을 찾고, 어기는 안은 받지 않는다.
 4. 고친다.
-5. 로컬에서 본다. 그 맥에서 처음이면 `sh tools/setup.sh` 를 먼저 돌린다(Ruby 와 gem 을 iCloud 밖에 설치하고 push 전 검사 훅을 켠다. 여러 번 돌려도 된다).
+5. 로컬에서 본다. 그 맥에서 처음이면 `sh tools/setup.sh` 를 먼저 돌린다(Ruby 와 gem, 검사 스크립트용 playwright·Chromium 을 iCloud 밖 `~/.cache/moai-site` 에 설치하고 저장소의 `node_modules` 를 그곳 링크로 둔 뒤 push 전 검사 훅을 켠다. 여러 번 돌려도 된다). 저장소 안에 `vendor/`·`.bundle/`·실제 `node_modules` 폴더를 만들지 않는다(2026-12-17, iCloud 가 비우거나 맥끼리 충돌 사본을 만든다). `node tools/check_*.js` 가 playwright 를 못 찾으면 이 스크립트를 다시 돌린다.
    ```bash
    tools/jekyll.sh serve
    ```

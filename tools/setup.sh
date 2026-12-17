@@ -1,7 +1,8 @@
 #!/bin/sh
 # 이 맥에서 처음 작업할 때 한 번 돌린다. 여러 번 돌려도 된다(이미 되어 있으면 몇 초 만에 끝난다).
 # 1) Ruby 와 gem 을 iCloud 밖(~/.rubies, ~/.cache/moai-site)에 설치한다. sudo 와 Homebrew 는 필요 없다.
-# 2) push 전 검사 훅(.githooks/pre-push)을 켠다. 훅은 push 할 커밋을 빌드하고 changelog 를 검사해, 실패하면 push 를 멈춘다.
+# 2) 검사 스크립트용 playwright 를 iCloud 밖(~/.cache/moai-site/node)에 설치하고 저장소의 node_modules 를 그곳으로 링크한다.
+# 3) push 전 검사 훅(.githooks/pre-push)을 켠다. 훅은 push 할 커밋을 빌드하고 changelog 를 검사해, 실패하면 push 를 멈춘다.
 # AGENTS.md "검사와 배포".
 set -eu
 root=$(git rev-parse --show-toplevel)
@@ -36,6 +37,33 @@ python3 -c "import fitz, PIL, pypdf" 2>/dev/null || {
   echo "시스템 python3 에 pymupdf·pillow·pypdf 설치 중"
   python3 -m pip install --user -q --no-warn-script-location pymupdf pillow pypdf
 }
+
+# 검사 스크립트(tools/check_*.js)의 playwright. CI(format.yml)와 같은 버전이다. node_modules 는 iCloud 에 두지 않는다(전역 rules/environments.md):
+# 실체는 이 맥의 캐시에 두고 저장소에는 링크만 둔다. 링크가 다른 맥에서 비어 보이면 이 스크립트를 다시 돌린다(2026-12-17)
+PLAYWRIGHT_VERSION=1.48.2
+if command -v npm >/dev/null 2>&1; then
+  node_dir="$MOAI_CACHE/node"
+  [ "$(cat "$node_dir/node_modules/playwright/package.json" 2>/dev/null | sed -n 's/.*"version": "\(.*\)".*/\1/p')" = "$PLAYWRIGHT_VERSION" ] || {
+    echo "playwright $PLAYWRIGHT_VERSION 설치 중"
+    mkdir -p "$node_dir" && npm install --prefix "$node_dir" --no-save --no-package-lock --silent "playwright@$PLAYWRIGHT_VERSION"
+  }
+  # Chromium 은 playwright install 대신 직접 받아 ditto 로 푼다. 이 맥의 node 에서 playwright install 이 압축 풀기에서 멈췄다(2026-12-17)
+  rev=$(sed -n '/"name": "chromium"/,/}/s/.*"revision": "\([0-9]*\)".*/\1/p' "$node_dir/node_modules/playwright-core/browsers.json" | head -1)
+  browser="$HOME/Library/Caches/ms-playwright/chromium-$rev"
+  if [ ! -f "$browser/INSTALLATION_COMPLETE" ]; then
+    echo "Chromium $rev 받는 중(140MB)"
+    tmp=$(mktemp -d)
+    curl -fsSL -o "$tmp/chromium.zip" "https://playwright.azureedge.net/builds/chromium/$rev/chromium-mac-arm64.zip"
+    rm -rf "$browser" && mkdir -p "$browser" && ditto -xk "$tmp/chromium.zip" "$browser" && touch "$browser/INSTALLATION_COMPLETE"
+    rm -rf "$tmp"
+  fi
+  if [ ! -L node_modules ] || [ "$(readlink node_modules)" != "$node_dir/node_modules" ]; then
+    [ -e node_modules ] && [ ! -L node_modules ] && { mkdir -p "$HOME/_delete/$(date +%y%m%d)"; mv node_modules "$HOME/_delete/$(date +%y%m%d)/moai-site-node_modules-$$"; }
+    rm -f node_modules 2>/dev/null; ln -s "$node_dir/node_modules" node_modules
+  fi
+else
+  echo "npm 이 없어 검사 스크립트용 playwright 를 건너뛴다(brew install node 뒤 다시 돌린다)" >&2
+fi
 
 git config core.hooksPath .githooks
 echo "준비됨: $(ruby -v | cut -d' ' -f1-2), push 전 검사 훅 켜짐"

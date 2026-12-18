@@ -167,5 +167,27 @@
     "original_sha256": "c4101737e9836c66e8456da6134f1f1fbc96336704abcbbe66d224e437f013f6",
     "archived_sha256": "eb2b9765c2798fc8f12ca309b240bb2e783911f36de3b99c5cb63c4e62522132",
     "format": "self-contained html (submitted index.html saved as stride.html) with stride_device.sqlite and stride_server.sqlite, unzipped as submitted"
+  },
+  {
+    "team": 11,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team11.pdf",
+    "source": "Course project sheet, team!M12",
+    "received_date": "2026-12-17",
+    "original_sha256": "d3583943888dc52d40a47a82a3cc19c25130cfa862668878632c87d4cac8678b",
+    "archived_sha256": "d3583943888dc52d40a47a82a3cc19c25130cfa862668878632c87d4cac8678b",
+    "archived_bytes": 1138857,
+    "pages": 27
+  },
+  {
+    "team": 16,
+    "round": "final",
+    "path": "teaching/26f-data-engineering/project/final/final_team16.pdf",
+    "source": "Course project sheet, team!M17",
+    "received_date": "2026-12-17",
+    "original_sha256": "3c3a164bdcfe994fdf21822d76c608be99bc393db255bc776585ad1ce4c2ea84",
+    "archived_sha256": "3c3a164bdcfe994fdf21822d76c608be99bc393db255bc776585ad1ce4c2ea84",
+    "archived_bytes": 897554,
+    "pages": 16
   }
 ]

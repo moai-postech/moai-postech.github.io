@@ -484,6 +484,7 @@ project:
       final:
         date: "2026-12-15"
         order: 8
+        slides: "teaching/26f-data-engineering/project/final/final_team11.pdf"
     - n: 12
       title: "Digital Asset Treasury Analysis Dashboard"
       members: ["정인하", "김재호", "오승준"]
@@ -540,6 +541,7 @@ project:
       final:
         date: "2026-12-17"
         order: 6
+        slides: "teaching/26f-data-engineering/project/final/final_team16.pdf"
     - n: 17
       title: "Special Dietary Ingredients Detection Service"
       members: ["Vinia Permata Kusuma"]

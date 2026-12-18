@@ -351,7 +351,7 @@ project:
       when: "Deputy Prime Minister's Award"
       photo: "teaching/26f-data-engineering/project/highlights/2026-data-ai-innovation-challenge.jpg"
       photo_alt: "Grand Prize (Deputy Prime Minister's Award) banner for RecallLink at the Data+AI Innovation Challenge, from Team 8's final slides"
-      url: "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722506"
+      url: "https://www.yna.co.kr/view/AKR20261215041900017?section=society/all"
       text: "Products recalled abroad can still turn up in Korean online stores. Team 8 grew their course project, RecallLink, into an AI that matches product text and images to flag these listings for safety agencies. It competed in the Data Recipe Proposal track."
     - title: "5th Place, DATA·AI Analysis Competition"
       when: "Korea Coast Guard Commissioner's Award"
@@ -551,4 +551,5 @@ project:
         date: "2026-12-17"
         order: 4
         slides: "teaching/26f-data-engineering/project/final/final_team17.pdf"
+
 

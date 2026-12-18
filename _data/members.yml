@@ -1,4 +1,4 @@
-# People 메뉴의 세 페이지. professor 는 Faculty, groups 는 Members(연구실 멤버), mentees 는 Other Mentees 페이지다(순서대로 나온다). mentees 의 papers 는 publications.yml 과 같은 순서(정방향, 최신이 앞)로 쓴다(../AGENTS.md 「논문 순서」, 교수 2026-12-17).
+# People 메뉴의 세 페이지. professor 는 Faculty, groups 는 Members(연구실 멤버), mentees 는 Other Mentees 페이지다(순서대로 나온다). mentees 의 papers 는 publications.yml 의 역순(옛 논문이 앞, 최신이 뒤)으로 쓴다(../AGENTS.md 「논문 순서」, 교수 2026-12-18).
 # bio 는 마크다운 문단(빈 줄로 문단을 나눈다). photo 는 정사각형 사진 경로.
 # 묶음(groups)은 위에서부터 그대로 나온다. 묶음 안의 사람은 입학순이다(먼저 들어온 사람이 앞, 새 사람은 맨 뒤, 교수 2026-10-30). 박사후연구원이 오면 맨 위에 - title: "Postdocs" 묶음을 더한다(페이지 이름이 Students 가 아니라 Lab Members 인 이유).
 # 학생 항목: name(필수), photo(정사각형 400px, assets/img/people/이름.jpg, 없으면 회색 실루엣), url(개인 페이지, 없으면 생략),
@@ -138,7 +138,7 @@ mentees:
       - name: "Sangoh Lee"
         url: "https://leesangoh.github.io/"
         affiliation: "PhD @ POSTECH, w/ Prof. [Wook-Shin Han](https://wscrony.github.io/)"
-        papers: "[ICLR'27](https://arxiv.org/abs/2608.23478), [ICML'26](https://arxiv.org/abs/2512.20014)"
+        papers: "[ICML'26](https://arxiv.org/abs/2512.20014), [ICLR'27](https://arxiv.org/abs/2608.23478)"
   - title: "During Postdoc"
     people:
       - name: "Byeongju Woo"
@@ -158,7 +158,7 @@ mentees:
       - name: "Woomin Song"
         url: "https://woominsong.github.io/"
         affiliation: "PhD @ KAIST, w/ Prof. [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html)"
-        papers: "[TMLR'25](https://arxiv.org/abs/2505.20698), [ICLR'24](https://arxiv.org/abs/2404.10308)"
+        papers: "[ICLR'24](https://arxiv.org/abs/2404.10308), [TMLR'25](https://arxiv.org/abs/2505.20698)"
       - name: "Younghyun Kim"
         url: "https://openreview.net/profile?id=~Younghyun_Kim3"
         affiliation: "MS @ KAIST, w/ Prof. [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html)"
@@ -166,7 +166,7 @@ mentees:
       - name: "Hyunwoo Kang"
         url: "https://www.linkedin.com/in/hyunwoo-kang-4b6716194/"
         affiliation: "MS @ KAIST, w/ Prof. [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html)"
-        papers: "[CVPRW'22](https://arxiv.org/abs/2212.06595), [NeurIPS'21](https://arxiv.org/abs/2108.00049)"
+        papers: "[NeurIPS'21](https://arxiv.org/abs/2108.00049), [CVPRW'22](https://arxiv.org/abs/2212.06595)"
       - name: "Seung-Jun Moon"
         url: "https://sites.google.com/view/seungjunmoon"
         affiliation: "MS @ KAIST, w/ Prof. [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html)"

@@ -496,7 +496,7 @@ project:
         date: "2026-12-15"
         order: 1
         slides: "teaching/26f-data-engineering/project/final/final_team12.pdf"
-        demo: "teaching/26f-data-engineering/project/demo/team12/index.html"
+        demo: "https://navrift.vercel.app/"
     - n: 13
       title: "Stride: Gait-Based Screening for Physical Frailty in Older Adults"
       members: ["김진오", "남승범", "강상훈", "안세혁"]
@@ -553,5 +553,6 @@ project:
         date: "2026-12-17"
         order: 4
         slides: "teaching/26f-data-engineering/project/final/final_team17.pdf"
+        demo: "teaching/26f-data-engineering/project/demo/team17/index.html"
 
 

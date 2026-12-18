@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | [DE 12·17팀 데모](2026-12-18-de-team-demos.md) | Sangwoo Mo(sangwoomo) | 강의 Project | 12팀 라이브 원본 우선, 17팀 원본 HTML 임베드 |
 | 2026-12-18 | [Other Mentees 논문 역순](2026-12-18-mentee-order.md) | Sangwoo Mo(sangwoomo) | Other Mentees | 한 사람의 논문을 옛 논문이 앞으로 |
 | 2026-12-18 | [Other Mentees 빠진 논문](2026-12-18-mentee-papers.md) | Sangwoo Mo(sangwoomo) | Other Mentees | Sangoh Lee 에 ICLR'27 INDI, 멘티 줄은 1저자 논문만 |
 | 2026-12-18 | [IPIU 발표 제목 대소문자](2026-12-18-ipiu-title.md) | Sangwoo Mo(sangwoomo) | Talks | are·is 소문자 |

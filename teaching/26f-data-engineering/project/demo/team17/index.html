@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrocEyes | Data Engineering Team 17</title>
+<style>
+html,body { margin:0; height:100%; font:16px system-ui,sans-serif; }
+body { display:flex; flex-direction:column; }
+header { padding:.75rem 1rem; display:flex; gap:1rem; flex-wrap:wrap; align-items:center; }
+iframe { border:0; width:100%; flex:1; }
+#status { padding:0 1rem; }
+</style>
+</head>
+<body>
+<header><a href="../../">Course projects</a><strong>Team 17 · GrocEyes</strong><a id="download" download="GrocEyes_dashboard.html" hidden>Download original HTML</a></header>
+<p id="status" role="status">Loading the submitted dashboard…</p>
+<iframe id="demo" title="GrocEyes shopper dashboard" sandbox="allow-scripts allow-downloads" hidden></iframe>
+<noscript>This dashboard needs JavaScript to open its archived HTML.</noscript>
+<script>
+(async () => {
+  const status = document.getElementById('status');
+  try {
+    const response = await fetch('./GrocEyes_dashboard.html.gz');
+    if (!response.ok || !response.body) throw new Error('Dashboard unavailable');
+    const payload = await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+    const frame = document.getElementById('demo');
+    frame.srcdoc = new TextDecoder('utf-8', {fatal:true}).decode(payload);
+    frame.hidden = false;
+    status.hidden = true;
+    const download = document.getElementById('download');
+    download.href = URL.createObjectURL(new Blob([payload], {type:'text/html'}));
+    download.hidden = false;
+  } catch {
+    status.textContent = 'The dashboard could not be opened. Please try again in a current browser.';
+  }
+})();
+</script>
+</body>
+</html>

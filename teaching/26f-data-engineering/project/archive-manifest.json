@@ -189,5 +189,15 @@
     "archived_sha256": "3c3a164bdcfe994fdf21822d76c608be99bc393db255bc776585ad1ce4c2ea84",
     "archived_bytes": 897554,
     "pages": 16
+  },
+  {
+    "team": 17,
+    "round": "demo",
+    "path": "teaching/26f-data-engineering/project/demo/team17/index.html",
+    "source": "Team 17 GrocEyes dashboard HTML from course email attachment",
+    "received_date": "2026-12-18",
+    "original_sha256": "13fc7a441bedcecf3341858609e955d57cfd9bd99f0f1a204435e06f72c8e374",
+    "archived_sha256": "13fc7a441bedcecf3341858609e955d57cfd9bd99f0f1a204435e06f72c8e374",
+    "format": "losslessly gzipped original HTML; embedded in an isolated frame and available as a byte-exact HTML download"
   }
 ]

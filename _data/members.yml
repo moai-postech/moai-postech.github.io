@@ -3,7 +3,8 @@
 # 묶음(groups)은 위에서부터 그대로 나온다. 묶음 안의 사람은 입학순이다(먼저 들어온 사람이 앞, 새 사람은 맨 뒤, 교수 2026-10-30). 박사후연구원이 오면 맨 위에 - title: "Postdocs" 묶음을 더한다(페이지 이름이 Students 가 아니라 Lab Members 인 이유).
 # 학생 항목: name(필수), photo(정사각형 400px, assets/img/people/이름.jpg, 없으면 회색 실루엣), url(개인 페이지, 없으면 생략),
 # topic(연구 주제), degree(이전 학위와 학교. 여럿이면 ["MS, POSTECH", "BS, POSTECH"] 처럼 최근 학위부터, 한 줄에 하나),
-# 멘티 항목은 affiliation(학위 @ 학교, w/ 지도교수: 이름 오른쪽)과 work(함께 한 논문: 아래 줄)를 쓴다. 둘 다 마크다운 링크 가능.
+# 멘티 항목은 affiliation(학위 @ 학교, w/ 지도교수: 이름 오른쪽)과 papers(함께 한 논문: 아래 줄)를 쓴다. 둘 다 마크다운 링크 가능.
+# papers 에는 그 멘티가 1저자(공동 1저자 * 포함)인 논문만 쓴다. 2저자 이하로 참여한 논문은 넣지 않는다(교수 2026-12-18).
 # focus(_data/focus.yml 의 name. 그 연구 방향 패널에 이름이 나온다). 연구실 멤버(Postdocs 포함, Alumni 제외)는 모두 셋 중 하나의 focus 가 있어야 한다. 비면 교수에게 물어 채운다.
 professor:
   name: "Sangwoo Mo"
@@ -151,7 +152,7 @@ mentees:
       - name: "Zilin Wang"
         url: "https://wayne2wang.github.io/"
         affiliation: "PhD @ UMich, w/ Prof. [Stella X. Yu](https://web.eecs.umich.edu/~stellayu/)"
-        papers: "[NeurIPS'26](https://arxiv.org/abs/2602.02977), [CVPR'25](https://arxiv.org/abs/2512.16202)"
+        papers: "[CVPR'25](https://arxiv.org/abs/2512.16202)"
   - title: "During PhD"
     people:
       - name: "Woomin Song"

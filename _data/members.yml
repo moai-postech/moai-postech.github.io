@@ -137,7 +137,7 @@ mentees:
       - name: "Sangoh Lee"
         url: "https://leesangoh.github.io/"
         affiliation: "PhD @ POSTECH, w/ Prof. [Wook-Shin Han](https://wscrony.github.io/)"
-        papers: "[ICML'26](https://arxiv.org/abs/2512.20014)"
+        papers: "[ICLR'27](https://arxiv.org/abs/2608.23478), [ICML'26](https://arxiv.org/abs/2512.20014)"
   - title: "During Postdoc"
     people:
       - name: "Byeongju Woo"
@@ -151,7 +151,7 @@ mentees:
       - name: "Zilin Wang"
         url: "https://wayne2wang.github.io/"
         affiliation: "PhD @ UMich, w/ Prof. [Stella X. Yu](https://web.eecs.umich.edu/~stellayu/)"
-        papers: "[CVPR'25](https://arxiv.org/abs/2512.16202)"
+        papers: "[NeurIPS'26](https://arxiv.org/abs/2602.02977), [CVPR'25](https://arxiv.org/abs/2512.16202)"
   - title: "During PhD"
     people:
       - name: "Woomin Song"

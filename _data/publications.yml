@@ -50,6 +50,7 @@
       authors: "Yoel Shin, Byung-In Kim, Sangwoo Mo"
       venue: "WACV 2027 (application)"
       links:
+        poster: "assets/publications/27_wacv_i2a_poster.pdf"
         code: "https://github.com/yoelshin-postech/Instruct2Alert"
 - section: "2026"
   papers:

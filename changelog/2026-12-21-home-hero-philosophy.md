@@ -37,5 +37,13 @@ scalable priors 가 사이트에서 약하다는 외부 피드백 뒤, 교수가
 - 반영: `index.md` 둘째 문단 `We do this with [scalable priors](overview.html#research-areas){: .hero-quiet}: world knowledge that makes data go&nbsp;further.`, 첫 문단 `to&nbsp;drive`(1440px 첫 줄이 `to` 로 끝나던 것). `theme.css` 에 `.hero-text p:not(:last-child)` 간격 12px. 1440·1024·375px 에서 2+1·3+2·4+2 줄, 단체사진 위치(489–889px) 그대로.
 - 기각: 위 두 문단 긴 안, 한 문단 이어 쓰기(링크가 줄에서 갈림·경계 안 보임), 간격 0 강제 줄바꿈(실수처럼 보임), `Our approach: … grows with the model`(줄 끝 외톨이, 근거와 다름), `helps models scale (better)`(같은 말 반복), `built-in world knowledge …`(85자로 첫 문단보다 길게 튀어나옴), `helps models learn more from data`(두 줄로 넘침), 둘째 문단 16px 로 줄이기(철학 격이 내려감), 글상자 폭을 줄여 줄 끊김 맞추기(전역 폭 대신 &nbsp; 로 해결).
 
+## 이어서: 최종 점검, 두 줄 안 검토 (같은 날, 사이트 내용은 바꾸지 않음)
+교수: 지금이 최선인지, Overview Research Areas 문장과 잘 맞는지 점검하고, scalable 까지 풀어 두 줄로 가는 게 나은지도 따져 달라.
+- 공개 사이트 위에 두 줄 안 둘을 렌더해 지금 한 줄 안, Overview 착지 화면과 함께 새 디자이너·로직 검토자에게 보였다. TWO-a `… world knowledge built into models, so data goes further and the gains grow as models scale.`, TWO-b `… what we know about the world, built into models in a way that keeps paying off as they grow.`
+- 디자이너(50점): 한 줄 43, TWO-a 37, TWO-b 33. 둘째 문단이 첫 문단보다 짧아야 제목 > 첫 문단 > 둘째 문단 위계가 선다.
+- 로직(50점): 한 줄 41, TWO-a 33(`the gains grow` 는 근거보다 셈), TWO-b 37(데이터 효율이 빠지고 `in a way that` 이 군더더기).
+- Home → Overview: 링크가 Research Areas 제목이 메뉴 아래 보이게 착지한다(1440px). Overview 는 문제(`data alone misses much`), Home 은 이득(`makes data go further`)을 말해 서로 보완하고, `world knowledge` 와 `what we already know about the world` 가 맞물린다. 모순·중복 없음. 표기는 Home 보통 굵기·진한색, Overview 굵은 검정으로 다르지만 회색 리드 안에서는 보통 굵기가 맞다는 판정이라 그대로 둔다.
+- 결론: 한 줄 유지, 큰 약점 없음. 두 줄 안은 기각(AGENTS.md 에 이유). 남은 작은 빈틈은 scalable 의 뜻을 두 페이지 어디서도 직접 풀지 않는다는 것이고, 굳이 메운다면 Home 이 아니라 Overview 머리말이 맞는 자리라는 의견이 있었다. 교수가 Overview 문장을 좋다고 해서 손대지 않았다.
+
 ## 남은 것
 없음. 개인 사이트·CV 에는 이 히어로 문장의 대응 자리가 없어 건너뛰었다.

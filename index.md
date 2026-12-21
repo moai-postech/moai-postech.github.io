@@ -6,10 +6,11 @@ description: "Multimodal Orchestration of Artificial Intelligence (MOAI) Lab at 
 sections:
   # 첫 화면. heading 은 큰 제목(마크다운, **굵게** 쓴 머리글자는 강조색, <br> 로 두 줄: "Multimodal Orchestration of / Artificial Intelligence Lab", 두 줄 길이가 같다),
   # body 는 그 아래 연구 철학 한 줄(**굵게** 쓴 말은 강조색), image 는 오른쪽 그림.
+  # body 는 무엇을(첫 문장) → 어떻게, 곧 연구 철학 scalable priors(둘째 문장) 순서. 둘째 문장은 첫 문장과 같은 무게로 굵게·링크 없이 둔다(교수 2026-12-21)
   - type: hero
     heading: "**M**ultimodal **O**rchestration of <br>**A**rtificial **I**ntelligence Lab"
     body: |
-      We orchestrate foundation models across vision, language, and physical sensors to drive AI agents, robots, and automated factories.
+      We orchestrate foundation models across vision, language, and physical sensors to drive AI agents, robots, and automated factories. We do this by designing scalable priors that build what we know about the world into these systems, rather than relying on data alone.
     image: assets/img/hero.svg
     image_alt: "Vision, language, and sensor inputs flow into MOAI, which drives agents, robots, and manufacturing."
   # 히어로 아래 랩 단체 스케치(교수 2026-10-27, 스케치·전신·격자 전체 폭 2026-11-17). 그림은 assets/img/lab/, 배치는 theme.css 의 .section-photo

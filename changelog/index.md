@@ -5,7 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
-| 2026-12-21 | [Home 히어로 철학 문장](2026-12-21-home-hero-philosophy.md) | Sangwoo Mo(sangwoomo) | Home | 히어로 글을 무엇→어떻게 두 문단으로, scalable priors 긍정형 설명과 Overview 링크(진한 본문색) |
+| 2026-12-21 | [Home 히어로 철학 문장](2026-12-21-home-hero-philosophy.md) | Sangwoo Mo(sangwoomo) | Home | 히어로 글을 무엇→어떻게 두 문단으로, 둘째는 한 줄 scalable priors(Overview 링크), 디자이너·로직 검토 루프 |
 | 2026-12-21 | [scalable priors 잡톡 링크](2026-12-21-scalable-priors-link.md) | Sangwoo Mo(sangwoomo) | Research Overview | 머리말 scalable priors 를 잡톡 슬라이드로 링크(검은 굵은 글씨), 제목·순서는 유지 |
 | 2026-12-18 | [DE 12·17팀 데모](2026-12-18-de-team-demos.md) | Sangwoo Mo(sangwoomo) | 강의 Project | 12팀 라이브 원본 우선, 17팀 원본 HTML 임베드 |
 | 2026-12-18 | [Other Mentees 논문 역순](2026-12-18-mentee-order.md) | Sangwoo Mo(sangwoomo) | Other Mentees | 한 사람의 논문을 옛 논문이 앞으로 |

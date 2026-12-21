@@ -29,5 +29,13 @@ scalable priors 가 사이트에서 약하다는 외부 피드백 뒤, 교수가
 - 링크 색: `theme.css` 에 `.hero-text a.hero-quiet`(진한 본문색, hover 때 강조색). 회색 inherit, 진한색, 강조색을 렌더해 비교했다.
 - 기각: 한 문단 안(위 이유), 강조색 링크(제목 머리글자 M·O·A·I 의 빨강과 겹쳐 강조가 다섯 군데가 됨), 회색 링크(링크로 보이지 않음), `these systems`(improve faster as they scale 은 모델을 가리키고 잡톡 제목도 foundation models), `keeps paying off as they scale`(구어체라 첫 문장보다 가벼움), `how the world works`·`learn efficiently`(잡톡 근거보다 넓음), `Our tool is scalable priors`(철학을 도구로 낮춤).
 
+## 이어서: 디자이너·로직 검토 루프로 가볍게 (같은 날)
+교수: 두 문단 안이 무겁고 예쁘지 않다. 디자이너와 로직 검토를 루프로 돌려 최선을 만들라.
+- 방법: 매 회 시안을 1440·1024px 로 렌더해, 작성 경위를 모르는 새 디자이너 검토자(가벼움, 위계, 그림과 균형, 줄 끊김, 링크 표시)와 새 로직 검토자(무엇→어떻게, 비전문가 이해, 근거 대비 정확성, 가벼움, 어조)에게 항목 점수와 MAJOR/minor 약점을 받았다. 서로 다른 새 검토자 둘이 연달아 MAJOR 를 못 찾을 때 끝냈다.
+- 점수(디자이너 50점 만점): 1회 V0(두 줄 둘째 문단) 29, 한 줄 안 40~41 → 2회 콜론 한 줄안 42(MAJOR 없음) → 3회 최종안 42(MAJOR 없음, 수렴).
+- 점수(로직 50점 만점): 1회 V0 36(MAJOR: 무거움), 한 줄안 40 → 2회 `helps models scale` 38(MAJOR: scalable 을 scale 로 풀이한 같은 말 반복, scale 뜻 모호) → 3회 최종안 42(MAJOR 없음) → 4회 최종안 확정(MAJOR 없음, 수렴).
+- 반영: `index.md` 둘째 문단 `We do this with [scalable priors](overview.html#research-areas){: .hero-quiet}: world knowledge that makes data go&nbsp;further.`, 첫 문단 `to&nbsp;drive`(1440px 첫 줄이 `to` 로 끝나던 것). `theme.css` 에 `.hero-text p:not(:last-child)` 간격 12px. 1440·1024·375px 에서 2+1·3+2·4+2 줄, 단체사진 위치(489–889px) 그대로.
+- 기각: 위 두 문단 긴 안, 한 문단 이어 쓰기(링크가 줄에서 갈림·경계 안 보임), 간격 0 강제 줄바꿈(실수처럼 보임), `Our approach: … grows with the model`(줄 끝 외톨이, 근거와 다름), `helps models scale (better)`(같은 말 반복), `built-in world knowledge …`(85자로 첫 문단보다 길게 튀어나옴), `helps models learn more from data`(두 줄로 넘침), 둘째 문단 16px 로 줄이기(철학 격이 내려감), 글상자 폭을 줄여 줄 끊김 맞추기(전역 폭 대신 &nbsp; 로 해결).
+
 ## 남은 것
 없음. 개인 사이트·CV 에는 이 히어로 문장의 대응 자리가 없어 건너뛰었다.

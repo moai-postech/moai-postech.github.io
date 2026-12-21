@@ -15,13 +15,13 @@ sections:
     next: "[Open in full screen ↗](https://moai-lab.duckdns.org/paper-stella-public/)"
   # 세 단계의 머리말. perceives, reasons, acts 가 아래 레일을 연다(교수 2026-11-23)
   # scalable priors 는 잡톡 슬라이드로 링크하되 검은 굵은 글씨로 둔다(.lede-quiet, 강조색은 hover 때만). 절 제목 Research Areas 와 지도 먼저 순서는 유지(교수 2026-12-21)
-  # 첫 문장 뒤 콜론으로 scalable 의 뜻(knowledge that stays useful as models grow)을 둔다. Home 링크가 여기로 오므로 답이 바로 있어야 한다. 줄 끝 토막은 theme.css 의 .section-lead .lede 고른 줄(text-wrap: balance)로 막는다(교수 2026-12-21)
+  # 첫 문장 뒤 콜론으로 scalable 의 뜻(knowledge that stays useful as models grow)만 더하고 나머지 두 문장은 원문 그대로 둔다. Home 링크가 여기로 오므로 답이 바로 있어야 한다. 줄은 theme.css 의 .section-lead .lede 고른 줄(text-wrap: balance)로 맞춘다. 디자이너(현행 유지)와 로직(구절 추가) 판정이 갈려 제3자 판정으로 정함(교수 2026-12-21)
   - title: Research Areas
     id: research-areas
     class: section-lead
     body: |
       We design **[scalable priors](assets/talks/2025-scalable-priors-for-foundation-models.pdf){: .lede-quiet}** for AI: knowledge that stays useful as models grow.
-      Foundation models learn mostly from data, which misses much of what we already know about the world.
+      Foundation models learn mostly from data, but data alone misses much of what we already know about the world.
       We build that knowledge into every step of an intelligent system: how it **perceives** the world, how it **reasons** about what it perceives, and how it **acts**.
       {: .lede}
   # _data/research.yml 의 분야마다 절 하나씩, 단계 이름이 절 제목

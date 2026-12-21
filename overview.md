@@ -14,12 +14,12 @@ sections:
     ratio: "2 / 1"
     next: "[Open in full screen ↗](https://moai-lab.duckdns.org/paper-stella-public/)"
   # 세 단계의 머리말. perceives, reasons, acts 가 아래 레일을 연다(교수 2026-11-23)
-  # scalable priors 는 잡톡 슬라이드로 링크해 강조색(.lede 링크)으로 띄운다. 절 제목 Research Areas 와 지도 먼저 순서는 유지(교수 2026-12-21)
+  # scalable priors 는 잡톡 슬라이드로 링크하되 검은 굵은 글씨로 둔다(.lede-quiet, 강조색은 hover 때만). 절 제목 Research Areas 와 지도 먼저 순서는 유지(교수 2026-12-21)
   - title: Research Areas
     id: research-areas
     class: section-lead
     body: |
-      We design **[scalable priors](assets/talks/2025-scalable-priors-for-foundation-models.pdf)** for AI. Foundation models learn mostly from data, but data alone misses much
+      We design **[scalable priors](assets/talks/2025-scalable-priors-for-foundation-models.pdf){: .lede-quiet}** for AI. Foundation models learn mostly from data, but data alone misses much
       of what we already know about the world. We build that knowledge into every step of an intelligent system:
       how it **perceives** the world, how it **reasons** about what it perceives, and how it **acts**.
       {: .lede}

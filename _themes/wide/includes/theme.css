@@ -227,6 +227,7 @@ main { text-wrap: pretty; }  /* no single word left alone on a last line, on eve
 .hero h1 strong { color: var(--accent); font-weight: inherit; }
 .hero-text { margin-top: var(--space-5); color: var(--muted); font-size: var(--text-lead); line-height: 1.55; max-width: var(--measure); }
 .hero-text strong { color: var(--accent); font-weight: var(--weight-emphasis); }
+.hero-text a.hero-quiet { color: var(--text); } .hero-text a.hero-quiet:hover { color: var(--accent); }  /* Home hero link to Overview: ink on the grey lead, so it reads as a link without a fifth crimson beside the title initials (교수 2026-12-21) */
 
 /* Focus rings (교수 2026-11-23): concentric circles on the left, core (Agentic) to application (Manufacturing).
    Each ring is a tab. The chosen ring, the beam and the card are one borderless pink shape: the ring opens into the card,

@@ -1,5 +1,5 @@
 # 2026-12-21 Home 히어로에 연구 철학 한 문장 추가
-작성자: Sangwoo Mo(sangwoomo) | 대상: `index.md`, `AGENTS.md` | 도구: Claude Code
+작성자: Sangwoo Mo(sangwoomo) | 대상: `index.md`, `AGENTS.md`, `theme.css` | 도구: Claude Code
 
 > **한줄 결론: Home 히어로 글을 "무엇을 → 어떻게(scalable priors)" 두 문장으로 늘렸다.**
 
@@ -21,6 +21,13 @@ scalable priors 가 사이트에서 약하다는 외부 피드백 뒤, 교수가
 - `not just more data` 대조형: "X 가 아니라 Y" 꼴이라 AI 티가 난다.
 - `these models learn …`: foundation model 을 랩이 직접 학습시키는 것처럼 읽힌다.
 - scalable priors 를 굵게·강조색·링크로: 교수 요청(한 말만 튀지 않게)과 어긋난다.
+
+## 이어서: 긍정형 문장, Overview 링크, 두 문단 (같은 날)
+교수 요청: scalable priors 에서 Overview 로 링크를 걸고, `rather than relying on data alone` 같은 부정 대비 대신 긍정형으로, scalable priors 가 무엇인지 조금 더 풀어 달라. 이어 붙일지 줄을 바꿀지도 시각적으로 따져 달라.
+- 문장: "We do this by designing [scalable priors](overview.html#research-areas), knowledge of how the world is structured, built into these models so they generalize better and improve faster as they scale." 근거는 Overview 머리말과 잡톡(statistical priors → generalization, priors accelerate scaling laws). 독립 검토자에게 후보 넷을 비교받아 1위 안을 다듬은 것이다.
+- 배치: 두 문단으로 나눴다. 한 문단 안은 1440px 에서 "scalable / priors" 가 줄 끝에서 갈리고 둘째 문장이 줄 중간에서 시작해 무엇→어떻게 경계가 안 보였다. 두 문단은 1440·1024·375px 에서 2+2·3+3·4+4 줄로 균형이 맞고 링크가 한 줄에 온전하다. 문단 사이는 기본 `p` 간격(16px)이라 CSS 를 더하지 않았다. 1440×900 에서 히어로 높이와 단체사진 위치(489–889px)는 그대로다.
+- 링크 색: `theme.css` 에 `.hero-text a.hero-quiet`(진한 본문색, hover 때 강조색). 회색 inherit, 진한색, 강조색을 렌더해 비교했다.
+- 기각: 한 문단 안(위 이유), 강조색 링크(제목 머리글자 M·O·A·I 의 빨강과 겹쳐 강조가 다섯 군데가 됨), 회색 링크(링크로 보이지 않음), `these systems`(improve faster as they scale 은 모델을 가리키고 잡톡 제목도 foundation models), `keeps paying off as they scale`(구어체라 첫 문장보다 가벼움), `how the world works`·`learn efficiently`(잡톡 근거보다 넓음), `Our tool is scalable priors`(철학을 도구로 낮춤).
 
 ## 남은 것
 없음. 개인 사이트·CV 에는 이 히어로 문장의 대응 자리가 없어 건너뛰었다.

@@ -386,7 +386,6 @@ a.mentee-name:hover { color: var(--accent); }
 .term-run { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-1) 0.85em; overflow-x: clip; font-variant-numeric: tabular-nums; }  /* the dots sit in the gaps, and the one at a line end is clipped */
 .term-run .term:not(:last-child)::after { content: "·"; position: absolute; left: 100%; width: 0.85em; text-align: center; }
 .page-courses .item-main, .page-courses .item-sub { flex: none; }  /* only the years wrap, not the title */
-.term-now { margin-right: var(--space-1); color: var(--accent); font-style: normal; font-weight: var(--weight-emphasis); }  /* this term in Study Group, the same mark as on the study Schedule tabs */
 .term-run .term { position: relative; white-space: nowrap; }  /* Courses terms wrap only between terms, never inside "Fall 2026" (교수 2026-11-18) */
 .section-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-8)), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-8)), transparent); }  /* 격자 전체 폭 스케치를 3:1(1200×400)로 머리부터 무릎께까지 보이고 아래 64px 를 흰 바탕으로 번지게 한다. 전신 2.2:1(560px)은 첫 화면에서 너무 길었다(교수 2026-11-23, 11-17 의 전신 배치를 대체). 위 번짐은 그림에 구워져 있다 */
 .topic-cards { grid-column: span 8; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }  /* one card per row: topics read down the stage like the rail (2026-10-26) */

@@ -509,9 +509,10 @@ a.person-name:hover { color: var(--accent); }
 .contact-join .section-body p { color: var(--muted); }
 .contact-join h2, .contact-join .section-body { grid-column: 1 / -1; }
 .contact-paths { grid-column: 1 / span 7; display: grid; gap: var(--item-gap); margin-top: var(--space-5); }  /* pick the one that fits you; the picture beside them shows where both lead (교수 2026-12-22) */
-.contact-join .contact-art { grid-column: span 5; width: 100%; height: auto; }
-.contact-path { padding: var(--space-5); background: var(--bg); border-radius: var(--radius-2); }
-.step-body h3 { margin: 2px 0 var(--space-1); font-size: var(--text-body); }
+.contact-join .contact-art { grid-column: span 5; width: 100%; height: auto; margin-top: var(--space-5); }  /* the same top margin as the cards, so both share one centre line */
+.contact-path { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-4); align-items: start; padding: var(--space-5); background: var(--bg); border-radius: var(--radius-2); }
+.step-num { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: var(--text-meta); font-weight: var(--weight-heading); }  /* 1 and 2 match the first two stops of the picture (교수 2026-12-22) */
+.step-body h3 { margin: 5px 0 var(--space-1); font-size: var(--text-body); }
 .step-body p { margin-bottom: var(--space-1); }
 .step-body p:last-child { margin-bottom: 0; }
 @media (max-width: 960px) {
@@ -521,7 +522,7 @@ a.person-name:hover { color: var(--accent); }
 @media (max-width: 680px) {
   .section-photo img { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-5)), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-5)), transparent); }  /* phones: the same 3:1 head-to-knee crop as desktop, a shorter fade for the shorter strip (교수 2026-11-25, 전신 배치를 대체) */
   .page-contact main > .contact-join { padding: var(--space-5); }
-  .contact-path { padding: var(--card-padding); }
+  .contact-path { padding: var(--card-padding); gap: var(--space-3); }
 }
 
 

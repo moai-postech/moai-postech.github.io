@@ -3,20 +3,15 @@
 // "본문 링크의 장식은 역할에 맞춰 제한한다" (교수 2026-11-02: Full schedule 의 ↗ 가 빠진 것을 지적).
 const fs = require('fs');
 const path = require('path');
+const { templatePages } = require('./lib/site');
 const SITE = path.join(__dirname, '..', '_site');
 
 // Where a standalone action link lives: its own class, or the block that holds only that link.
 const OWN = /\bclass="(?:[^"]*\s)?(filter-link|course-sheet|study-sheet|study-stat-members|button)(?:\s[^"]*)?"/;
 const BLOCK = /<p class="[^"]*\b(section-next|study-join-next|hero-actions)\b[^"]*">([\s\S]*?)<\/p>/g;
 
-const pages = [];
-(function walk(dir) {
-  for (const f of fs.readdirSync(dir)) {
-    const p = path.join(dir, f);
-    if (fs.statSync(p).isDirectory()) { if (f !== 'slides' && f !== 'assets') walk(p); }
-    else if (f.endsWith('.html')) pages.push(p);
-  }
-})(SITE);
+// Only pages on our shared templates. Student demos under project/ keep the look their authors gave them (교수 2026-12-17).
+const pages = templatePages(SITE).map(p => path.join(SITE, p));
 
 const bad = [];
 let seen = 0;

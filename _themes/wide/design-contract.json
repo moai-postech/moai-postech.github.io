@@ -276,9 +276,16 @@
     },
     {
       "id": "accent-prose-link",
-      "selector": ".lede a, .hero-text a, .profile-links a, .step-body a, .profile-bio a, .study-join a",
+      "selector": ".lede a:not(.lede-quiet), .hero-text a:not(.hero-quiet), .profile-links a, .step-body a, .profile-bio a, .study-join a",
       "style": {
         "color": "var(--accent)"
+      }
+    },
+    {
+      "id": "quiet-prose-link",
+      "selector": ".lede a.lede-quiet, .hero-text a.hero-quiet",
+      "style": {
+        "color": "var(--text)"
       }
     },
     {

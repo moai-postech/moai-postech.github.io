@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | [사이트용 파이썬 환경](2026-12-22-python-env.md) | Sangwoo Mo(sangwoomo) | `tools/setup.sh` | Homebrew 파이썬 3.15 업그레이드로 깨진 venv 재생성, 휠만 받기, pyyaml 추가 |
 | 2026-12-22 | [RoPAWS 저자 이름](2026-12-22-ropaws-author.md) | Sangwoo Mo(sangwoomo) | Publications | `Mahmoud Assran` → 원문대로 `Mido Assran` |
 | 2026-12-21 | [Home 히어로 철학 문장](2026-12-21-home-hero-philosophy.md) | Sangwoo Mo(sangwoomo) | Home | 히어로 글을 무엇→어떻게 두 문단으로, 둘째는 한 줄 scalable priors(Overview 링크), 디자이너·로직 검토 루프 |
 | 2026-12-21 | [scalable priors 잡톡 링크](2026-12-21-scalable-priors-link.md) | Sangwoo Mo(sangwoomo) | Research Overview | 머리말 scalable priors 를 잡톡 슬라이드로 링크(검은 굵은 글씨), 제목·순서는 유지. scalable 뜻풀이 구절을 넣었다가 군더더기라 원문으로 되돌림 |

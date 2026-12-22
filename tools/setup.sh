@@ -27,15 +27,20 @@ bundler=$(awk '/^BUNDLED WITH/{getline; print $1}' Gemfile.lock)
 gem list -i bundler -v "$bundler" >/dev/null 2>&1 || gem install -N "bundler:$bundler" >/dev/null
 bundle check >/dev/null 2>&1 || { echo "gem 설치 중(처음 한 번, 1분 남짓)"; bundle install --quiet; }
 
+# --only-binary: 새 파이썬에 맞는 휠이 없으면 소스 빌드(실패) 대신 휠이 있는 옛 판을 받는다. 이 Intel 맥은 python 3.15 용
+# pymupdf 최신 휠이 없어 빌드가 깨졌다(2026-12-22). venv 는 깨진 링크로 남을 수 있어 import 가 안 되면 지우고 다시 만든다.
 "$MOAI_PY" -c "import fitz, PIL" 2>/dev/null || {
   echo "PDF 압축 도구(pymupdf) 설치 중"
-  python3 -m venv "$MOAI_CACHE/py" && "$MOAI_CACHE/py/bin/pip" install -q pymupdf pillow pypdf
+  if [ -e "$MOAI_CACHE/py" ]; then mkdir -p "$HOME/_delete/$(date +%y%m%d)"; mv "$MOAI_CACHE/py" "$HOME/_delete/$(date +%y%m%d)/moai-site-py-$$"; fi
+  python3 -m venv "$MOAI_CACHE/py" && "$MOAI_CACHE/py/bin/pip" install -q --only-binary=:all: pymupdf pillow pypdf
 }
 # 시트 동기화(tools/ai_study_sync.py, seminar_sync.py)는 머리말대로 시스템 python3 로 돈다. 거기에도 같은 패키지를 넣어야
 # 회차 PDF 를 합칠 때 압축이 빠지지 않는다(2026-11-21: 없어서 지난 학기 PDF 4개가 동기화마다 압축이 풀린 채 다시 만들어졌다). CI 는 워크플로가 따로 설치한다.
-python3 -c "import fitz, PIL, pypdf" 2>/dev/null || {
-  echo "시스템 python3 에 pymupdf·pillow·pypdf 설치 중"
-  python3 -m pip install --user -q --no-warn-script-location pymupdf pillow pypdf
+# pyyaml 은 push 전 훅이 부르는 논문 대조 검사(../tools/paper_sync_check.py)용이다. Homebrew 파이썬은 PEP 668 로 막혀 있어
+# 사용자 영역(--user)에만 넣도록 --break-system-packages 를 준다(Homebrew 쪽 파일은 건드리지 않는다, 2026-12-22).
+python3 -c "import fitz, PIL, pypdf, yaml" 2>/dev/null || {
+  echo "시스템 python3 에 pymupdf·pillow·pypdf·pyyaml 설치 중"
+  python3 -m pip install --user --break-system-packages -q --no-warn-script-location --only-binary=:all: pymupdf pillow pypdf pyyaml
 }
 
 # 검사 스크립트(tools/check_*.js)의 playwright. CI(format.yml)와 같은 버전이다. node_modules 는 iCloud 에 두지 않는다(전역 rules/environments.md):

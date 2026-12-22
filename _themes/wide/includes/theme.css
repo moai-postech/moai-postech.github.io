@@ -391,7 +391,7 @@ a.mentee-name:hover { color: var(--accent); }
 .topic-cards { grid-column: span 8; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }  /* one card per row: topics read down the stage like the rail (2026-10-26) */
 .topic-card { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--card-padding); background: var(--surface); border-radius: var(--radius-2); }
 .topic-card h4 { margin: 0; }
-.topic-card h4, .study-overview h3, .study-learning-path h4, .course-parts strong, .study-step-title, .study-stat-breakdowns h3 { font-size: var(--text-body); font-weight: var(--weight-emphasis); line-height: var(--leading-card); letter-spacing: normal; }
+.topic-card h4, .step-body h3, .study-overview h3, .study-learning-path h4, .course-parts strong, .study-step-title, .study-stat-breakdowns h3 { font-size: var(--text-body); font-weight: var(--weight-emphasis); line-height: var(--leading-card); letter-spacing: normal; }
 .topic-card p { margin: 0 0 var(--space-2); color: var(--muted); font-size: var(--text-meta); line-height: 1.5; }
 .paper-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }  /* chips follow the lead paper; a shorter card keeps its spare room at the bottom */
 .chip { display: inline-flex; align-items: baseline; gap: var(--space-1); padding: 2px var(--space-2); background: var(--bg); border-radius: var(--radius-1); color: var(--text); font-size: var(--text-meta); font-weight: var(--weight-emphasis); white-space: nowrap; }
@@ -514,7 +514,8 @@ a.person-name:hover { color: var(--accent); }
 .contact-paths { grid-column: 1 / span 7; display: grid; gap: var(--item-gap); margin-top: var(--space-5); }  /* pick the one that fits you; the picture beside them shows where both lead (교수 2026-12-22) */
 .contact-join .contact-art { grid-column: span 5; width: 100%; height: auto; margin-top: var(--space-5); }  /* the same top margin as the cards, so both share one centre line */
 .contact-path { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-3); align-items: start; padding: var(--space-5); background: var(--bg); border-radius: var(--radius-2); }
-.step-num { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: var(--text-meta); font-weight: var(--weight-heading); }  /* 1 and 2 match the first two stops of the picture; the circle is one title line tall, so the title leads and the number only marks it (교수 2026-12-22) */
+.step-num { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: var(--text-small); font-weight: var(--weight-heading); }  /* 1 and 2 match the first two stops of the picture; the circle is one title line tall, so the title leads and the number only marks it (교수 2026-12-22) */
+.step-body h3 { margin-top: 1px; }  /* centres the title line on the 24px number */
 .step-body p { margin-bottom: var(--space-1); }
 .step-body p:last-child { margin-bottom: 0; }
 @media (max-width: 960px) {

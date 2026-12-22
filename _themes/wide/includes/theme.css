@@ -501,13 +501,12 @@ a.person-name:hover { color: var(--accent); }
 .profile-head p { margin-bottom: var(--space-1); }
 .profile-head .small { font-size: var(--text-meta); }  /* contact and links read at meta size, not footnote size */
 
-/* Contact: Join us is one surface panel (same surface and radius as the Home focus panel) with the two steps
-   as white cards on the left and the path picture on the right. Red only on the step numbers and the
-   picture's MOAI circle. */
+/* Contact: Join us is one surface panel (same surface and radius as the Home focus panel) with two
+   white cards side by side, one per situation (new to AI, ready for research). Red only on the links. */
 .page-contact main > .contact-join { margin-top: var(--space-6); padding: var(--space-7); background: var(--surface); border-radius: var(--radius-2); }  /* the panel sets its own padding; the room before the footer is main's, as on every page */
 .contact-join h2 { margin-bottom: var(--space-2); color: var(--text); }
 .contact-join .section-body p { color: var(--muted); }
-.contact-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); margin-top: var(--space-5); }  /* two ways in, side by side: pick the one that fits you, not a sequence (교수 2026-12-22) */
+.contact-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); margin-top: var(--space-5); }  /* two ways in, side by side: pick the one that fits you, not a sequence (교수 2026-12-22) */
 .contact-path { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-5); align-items: start; padding: var(--space-5); background: var(--bg); border-radius: var(--radius-2); }
 .path-icon { width: 56px; height: 56px; object-fit: contain; }
 .step-body h3 { margin: 2px 0 var(--space-1); font-size: var(--text-body); }

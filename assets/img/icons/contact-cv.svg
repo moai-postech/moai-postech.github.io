@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="197 91 64 58" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+  <!-- two sheets: a CV and a transcript -->
+  <rect x="218" y="94" width="34" height="44" rx="4" fill="#ECEFF3" stroke="#BAC4CF"/>
+  <rect x="206" y="102" width="34" height="44" rx="4" fill="#fff" stroke="#3F4C5A"/>
+  <path d="M214 114h18M214 124h14M214 134h18" stroke="#BAC4CF"/>
+</svg>

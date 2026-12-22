@@ -58,7 +58,7 @@
       "selectors": [
         ".page-intro",
         ".topic-card",
-        ".contact-step",
+        ".contact-path",
         ".course-parts li",
         ".study-learning-path"
       ]

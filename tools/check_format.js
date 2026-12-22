@@ -37,13 +37,14 @@ function measure({ TOL, adjustments }) {
   const content = el => { const r = el.getBoundingClientRect(), s = getComputedStyle(el);
     return { top: r.top + parseFloat(s.paddingTop) + parseFloat(s.borderTopWidth), bottom: r.bottom - parseFloat(s.paddingBottom) - parseFloat(s.borderBottomWidth) }; };
   const main = document.querySelector('main');
-  const visible = e => e.offsetParent && e.getBoundingClientRect().height > 0;
+  // 접힌 details(Funding 의 Completed) 안은 화면에 없어도 높이가 잡히므로 checkVisibility 로 뺀다
+  const visible = e => e.offsetParent && e.checkVisibility() && e.getBoundingClientRect().height > 0;
   const heads = [...main.querySelectorAll('h2, h3, .year-head, tr.schedule-year th')].filter(e => visible(e) && !e.closest('.visually-hidden'));
   // 잎 요소: 보이는 자식 요소가 없고 글자가 있거나 그림인 것. 한 항목(li, tr, 카드)의 잎들은 함께 본다
   const leaves = [...main.querySelectorAll('*')].filter(e => visible(e) && (e.tagName === 'IMG' || e.textContent.trim()) && ![...e.children].some(visible));
-  const ITEM = 'li, tr, .person, figure';
-  // 색 띠·테두리로 그린 표 줄(세미나, 강의 일정)은 띠 가장자리가 항목의 경계다. 띠 안쪽 여백은 묶음 간격에 넣지 않는다
-  const BAND = '.schedule tr[data-kind], .course-schedule tbody tr:not(.course-part-row)';
+  const ITEM = 'li, tr, .person, figure, summary';
+  // 색 띠·테두리로 그린 줄(세미나, 발표 목록, 강의 일정)은 띠 가장자리가 항목의 경계다. 띠 안쪽 여백은 묶음 간격에 넣지 않는다
+  const BAND = '.schedule tr[data-kind], [data-talk-filter] .item-list li[data-kind], .course-schedule tbody tr:not(.course-part-row)';
   const edge = (leaf, side) => { const band = leaf.closest(BAND); return band ? band.getBoundingClientRect()[side] : null; };
   // 글줄 하나의 상자: 인라인 요소는 글자 높이만 잡히므로 가장 가까운 블록(표 칸 포함)까지 올라간다
   const block = el => { while (el !== main && getComputedStyle(el).display.startsWith('inline')) el = el.parentElement; return el; };

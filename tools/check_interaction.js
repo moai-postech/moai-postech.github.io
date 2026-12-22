@@ -1,19 +1,10 @@
 // Keyboard navigation, modifier-clicks and responsive boundaries are checked as user actions.
-const fs = require('fs');
-const path = require('path');
 const { chromium } = require('playwright');
-const { SITE, serve } = require('./lib/site');
+const { serve, templatePages } = require('./lib/site');
 const LAB = ['/', 'overview.html', 'seminar.html', 'funding.html', 'publications.html',
   'faculty.html', 'members.html', 'other-mentees.html', 'courses.html', 'talks.html', 'contact.html', 'news.html', '404.html'];
-const COURSE = [];
-(function walk(dir) {
-  for (const e of fs.readdirSync(path.join(SITE, dir), { withFileTypes: true })) {
-    const rel = path.join(dir, e.name);
-    if (e.isDirectory() && e.name !== 'slides') walk(rel);
-    // Redirect pages (layout course-redirect: teaching/data-engineering/, programming-for-ax/) only forward to the current term.
-    else if (e.name === 'index.html' && !/http-equiv="refresh"/.test(fs.readFileSync(path.join(SITE, rel), 'utf8'))) COURSE.push(rel);
-  }
-})('teaching');
+// Course and study pages only: student demos under teaching/ and redirect stubs do not use our templates (교수 2026-12-17).
+const COURSE = templatePages().filter(p => p.startsWith('teaching/'));
 const check = (ok, message) => { if (!ok) throw new Error(message); };
 const studyOnly = process.argv.includes('--study-only');
 async function checkStudyOverview(page, base) {

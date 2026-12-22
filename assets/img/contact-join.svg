@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="28 44 432 150" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+  <!-- on phones the picture shrinks to about 310px, so its labels grow to stay readable -->
+  <style>@media (max-width: 360px) { .label { font-size: 17px } }</style>
   <!-- path: the undergraduate study, then a CV and transcript, then the lab -->
   <g stroke="#BAC4CF" stroke-width="4">
     <path d="M128 120H184"/>
@@ -20,7 +22,7 @@
   <circle cx="378" cy="120" r="50" fill="#F6E4EC" stroke="#A61955" stroke-width="6"/>
   <circle cx="378" cy="120" r="68" stroke="#E2AFC4" stroke-width="3" stroke-dasharray="6 10"/>
   <text x="378" y="128" text-anchor="middle" font-size="22" font-weight="700" fill="#172b40" stroke="none" letter-spacing="-1">MOAI</text>
-  <g font-size="13" fill="#596574" stroke="none" text-anchor="middle">
+  <g class="label" font-size="13" fill="#596574" stroke="none" text-anchor="middle">
     <text x="84" y="182">Study</text>
     <text x="228" y="182">CV + transcript</text>
   </g>

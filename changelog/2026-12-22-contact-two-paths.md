@@ -25,6 +25,15 @@ POSTECH 요구사항: 영향 없음
 - 카드 아이콘 두 개(`icons/contact-study.svg`, `icons/contact-cv.svg`)는 그림과 겹쳐 지웠다.
 - 위 "반영 내역"의 그림 삭제, 아이콘, 나란한 배치는 이 결정으로 대체됐다.
 
+## 이어서: 새 검토자 루프로 문구를 다듬음 (같은 날)
+- 교수: "너가 알아서 그 루프 돌면서 최고의 버전으로 만들어줘."
+- 회차별 점수(60점): 1차 현행 A 는 디자이너 47·학생 47, 수정안 B 는 49·51. 2차 C 는 새 디자이너 51, 새 문구 검토자 53. 2차 두 검토자 모두 큰 약점 없음이라 끝냈다.
+- 첫 카드 제목 `New to AI? Study the Basics` → `Need the Basics? Study First`. 머신러닝은 배웠지만 LLM 은 모르는 학생이 자기 얘기로 읽지 못했다. 본문 끝에 `then reach out` 을 넣어 공부가 연락으로 이어진다. `public slides` 로 타 대학생도 볼 수 있음을 밝힌다.
+- 둘째 카드는 인턴과 대학원을 한 줄씩: `For an internship, email …` / `For graduate school, do the same before you apply.` 묻혀 있던 대학원 안내가 보인다.
+- 소개 문단: 쉼표를 빼고 세미콜론을 마침표로 나눔. 뜻은 그대로.
+- 그림: 휴대폰에서 이름표가 9px 로 작아 12px 로 키움(PC 는 그대로). 교수 이름은 줄 사이에서 갈리지 않게.
+- 기각: 소개 문단을 카드 폭(7칸)으로 줄이기(전체 폭은 교수 2026-10-22 결정). 그림을 세로로 꺾어 두 카드 높이에 맞추기(원래 그림 유지). 대학원 카드를 따로 두기(두 갈래가 흐려진다).
+
 ## 규칙·검사
 - 1440·1280·820·390px 렌더 확인, `test_design`, `check_postech`, `check_selection`, `check_link_arrows`, Contact 디자인 계약.
 

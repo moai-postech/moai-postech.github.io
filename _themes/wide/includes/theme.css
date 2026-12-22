@@ -504,28 +504,23 @@ a.person-name:hover { color: var(--accent); }
 /* Contact: Join us is one surface panel (same surface and radius as the Home focus panel) with the two steps
    as white cards on the left and the path picture on the right. Red only on the step numbers and the
    picture's MOAI circle. */
-.page-contact main > .contact-block { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); column-gap: var(--gutter); align-items: center; }
 .page-contact main > .contact-join { margin-top: var(--space-6); padding: var(--space-7); background: var(--surface); border-radius: var(--radius-2); }  /* the panel sets its own padding; the room before the footer is main's, as on every page */
-.contact-join .contact-main { display: contents; }  /* its parts join the panel grid: heading and intro run the full width, the steps sit beside the picture */
-.contact-join h2, .contact-join .section-body { grid-column: 1 / -1; }
-.contact-join .contact-steps { grid-column: 1 / span 7; }
-.contact-join .contact-art { grid-column: span 5; width: 100%; height: auto; }
 .contact-join h2 { margin-bottom: var(--space-2); color: var(--text); }
 .contact-join .section-body p { color: var(--muted); }
-.contact-steps { display: grid; gap: var(--item-gap); margin-top: var(--space-5); }
-.contact-step { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-4); align-items: start; padding: var(--card-padding); background: var(--bg); border-radius: var(--radius-2); }
-.step-num { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: var(--text-meta); font-weight: var(--weight-heading); }
+.contact-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); margin-top: var(--space-5); }  /* two ways in, side by side: pick the one that fits you, not a sequence (교수 2026-12-22) */
+.contact-path { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-5); align-items: start; padding: var(--space-5); background: var(--bg); border-radius: var(--radius-2); }
+.path-icon { width: 56px; height: 56px; object-fit: contain; }
 .step-body h3 { margin: 2px 0 var(--space-1); font-size: var(--text-body); }
 .step-body p { margin-bottom: var(--space-1); }
 .step-body p:last-child { margin-bottom: 0; }
 @media (max-width: 960px) {
-  .contact-join .contact-steps { grid-column: 1 / -1; }
-  .contact-join .contact-art { grid-column: 1 / -1; max-width: 400px; margin: var(--space-6) auto 0; }
+  .contact-paths { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 680px) {
   .section-photo img { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-5)), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-5)), transparent); }  /* phones: the same 3:1 head-to-knee crop as desktop, a shorter fade for the shorter strip (교수 2026-11-25, 전신 배치를 대체) */
   .page-contact main > .contact-join { padding: var(--space-5); }
-  .contact-step { padding: var(--card-padding); gap: var(--space-3); }
+  .contact-path { grid-template-columns: 40px minmax(0, 1fr); padding: var(--card-padding); gap: var(--space-3); }
+  .path-icon { width: 40px; height: 40px; }
 }
 
 
@@ -586,12 +581,12 @@ a.person-name:hover { color: var(--accent); }
   .focus-paper { grid-template-columns: 1fr; row-gap: var(--space-1); }  /* phones: the venue on the next line under the title */
   .news li, .profile { grid-template-columns: 1fr; gap: 2px; }
   .profile { gap: var(--space-5); }
-  .contact-step { grid-template-columns: 32px minmax(0, 1fr); }  /* the same hanging indent as desktop: title and text right of the number (교수 2026-11-25) */
   .pubs li { grid-template-columns: 2.25em minmax(0, 1fr); }
   .item-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 2px var(--space-3); padding: var(--space-2) 0; }  /* on phones one-line items wrap to two or three lines, so they need the wider gap */
   .item-list li > * { grid-column: 1 / -1; }
   .item-list li > .item-main { grid-column: 1; }
   .item-list li > .item-side { grid-column: 2; grid-row: 1; }  /* the year or venue stays at the right end of the first line, as on desktop and Funding (교수 2026-11-25) */
+  .page-courses .item-list li { grid-template-columns: minmax(0, 1fr) fit-content(45%); }  /* Courses: the years grow every term, so they wrap within 45% and the course title keeps its line (교수 2026-12-22; at 360px the title broke from the 4th term) */
   .page-talks .item-list li > .item-side { grid-column: 1 / -1; grid-row: auto; text-align: left; }  /* Talks: venues can list three hosts, too long for the right end of a phone line; they go under the title for every talk (2026-11-25 final review: a title collapsed to one word per line) */
   .funding li { grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--space-3); }
   .funding li span { grid-column: 1 / -1; grid-row: 2; }

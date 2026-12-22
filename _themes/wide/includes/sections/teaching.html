@@ -43,7 +43,7 @@
     <ul class="plain item-list">
       {% for c in site.data.teaching %}{% assign cg = c.terms[0].name | split: " " | first %}{% if cg == g %}<li>
         <span class="item-main"><strong>{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</strong></span>{% if c.code %}<span class="item-sub">{{ c.code }}</span>{% endif %}
-        {% comment %}연도마다 그 학기 페이지로 잇고, 줄바꿈은 학기 사이에서만 한다{% endcomment %}<span class="item-side term-run">{% assign prev = g %}{% for t in c.terms %}{% assign parts = t.name | split: " " %}{% assign season = parts | first %}{% assign year = parts | last %}{% if season == prev %}{% assign label = year %}{% else %}{% assign label = t.name %}{% endif %}{% assign prev = season %}{% unless forloop.first %} · {% endunless %}<span class="term">{% if t.url %}<a href="{{ t.url }}">{{ label }}</a>{% else %}{{ label }}{% endif %}</span>{% endfor %}</span>
+        {% comment %}연도마다 그 학기 페이지로 잇고, 줄바꿈은 학기 사이에서만 한다. 사이의 점은 theme.css 가 그린다{% endcomment %}<span class="item-side term-run">{% assign prev = g %}{% for t in c.terms %}{% assign parts = t.name | split: " " %}{% assign season = parts | first %}{% assign year = parts | last %}{% if season == prev %}{% assign label = year %}{% else %}{% assign label = t.name %}{% endif %}{% assign prev = season %} <span class="term">{% if t.url %}<a href="{{ t.url }}" aria-label="{{ c.title }}, {{ t.name }}">{{ label }}</a>{% else %}{{ label }}{% endif %}</span>{% endfor %}</span>
       </li>
       {% endif %}{% endfor %}
     </ul>

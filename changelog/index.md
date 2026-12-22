@@ -7,7 +7,7 @@
 | --- | --- | --- | --- | --- |
 | 2026-12-22 | [형식·조작 검사 오탐](2026-12-22-format-interaction-checks.md) | Sangwoo Mo(sangwoomo) | 검사 도구 | 색 띠 여백, 접힌 목록, 학생 데모를 잘못 잡던 두 검사를 고침 |
 | 2026-12-22 | [Contact 두 갈래 구조](2026-12-22-contact-two-paths.md) | Sangwoo Mo(sangwoomo) | Contact | 기본기 공부와 인턴 연락 두 카드로, 흐름 그림과 번호 1·2 유지, 새 검토자 루프로 문구·정렬 다듬음, 번호는 줄이고 제목은 키움 |
-| 2026-12-22 | [Courses 휴대폰 연도 줄바꿈](2026-12-22-courses-phone-terms.md) | Sangwoo Mo(sangwoomo) | Courses | 학기가 쌓여도 과목명이 깨지지 않게 휴대폰 연도 칸을 45% 안에서 줄바꿈 |
+| 2026-12-22 | [Courses 휴대폰 연도 줄바꿈](2026-12-22-courses-phone-terms.md) | Sangwoo Mo(sangwoomo) | Courses | 학기가 쌓여도 과목명이 깨지지 않게 휴대폰에서 연도만 줄바꿈하고 줄 끝 점을 없앰, 과목 설명 추가는 기각 |
 | 2026-12-22 | [push 검사 경고 정리](2026-12-22-checks-warnings.md) | Sangwoo Mo(sangwoomo) | 검사 도구, 디자인 계약 | 화살표 검사에서 학생 데모 제외, 본문색 링크를 계약에 등록 |
 | 2026-12-22 | [Contact 연구 시작 기준](2026-12-22-contact-basics.md) | Sangwoo Mo(sangwoomo) | Contact | 1단계 카드에 Basic 세 주제 중 한두 개를 알면 된다는 기준 |
 | 2026-12-22 | [사이트용 파이썬 환경](2026-12-22-python-env.md) | Sangwoo Mo(sangwoomo) | `tools/setup.sh` | Homebrew 파이썬 3.15 업그레이드로 깨진 venv 재생성, 휠만 받기, pyyaml 추가 |

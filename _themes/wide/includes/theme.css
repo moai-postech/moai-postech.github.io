@@ -383,7 +383,10 @@ a.mentee-name:hover { color: var(--accent); }
 .list-intro a { color: var(--accent); font-weight: var(--weight-regular); }  /* Teaching AI Study 소개의 AI study group 링크는 강조색(교수 2026-11-17) */
 .list-intro a:hover { color: var(--accent); }
 /* Courses: terms at the right end, newest first, the season named only when it changes (Fall 2026 · 2025), each year a link (교수 2026-11-18, replacing the chips of 11-17) */
-.term-run .term { white-space: nowrap; }  /* Courses terms wrap only between terms, never inside "Fall 2026" (교수 2026-11-18) */
+.term-run { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-1) 0.85em; overflow-x: clip; font-variant-numeric: tabular-nums; }  /* the dots sit in the gaps, and the one at a line end is clipped */
+.term-run .term:not(:last-child)::after { content: "·"; position: absolute; left: 100%; width: 0.85em; text-align: center; }
+.page-courses .item-main, .page-courses .item-sub { flex: none; }  /* only the years wrap, not the title */
+.term-run .term { position: relative; white-space: nowrap; }  /* Courses terms wrap only between terms, never inside "Fall 2026" (교수 2026-11-18) */
 .section-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-8)), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-8)), transparent); }  /* 격자 전체 폭 스케치를 3:1(1200×400)로 머리부터 무릎께까지 보이고 아래 64px 를 흰 바탕으로 번지게 한다. 전신 2.2:1(560px)은 첫 화면에서 너무 길었다(교수 2026-11-23, 11-17 의 전신 배치를 대체). 위 번짐은 그림에 구워져 있다 */
 .topic-cards { grid-column: span 8; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }  /* one card per row: topics read down the stage like the rail (2026-10-26) */
 .topic-card { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--card-padding); background: var(--surface); border-radius: var(--radius-2); }
@@ -587,7 +590,12 @@ a.person-name:hover { color: var(--accent); }
   .item-list li > * { grid-column: 1 / -1; }
   .item-list li > .item-main { grid-column: 1; }
   .item-list li > .item-side { grid-column: 2; grid-row: 1; }  /* the year or venue stays at the right end of the first line, as on desktop and Funding (교수 2026-11-25) */
-  .page-courses .item-list li { grid-template-columns: minmax(0, 1fr) fit-content(45%); }  /* Courses: the years grow every term, so they wrap within 45% and the course title keeps its line (교수 2026-12-22; at 360px the title broke from the 4th term) */
+  .page-courses .item-list li { grid-template-columns: minmax(0, 1fr) fit-content(max(88px, 100% - 214px)); }  /* Courses: the years grow every term, so they wrap in what is left beside the longest course code (201px + gap), never narrower than two years; title and code keep their lines (교수 2026-12-22) */
+  .page-courses .item-list li:has(.term:nth-child(3)) { grid-template-rows: auto 1fr; }
+  .page-courses .item-list li:has(.term:nth-child(3)) > .item-side { grid-row: 1 / span 2; }
+  .page-courses .item-list li:has(.term:nth-child(3)) > .item-sub { grid-column: 1; }  /* years on several lines sit beside the course code instead of pushing it away from its title */
+  .term-run a::after { content: ""; position: absolute; inset: -10px -4px; }  /* phones: 44px touch target, the text stays where it was (same as .pub-links) */
+  li:has(.term:nth-child(3)) .term-run a::after { inset: -2px -4px; }  /* on several lines the targets meet without overlapping */
   .page-talks .item-list li > .item-side { grid-column: 1 / -1; grid-row: auto; text-align: left; }  /* Talks: venues can list three hosts, too long for the right end of a phone line; they go under the title for every talk (2026-11-25 final review: a title collapsed to one word per line) */
   .funding li { grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--space-3); }
   .funding li span { grid-column: 1 / -1; grid-row: 2; }

@@ -1,4 +1,5 @@
-{% comment %}Study Group 의 학기 한 줄: 주제(무엇)를 왼쪽에 굵게, 학기(언제)를 오른쪽에. 둘 다 스터디 Schedule 의 그 학기 탭으로 잇는다(2026-10-27 교수){% endcomment %}<li>
+{% comment %}Study Group 의 학기 한 줄: 주제(무엇)를 왼쪽에 굵게, 학기(언제)를 오른쪽에. 둘 다 스터디 Schedule 의 그 학기 탭으로 잇는다(2026-10-27 교수).
+  배우는 순서라 학기가 섞여 있으므로 이번 학기(upcoming 이 아닌 가장 최신 학기, 스터디 Schedule 과 같은 기준)에 Now 를 붙인다(2026-12-22){% endcomment %}{% assign current = nil %}{% for ct in site.data.ai_study.terms %}{% unless site.data.ai_study_terms[ct.id].upcoming %}{% assign current = ct %}{% break %}{% endunless %}{% endfor %}<li>
         <span class="item-main"><strong><a href="teaching/ai-study/schedule/#{{ include.term.id }}">{{ include.term.theme }}</a></strong></span>
-        <span class="item-side"><a href="teaching/ai-study/schedule/#{{ include.term.id }}">{{ include.term.name }}</a></span>
+        <span class="item-side">{% if include.term.id == current.id %}<em class="term-now">Now</em> {% endif %}<a href="teaching/ai-study/schedule/#{{ include.term.id }}" aria-label="{{ include.term.theme }}, {{ include.term.name }}">{{ include.term.name }}</a></span>
       </li>

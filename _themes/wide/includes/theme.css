@@ -386,6 +386,7 @@ a.mentee-name:hover { color: var(--accent); }
 .term-run { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-1) 0.85em; overflow-x: clip; font-variant-numeric: tabular-nums; }  /* the dots sit in the gaps, and the one at a line end is clipped */
 .term-run .term:not(:last-child)::after { content: "·"; position: absolute; left: 100%; width: 0.85em; text-align: center; }
 .page-courses .item-main, .page-courses .item-sub { flex: none; }  /* only the years wrap, not the title */
+.term-now { margin-right: var(--space-1); color: var(--accent); font-style: normal; font-weight: var(--weight-emphasis); }  /* this term in Study Group, the same mark as on the study Schedule tabs */
 .term-run .term { position: relative; white-space: nowrap; }  /* Courses terms wrap only between terms, never inside "Fall 2026" (교수 2026-11-18) */
 .section-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-8)), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-8)), transparent); }  /* 격자 전체 폭 스케치를 3:1(1200×400)로 머리부터 무릎께까지 보이고 아래 64px 를 흰 바탕으로 번지게 한다. 전신 2.2:1(560px)은 첫 화면에서 너무 길었다(교수 2026-11-23, 11-17 의 전신 배치를 대체). 위 번짐은 그림에 구워져 있다 */
 .topic-cards { grid-column: span 8; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }  /* one card per row: topics read down the stage like the rail (2026-10-26) */
@@ -596,6 +597,8 @@ a.person-name:hover { color: var(--accent); }
   .page-courses .item-list li:has(.term:nth-child(3)) > .item-side { grid-row: 1 / span 2; }
   .page-courses .item-list li:has(.term:nth-child(3)) > .item-sub { grid-column: 1; }  /* years on several lines sit beside the course code instead of pushing it away from its title */
   .term-run a::after { content: ""; position: absolute; inset: -10px -4px; }  /* phones: 44px touch target, the text stays where it was (same as .pub-links) */
+  .page-study-group .item-list a { position: relative; }
+  .page-study-group .item-list a::after { content: ""; position: absolute; inset: -11px -4px; }  /* phones: the topic and its term fill the row height (about 41px) without overlapping the next row */
   li:has(.term:nth-child(3)) .term-run a::after { inset: -2px -4px; }  /* on several lines the targets meet without overlapping */
   .page-talks .item-list li > .item-side { grid-column: 1 / -1; grid-row: auto; text-align: left; }  /* Talks: venues can list three hosts, too long for the right end of a phone line; they go under the title for every talk (2026-11-25 final review: a title collapsed to one word per line) */
   .funding li { grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--space-3); }

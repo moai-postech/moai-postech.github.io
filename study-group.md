@@ -2,9 +2,9 @@
 layout: page
 title: Study Group
 head_title: "Study Group · MOAI Lab"
-description: "A weekly AI study group with POSTECH undergraduates, led by Prof. Sangwoo Mo."
+description: "A weekly AI study group for POSTECH undergraduates, advised by Prof. Sangwoo Mo."
 intro: |
-  A weekly [AI study group](teaching/ai-study/) with POSTECH undergraduates.
+  A weekly [AI study group](teaching/ai-study/) for POSTECH undergraduates. New to AI? Start with the Basic topics, in order.
   {: .lede}
 sections:
   # Teaching > Courses 에서 분리한 탭(2026-11-17 교수). 탭 이름은 영어에서 study 가 연구로도 읽혀 AI Study 에서 Study Group 으로 바꿈(2026-11-18 교수). 스터디 자체의 이름(머리글 MOAI Lab | AI Study)은 그대로. 스터디는 학기마다 주제가 달라 학기를 한 줄씩(주제 왼쪽, 학기 오른쪽). 학기는 _data/ai_study.yml 에서 온다(2026-10-27 교수)

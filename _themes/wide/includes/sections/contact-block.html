@@ -1,7 +1,8 @@
 {% comment %}
   Contact 의 절 하나. section 에 contact-<id> 클래스를 달아 theme.css 가 배치한다.
   title, body(마크다운)는 일반 절과 같다. 아래는 있을 때만 그린다.
-  - paths: 방문자가 자기 상태에 맞는 것을 고르는 대등한 카드 목록({ title, icon, body(마크다운) }). 순서가 아니라서 번호를 두지 않는다.
+  - paths: 방문자가 자기 상태에 맞는 것을 고르는 대등한 카드 목록({ title, body(마크다운) }). 번호를 두지 않는다.
+  - image, image_alt: 카드 오른쪽 그림.
 {% endcomment %}
 {% assign s = include.section %}
     <section class="content-section contact-block{% if s.id %} contact-{{ s.id }}{% endif %}">
@@ -11,7 +12,6 @@
     </div>{% endif %}
     {% if s.paths %}<ul class="contact-paths plain">
       {% for p in s.paths %}<li class="contact-path">
-        <img class="path-icon" src="{{ p.icon }}" alt="">
         <div class="step-body">
           <h3>{{ p.title }}</h3>
           {{ p.body | markdownify }}
@@ -19,4 +19,5 @@
       </li>
       {% endfor %}
     </ul>{% endif %}
+    {% if s.image %}<img class="contact-art" src="{{ s.image }}" alt="{{ s.image_alt }}">{% endif %}
     </section>

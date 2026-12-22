@@ -199,7 +199,7 @@
     - title: "RoPAWS: Robust Semi-supervised Representation Learning from Uncurated Data"
       official: "https://openreview.net/forum?id=G1H4NSATlr"
       url: "https://arxiv.org/abs/2302.14483"
-      authors: "Sangwoo Mo, Jong-Chyi Su, Chih-Yao Ma, Mahmoud Assran, Ishan Misra, Licheng Yu, Sean Bell"
+      authors: "Sangwoo Mo, Jong-Chyi Su, Chih-Yao Ma, Mido Assran, Ishan Misra, Licheng Yu, Sean Bell"
       venue: "ICLR 2023"
       links:
         code: "https://github.com/facebookresearch/suncet"

@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | [Home Paper Stella 띠를 새 배치에 맞춤](2026-12-24-home-stella-spread.md) | Sangwoo Mo(sangwoomo) | Home | 더 퍼진 새 별 배치에 맞춰 정지 그림과 세로 위치 조정 |
 | 2026-12-24 | [Data Engineering Final Review](2026-12-24-de-final-review.md) | Sangwoo Mo(sangwoomo) | Data Engineering | Final Review 덱 HTML·PDF 를 12월 22일 일정에 공개 |
 | 2026-12-22 | [Study Group 배우는 순서](2026-12-22-study-group-order.md) | Sangwoo Mo(sangwoomo) | Study Group | 배우는 순서임을 소개 줄에 밝힘, `Now` 등 때마다 바뀌는 표시는 두지 않음 |
 | 2026-12-22 | [형식·조작 검사 오탐](2026-12-22-format-interaction-checks.md) | Sangwoo Mo(sangwoomo) | 검사 도구 | 색 띠 여백, 접힌 목록, 학생 데모를 잘못 잡던 두 검사를 고침 |

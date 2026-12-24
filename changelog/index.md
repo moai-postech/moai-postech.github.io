@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | [Data Engineering Final Review](2026-12-24-de-final-review.md) | Sangwoo Mo(sangwoomo) | Data Engineering | Final Review 덱 HTML·PDF 를 12월 24일 일정에 공개 |
 | 2026-12-22 | [Study Group 배우는 순서](2026-12-22-study-group-order.md) | Sangwoo Mo(sangwoomo) | Study Group | 배우는 순서임을 소개 줄에 밝힘, `Now` 등 때마다 바뀌는 표시는 두지 않음 |
 | 2026-12-22 | [형식·조작 검사 오탐](2026-12-22-format-interaction-checks.md) | Sangwoo Mo(sangwoomo) | 검사 도구 | 색 띠 여백, 접힌 목록, 학생 데모를 잘못 잡던 두 검사를 고침 |
 | 2026-12-22 | [Contact 두 갈래 구조](2026-12-22-contact-two-paths.md) | Sangwoo Mo(sangwoomo) | Contact | 기본기 공부와 인턴 연락 두 카드로, 흐름 그림과 번호 1·2 유지, 새 검토자 루프로 문구·정렬 다듬음, 번호 원을 줄임 |

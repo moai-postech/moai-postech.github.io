@@ -249,13 +249,13 @@ schedule:
     kind: project
     title: "Project Final II"
   - date: "2026-12-22"
-    kind: outside
-    title: "Peer Evaluation (Out of Class)"
-  - date: "2026-12-24"
     kind: review
-    title: "Final Review (Out of Class)"
+    title: "Final Review"
     pdf: "teaching/26f-data-engineering/slides/final-review.pdf"
     html: "teaching/26f-data-engineering/slides/final-review.html"
+  - date: "2026-12-24"
+    kind: break
+    title: "No Class (Christmas Eve)"
 
 grading:
   - item: "Midterm Exam"

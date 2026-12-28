@@ -3,6 +3,7 @@
 
 정본은 랩 세미나 시트다. 링크를 아는 사람은 누구나 고칠 수 있어 시트 ID 는 저장소에 적지 않고
 환경변수 SEMINAR_SHEET_ID 로 받는다(GitHub Actions 는 같은 이름의 저장소 secret, 교수 2026-12-28). 로그인 없이 시트는 CSV 로, Drive 폴더는 공개 폴더 목록으로 읽는다.
+  - 이름이 연도 네 자리인 탭(2026, 2027 …)을 모두 읽는다. 새해 탭을 만들면 따로 고칠 것이 없다(교수 2026-12-28).
   - name_en 칸을 채운 행만 사이트에 나온다(시험, 휴식, 비공개 발표는 비워 둔다).
   - affiliation_en 이 있으면 초청 발표다. 초청 연사 슬라이드는 공개하지 않는다.
   - 랩 발표의 slide 칸 파일 이름을 슬라이드 폴더에서 찾아 받고, PDF 로 바꿔 assets/seminar/ 에 둔다.
@@ -38,7 +39,6 @@ from pypdf import PdfWriter, Transformation
 from pypdf.generic import NameObject, RectangleObject
 
 SHEET_ID = os.environ.get("SEMINAR_SHEET_ID", "")  # 시트가 링크 편집 공개라 주소를 저장소에 적지 않는다(교수 2026-12-28)
-SHEET_GID = "0"
 SLIDES_FOLDER = "128zJk8IdfZybP36gIwzRjsYD1GT336SS"  # 랩 세미나 Drive 폴더(아래 연도 폴더까지 본다)
 PAGE_W, PAGE_H = 960, 540
 
@@ -67,10 +67,17 @@ def fetch(url):
 
 
 def read_sheet():
-    url = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=csv&gid={SHEET_GID}"
-    rows = list(csv.reader(io.StringIO(fetch(url).decode("utf-8"))))
-    head = [h.strip() for h in rows[0]]
-    return head, rows[1:]
+    """연도 탭마다 (연도, 머리 행, 나머지 행). 탭을 하나도 못 찾으면 멈춘다(빈 목록으로 사이트를 지우지 않게)."""
+    base = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}"
+    page = fetch(f"{base}/htmlview").decode("utf-8")
+    tabs = re.findall(r'items\.push\(\{name: "(\d{4})",.*?gid: "(\d+)"', page)
+    if not tabs:
+        raise RuntimeError("세미나 시트에서 연도 탭을 찾지 못했다")
+    out = []
+    for year, gid in sorted(tabs):
+        rows = list(csv.reader(io.StringIO(fetch(f"{base}/export?format=csv&gid={gid}").decode("utf-8"))))
+        out.append((year, [h.strip() for h in rows[0]], rows[1:]))
+    return out
 
 
 def list_folder(folder_id, depth=1):
@@ -142,10 +149,16 @@ ROUTINE_TITLE = re.compile(r"\b(Research Sync|Internal Review|Review Session|Sha
 ROUTINE_SPEAKER = "Lab members"
 
 
-def parse_talks(head, rows):
+def parse_talks(tabs):
+    talks = [t for year, head, rows in tabs for t in parse_tab(year, head, rows)]
+    talks.sort(key=lambda t: t["date"], reverse=True)  # 같은 날은 시트 순서 그대로
+    return talks
+
+
+def parse_tab(year, head, rows):
     col = {h: i for i, h in enumerate(head)}
     get = lambda r, k: r[col[k]].strip() if k in col and col[k] < len(r) else ""
-    year, talks = None, []
+    talks = []  # year 는 탭 이름에서 시작하고, 탭 안의 연도 줄(2026 탭의 "2025" 등)이 바꾼다
     for r in rows:
         a = get(r, "date")
         if re.fullmatch(r"\d{4}", a):
@@ -171,7 +184,6 @@ def parse_talks(head, rows):
         }
         t["slide_by_date"] = t["slide_by_date"] and not t["routine"]
         talks.append(t)
-    talks.sort(key=lambda t: t["date"], reverse=True)  # 같은 날은 시트 순서 그대로
     return talks
 
 
@@ -296,8 +308,7 @@ def main():
     if not SHEET_ID:
         sys.exit("환경변수 SEMINAR_SHEET_ID 가 없다(랩 세미나 시트 주소의 /d/ 뒤 ID)")
 
-    head, rows = read_sheet()
-    talks = parse_talks(head, rows)
+    talks = parse_talks(read_sheet())
     files = list_folder(SLIDES_FOLDER)
     PDF_DIR.mkdir(parents=True, exist_ok=True)
     manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}

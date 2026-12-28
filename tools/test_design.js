@@ -38,8 +38,6 @@ const { loadSyntheticDirectory, forgetAccess } = require('./lib/design-fixture')
     assert((await failures()).some(f=>f.includes('student-card-reading') && f.includes('fontSize')), '조정한 학력 글자를 다시 작게 만들면 실패해야 한다');
     await load('seminar.html');
     assert.deepEqual(await failures(),[], '세미나 정상 템플릿이 통과해야 한다');
-    await page.addStyleTag({content:'.filter-link {font-weight:400 !important}'});
-    assert((await failures()).some(f=>f.startsWith('toolbar-action: fontWeight')), 'Full schedule의 400 회귀를 검출해야 한다');
     await load('teaching/26f-data-engineering/index.html');
     assert.deepEqual(await failures(),[], '강의 정상 템플릿이 통과해야 한다');
     await page.addStyleTag({content:'.course-nav a[aria-current] {font-weight:400 !important}'});
@@ -65,5 +63,5 @@ const { loadSyntheticDirectory, forgetAccess } = require('./lib/design-fixture')
     assert.equal(await page.locator('tbody tr').count(),0);
     await page.close();
   } finally { if(browser) await browser.close(); await new Promise(resolve=>srv.close(resolve)); }
-  console.log('디자인 검사 회귀검증 통과: 새 페이지 자동 발견, Full schedule, 현재 메뉴, 묶음 행간, 미지정 제목, disclosure, 명단 잠금 해제·접근 기록 삭제');
+  console.log('디자인 검사 회귀검증 통과: 새 페이지 자동 발견, 현재 메뉴, 묶음 행간, 미지정 제목, disclosure, 명단 잠금 해제·접근 기록 삭제');
 })().catch(e=>{console.error(e);process.exitCode=1;});

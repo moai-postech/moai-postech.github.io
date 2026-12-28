@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """랩 세미나 구글시트와 Drive 슬라이드 폴더로 Seminar 페이지를 다시 만든다.
 
-정본은 랩 세미나 시트(링크 공개)다. 로그인 없이 시트는 CSV 로, Drive 폴더는 공개 폴더 목록으로 읽는다.
+정본은 랩 세미나 시트다. 링크를 아는 사람은 누구나 고칠 수 있어 시트 ID 는 저장소에 적지 않고
+환경변수 SEMINAR_SHEET_ID 로 받는다(GitHub Actions 는 같은 이름의 저장소 secret, 교수 2026-12-28). 로그인 없이 시트는 CSV 로, Drive 폴더는 공개 폴더 목록으로 읽는다.
   - name_en 칸을 채운 행만 사이트에 나온다(시험, 휴식, 비공개 발표는 비워 둔다).
   - affiliation_en 이 있으면 초청 발표다. 초청 연사 슬라이드는 공개하지 않는다.
   - 랩 발표의 slide 칸 파일 이름을 슬라이드 폴더에서 찾아 받고, PDF 로 바꿔 assets/seminar/ 에 둔다.
@@ -36,7 +37,7 @@ from pathlib import Path
 from pypdf import PdfWriter, Transformation
 from pypdf.generic import NameObject, RectangleObject
 
-SHEET_ID = "1v4tmcNFKdu7yXRQPeWw_bYEG8dzf6nbvQlo40gjWp8U"
+SHEET_ID = os.environ.get("SEMINAR_SHEET_ID", "")  # 시트가 링크 편집 공개라 주소를 저장소에 적지 않는다(교수 2026-12-28)
 SHEET_GID = "0"
 SLIDES_FOLDER = "128zJk8IdfZybP36gIwzRjsYD1GT336SS"  # 랩 세미나 Drive 폴더(아래 연도 폴더까지 본다)
 PAGE_W, PAGE_H = 960, 540
@@ -48,7 +49,7 @@ MANIFEST = PDF_DIR / "manifest.json"
 
 HEADER = """\
 # Seminar 페이지의 발표 목록. tools/seminar_sync.py 가 랩 세미나 구글시트에서 만든다. 이 파일을 손으로 고치지 말고 시트를 고친다.
-# 시트: {sheet}
+# 시트 주소는 공개 저장소에 적지 않는다(링크를 아는 사람은 누구나 고칠 수 있다, 교수 2026-12-28).
 # 시트 칸: date, name, topic, slide(랩 발표는 Drive 슬라이드 파일 이름, 초청은 연사 홈페이지), note, name_en, affiliation_en, homepage, paper, nickname(슬라이드 파일 이름에 쓸 제목 별칭, 비면 자동).
 # name_en 을 채운 행만 사이트에 나온다. affiliation_en 이 있으면 초청 발표다(외부 연사 슬라이드는 공개하지 않는다, 교수 원칙).
 # 제목 링크: slides(랩 발표, assets/seminar/ 의 PDF)가 있으면 그것, 초청 발표는 paper(연사의 해당 논문, 여러 개면 연사가 1저자인 대표 하나). 교수 2026-10-26.
@@ -239,8 +240,7 @@ def q(s):
 
 
 def write_yaml(talks):
-    sheet = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/edit"
-    out = [HEADER.format(sheet=sheet), f"sheet: {q(sheet)}", "talks:"]
+    out = [HEADER, "talks:"]
     for t in talks:
         out.append(f"  - date: {q(t['date'])}")
         if t["invited"]:
@@ -293,6 +293,8 @@ def main():
     ap.add_argument("--changelog", action="store_true")
     ap.add_argument("--pdf-cache")
     args = ap.parse_args()
+    if not SHEET_ID:
+        sys.exit("환경변수 SEMINAR_SHEET_ID 가 없다(랩 세미나 시트 주소의 /d/ 뒤 ID)")
 
     head, rows = read_sheet()
     talks = parse_talks(head, rows)

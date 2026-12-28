@@ -9,6 +9,18 @@
 # routine: 특정 주제 발표가 아닌 회차. group 이거나 제목에 Research Sync·Internal Review·Review Session·Sharing Session 이 있으면 붙는다. 연사는 시트 담당자 대신 Lab members 로 쓰고, 그 행의 제목과 연사를 회색 보통 굵기로 둔다(교수 2026-11-02).
 
 talks:
+  - date: "2027-01-25"
+    speaker: "Gyeom Hwangbo"
+    title: "pi1: Action-native pre-training for long-horizon reasoning and dexterous control"
+  - date: "2027-01-20"
+    speaker: "Hyeongmin Kim"
+    title: "Let Vision-Language Models Generate Images through Their Representations"
+  - date: "2027-01-12"
+    speaker: "Gihyun Bae"
+    title: "What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning"
+  - date: "2027-01-06"
+    speaker: "Suchan Lee"
+    title: "Not Every Token Deserves Softmax"
   - date: "2026-12-22"
     group: true
     routine: true

@@ -10,3 +10,9 @@ SUBSCRIPT = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
 def display_title(title):
     """시트에 적힌 제목을 원 제목 표기로."""
     return PI_MODEL.sub(lambda m: "π" + m[1].translate(SUBSCRIPT), title)
+
+
+def short_name(name):
+    """목록에 나란히 놓는 짧은 이름표. 원 표기를 따르되 이름 뒤 버전 숫자는 붙인다(Gemini 3 → Gemini3).
+    이름들이 띄어쓰기로만 나뉘는 칸이라, 이름 안의 빈칸은 이름 사이의 빈칸과 헷갈린다(교수 2026-12-29)."""
+    return re.sub(r"^([^\W\d_]+) (\d+(?:\.\d+)?)(?=\s|$)", r"\1\2", display_title(name))

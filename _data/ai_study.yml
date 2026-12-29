@@ -572,6 +572,6 @@ terms:
           - { text: "Cambrian-1", url: "https://arxiv.org/abs/2406.16860" }
           - { text: "Transfusion", url: "https://arxiv.org/abs/2408.11039" }
         demos:
-          - { text: "Gemini 3", url: "https://deepmind.google/models/gemini/" }
+          - { text: "Gemini3", url: "https://deepmind.google/models/gemini/" }
         materials:
           - { text: "Slides", url: "teaching/ai-study/fall-2025/09-multimodal-llm-slides.pdf" }

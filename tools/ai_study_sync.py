@@ -29,7 +29,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import drive_pdf  # noqa: E402
-from title_notation import display_title  # noqa: E402
+from title_notation import short_name  # noqa: E402
 
 SHEET_ID = "1Oh-MEYrJ2Srkqjcrl0lnnI4kZCINeL1frAxYBeBBUrA"
 GID = "719507979"  # schedule 탭
@@ -197,7 +197,7 @@ def parse(rows):
                 s["demos"] = [d for d in s["demos"] if d["text"] != "SAM"]
         for k in ("papers", "demos"):
             for l in s.get(k, []):
-                l["text"] = display_title(title(l["text"]))
+                l["text"] = short_name(title(l["text"]))
         if cells[5]["text"]:
             s["keywords"] = cells[5]["text"]
         if cells[6]["text"] and cells[6]["text"] != "-":

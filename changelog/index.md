@@ -5,6 +5,7 @@
 
 | 날짜 | 회차 | 작성자 | 대상 | 한 줄 요약 |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | [seminar-title-break](2026-12-29-seminar-title-break.md) | Sangwoo Mo(sangwoomo) | Seminar | 긴 제목은 콜론 뒤 줄바꿈, 날짜·이름 세로 가운데, 정기 회차 띠 옅게, pi1 → π₁ |
 | 2026-12-28 | [세미나 시트 주소 비공개](2026-12-28-seminar-sheet-private-link.md) | Sangwoo Mo(sangwoomo) | Seminar, 동기화 | 시트를 링크 편집 공개로 열면서 주소를 저장소·화면에서 빼고 동기화는 secret 으로 읽음 |
 | 2026-12-24 | [Home Paper Stella 띠를 새 배치에 맞춤](2026-12-24-home-stella-spread.md) | Sangwoo Mo(sangwoomo) | Home | 새 별 배치(하루 두 번 바뀜)에 맞춰 정지 그림, 크기, 세로 위치 조정 |
 | 2026-12-24 | [Data Engineering Final Review](2026-12-24-de-final-review.md) | Sangwoo Mo(sangwoomo) | Data Engineering | Final Review 덱 HTML·PDF 를 12월 22일 일정에 공개 |

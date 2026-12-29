@@ -435,10 +435,13 @@ a.chip:hover { text-decoration: none; box-shadow: 0 0 0 1.5px var(--accent); }
 .schedule-speaker { width: 1%; padding-left: var(--space-4) !important; font-size: var(--text-body); font-weight: var(--weight-medium); white-space: nowrap; }  /* names left-aligned in the last column, so they line up at the right end; same medium weight as the title (교수 2026-11-02) */
 .schedule-speaker a { color: var(--text); }
 .schedule-speaker a:hover { color: var(--accent); }
+.schedule tr.is-routine[data-kind] { --band-row: color-mix(in oklab, var(--tone-mark) 5%, white); }  /* routine sessions keep the lab green but fainter, so topic talks stand out (교수 2026-12-29) */
 .schedule tr.is-routine :is(.schedule-title, .schedule-speaker), .schedule tr.is-routine :is(.schedule-title, .schedule-speaker) a { color: var(--muted); font-weight: var(--weight-regular); }  /* not a topic talk (Monthly Sync, reviews, sharing sessions): title and name step back (교수 2026-11-02) */
 .schedule-title-row { display: flex; align-items: baseline; gap: var(--space-6); }  /* title, then the affiliation at the right end of the same cell: a short affiliation leaves its width to the title (교수 2026-11-09) */
 .schedule-title-text { flex: 1 1 auto; min-width: 0; }
-.schedule-aff { flex: none; margin-left: auto; color: var(--muted); font-size: var(--text-meta); font-weight: var(--weight-regular); white-space: nowrap; }  /* sits next to the name */
+@media (min-width: 1000px) { .title-part { display: inline-block; } }  /* a title too long for one line breaks after its colon (or question mark), not mid-phrase; one that fits stays on one line. Wide screens only: on phones a short head such as "π₁:" would sit alone on a line (교수 2026-12-29) */
+.schedule td:is(.schedule-date, .schedule-speaker) { vertical-align: middle; line-height: 1.5; }  /* beside a two-line title, date and speaker sit at its middle (교수 2026-12-29) */
+.schedule-aff { flex: none; align-self: center; margin-left: auto; color: var(--muted); font-size: var(--text-meta); font-weight: var(--weight-regular); white-space: nowrap; }  /* sits next to the name */
 .schedule [hidden] { display: none; }
 
 .sec-media a { color: var(--text); }  /* a whole headline in red was the heaviest red on Home; titles read as titles, hover shows the link */

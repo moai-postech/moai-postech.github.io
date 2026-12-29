@@ -11,7 +11,7 @@
 talks:
   - date: "2027-01-25"
     speaker: "Gyeom Hwangbo"
-    title: "pi1: Action-native pre-training for long-horizon reasoning and dexterous control"
+    title: "π₁: Action-native pre-training for long-horizon reasoning and dexterous control"
   - date: "2027-01-20"
     speaker: "Hyeongmin Kim"
     title: "Let Vision-Language Models Generate Images through Their Representations"

@@ -31,6 +31,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -124,7 +125,19 @@ def from_manifest(date, manifest, files):
     return None, None
 
 
+# 시트에는 pi1, pi0.5 처럼 영어로 적어도 되고, 사이트에는 원 제목 표기인 그리스 문자와 아래첨자(π₁, π₀.₅)로 쓴다(교수 2026-12-29).
+# 띄어 쓴 pi 1 은 제목 맨 앞일 때만 바꾼다(Raspberry Pi 5 같은 이름을 건드리지 않게).
+PI_MODEL = re.compile(r"(?:^\s*(?:pi|π)[ _]?|(?<![^\W_])(?:pi|π)_?)(\d+(?:\.\d+)?)(?![^\W_])", re.I)
+SUBSCRIPT = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
+
+
+def display_title(title):
+    """시트에 적힌 제목을 원 제목 표기로."""
+    return PI_MODEL.sub(lambda m: "π" + m[1].translate(SUBSCRIPT), title)
+
+
 def slug(s):
+    s = unicodedata.normalize("NFKC", s).replace("π", "pi")  # π₁ → pi1
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
@@ -174,7 +187,7 @@ def parse_tab(year, head, rows):
             "speaker": get(r, "name_en"),
             "affiliation": get(r, "affiliation_en"),
             "url": get(r, "homepage") or (slide_cell if invited and slide_cell.startswith("http") else ""),
-            "title": get(r, "topic"),
+            "title": display_title(get(r, "topic")),
             "slide_name": "" if invited or slide_cell.startswith("http") else slide_cell,
             "slide_by_date": not invited and not slide_cell,  # 칸이 비면 폴더에서 YYMMDD_ 로 시작하는 파일을 찾는다(교수 2026-11-26)
             "paper": get(r, "paper") if invited else "",  # 랩 발표는 슬라이드만 건다

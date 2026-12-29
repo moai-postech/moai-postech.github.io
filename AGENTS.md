@@ -136,7 +136,7 @@ Seminar 페이지의 정본은 랩 세미나 구글시트와 랩 세미나 Drive
 
 세부 역할표·예외·수정 절차는 [`_themes/wide/README.md`](_themes/wide/README.md), 기본값은 [`design-contract.json`](_themes/wide/design-contract.json), 페이지별 검토와 조정 근거는 [`page-design.md`](_themes/wide/page-design.md)와 그 원본 JSON이 정본이다. 템플릿에 역할을 명시하고 `node tools/check_design.js`로 모든 페이지·탭·필터·펼침 상태를 검사한다. 상단 메뉴는 같은 문서 틀 안에서 페이지 이동 뒤에도 항목·순서·위치·굵기를 유지한다. 새 페이지는 빌드 결과에서 자동으로 발견하며, 역할 없는 제목이나 콘텐츠의 임의 style은 실패다.
 
-**문단 안의 굵게는 짧은 핵심어만 쓴다.** 문장을 통째로 굵게 하지 않고, 한 문단에 두세 개를 넘기지 않는다. 그 문단이 말하려는 "누구·무엇·무엇을 하라"만 고른다(예: Research 소개의 *scalable priors*, Contact 의 *undergraduate interns*·*genuine passion for AI*). 문장째 굵게 하면 강조가 흩어지고 굵지 않은 핵심 문장이 묻힌다(교수 2026-10-27). 목록 한 줄의 "무엇"을 굵게 하는 규칙(테마 계약)은 그대로다.
+**문단 안의 굵게는 짧은 핵심어만 쓴다.** 문장을 통째로 굵게 하지 않고, 한 문단에 두세 개를 넘기지 않는다. 그 문단이 말하려는 "누구·무엇·무엇을 하라"만 고른다(예: Research 소개의 *scalable priors*, Contact 의 *undergraduate interns*). 문장째 굵게 하면 강조가 흩어지고 굵지 않은 핵심 문장이 묻힌다(교수 2026-10-27). 목록 한 줄의 "무엇"을 굵게 하는 규칙(테마 계약)은 그대로다.
 
 굵게, 링크 색, 왼쪽·오른쪽 배치, 구분선은 위 "테마 계약"과 "방문자 세 부류"의 규칙이 전역 규칙이다.
 
@@ -266,6 +266,7 @@ Seminar 페이지의 정본은 랩 세미나 구글시트와 랩 세미나 Drive
 이 사이트가 연구실의 논문, 저자, venue, 소식, 연구 방향, 멤버의 **정본**이다(2026-10-22, 교수 개인 사이트는 프로필 한 페이지로 줄였다). 이런 사실을 바꾸려면 교수에게 먼저 알린다. 교수 프로필을 포함한 공통 사실은 연구실 사이트에 먼저 반영하고, 게시 확인 뒤 교수 개인 사이트 → CV 순서로 각 수록 범위에 맞춰 갱신한다(교수 2026-10-28). Faculty 와 개인 사이트의 Bio 는 같은 한 문단을 쓴다. CV 는 짧은 소개와 기존 구성을 유지하며, 긴 Bio 나 문장을 그대로 맞추지 않는다. 사실 변경이 없는 Bio 문장 다듬기는 CV 수정 대상이 아니다. 다만 메뉴나 페이지 구성처럼 모두에게 걸리는 변경은 "논의가 필요한 수정"을 따른다. 본인 멤버 정보와 디자인 세부는 자유롭게 고친다.
 
 - **Faculty 의 Honors & Awards 는 중요도순이다.** 연도순이나 최신순으로 바꾸지 않고, 같은 페이지 Appointments 가 최신순이라는 이유로 맞추자고 하지도 않는다(교수 2026-11-18, `changelog/2026-11-18-people-review.md`).
+- **Contact 의 Join Us 는 인재상 세 칸을 먼저, 지원 방법을 그 아래에 둔다**(교수 2026-12-29). 순서는 Integrity First(가장 중요) → Passion for AI → Think First, Then Use AI. AI 는 "빠른 생산성"으로 쓰지 않고 "기본기는 AI 없이 스스로, 그다음 AI 를 잘 쓰기"로 쓴다. Integrity 만 맨 위 한 줄 전체에 한 단계 크게, 제목에 강조색을 주고, 나머지 둘은 그 아래 카드·그림과 같은 7:5 열에 둔다. 항목마다 한두 문장이고 상자나 선을 두르지 않는다.
 - **Contact 의 Join Us 는 순서 있는 단계가 아니라 준비 상태에 따른 두 갈래다**(교수 2026-12-22). 기본기가 없으면 스터디로 공부(Need the Basics?), 준비됐으면 인턴 연락(Ready for Research?). 카드 왼쪽에는 번호 1, 2 를 둔다(그림의 첫째, 둘째 칸과 짝. 뺐더니 썰렁해 같은 날 되살림). 번호 원(24px)은 제목 한 줄 높이를 넘기지 않고, 제목은 다른 카드와 같은 16px 굵은 글씨다(번호 32px 는 너무 크고 제목 18px 도 너무 크다는 교수 지적, 같은 날). 오른쪽 흐름 그림(`contact-join.svg`, Study → CV + transcript → MOAI)은 빼지 않는다(같은 날 에이전트가 임의로 뺐다가 교수 지적으로 되살림). "몇 개를 알아야 한다"는 자격 요건 문장도 쓰지 않는다. 기본기 주제는 스터디 Basic 묶음(`_data/ai_study_groups.yml`)에서 고르되 `deep learning and foundation models` 로만 쓰고 LLM 은 따로 적지 않으며(교수, 같은 날) 링크는 스터디 하나만 둔다.
 - 논문 순서: 같은 연도 안에서 conference, journal, workshop 순. 각 묶음 안에서는 accept 통보일이 최신인 venue 가 위다.
 - 이메일은 `{first_name}.{last_name} [at] postech.ac.kr`, `id [at] domain` 처럼 가리고 mailto 링크를 걸지 않는다.

@@ -2,6 +2,7 @@
   Contact 의 절 하나. section 에 contact-<id> 클래스를 달아 theme.css 가 배치한다.
   title, body(마크다운)는 일반 절과 같다. 아래는 있을 때만 그린다.
   - paths: 방문자가 자기 상태에 맞는 것을 고르는 대등한 카드 목록({ title, body(마크다운) }). 번호는 오른쪽 그림의 칸 순서와 짝이다(교수 2026-12-22).
+  - values: 우리가 찾는 사람. 소개 문단 아래 { title, body(마크다운) } 목록. 첫 항목은 한 줄 전체로 크게, 나머지 둘은 아래 카드·그림과 같은 열에 상자 없이 둔다(교수 2026-12-29).
   - image, image_alt: 카드 오른쪽 그림.
 {% endcomment %}
 {% assign s = include.section %}
@@ -10,6 +11,11 @@
     {% if s.body %}<div class="section-body">
     {{ s.body | markdownify }}
     </div>{% endif %}
+    {% if s.values %}<ul class="contact-values plain">
+      {% for v in s.values %}<li><h3>{{ v.title }}</h3>
+      {{ v.body | markdownify }}</li>
+      {% endfor %}
+    </ul>{% endif %}
     {% if s.paths %}<ol class="contact-paths plain">
       {% for p in s.paths %}<li class="contact-path">
         <span class="step-num" aria-hidden="true">{{ forloop.index }}</span>

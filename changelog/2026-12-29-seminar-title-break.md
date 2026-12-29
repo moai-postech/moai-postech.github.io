@@ -1,5 +1,5 @@
 # 2026-12-29 Lab Seminar: 제목 줄바꿈, 세로 가운데, π 표기
-작성자: Sangwoo Mo(sangwoomo) | 대상: `_themes/wide/includes/sections/seminar.html`, `_themes/wide/includes/theme.css`, `tools/seminar_sync.py`, `_data/seminar.yml`, `AGENTS.md` | 도구: Claude Code
+작성자: Sangwoo Mo(sangwoomo) | 대상: `_themes/wide/includes/sections/seminar.html`, `_themes/wide/includes/theme.css`, `tools/seminar_sync.py`, `tools/ai_study_sync.py`, `tools/title_notation.py`, `_data/seminar.yml`, `_data/ai_study.yml`, `AGENTS.md` | 도구: Claude Code
 
 > **한줄 결론: 긴 제목은 콜론 뒤에서 줄을 바꾸고, 날짜와 이름은 세로 가운데에 두고, 정기 회차 띠를 옅게 하고, `pi1` 은 원 제목대로 `π₁` 로 쓴다.**
 
@@ -20,3 +20,8 @@ POSTECH 요구사항: 영향 없음
 
 ## 남은 것
 없음
+
+## 이어서: AI Study 도 원 제목 표기로
+- 요청: 교수가 스터디 페이지도 원 제목대로 쓰자고 했다.
+- `title_notation.py`: `display_title` 을 공용 파일로 옮겨 세미나와 스터디 동기화가 함께 쓴다.
+- `ai_study.yml`: Fall 2026 10회차(VLA)의 `π0` → `π₀`, `π0.7` → `π₀.₇`. 시트는 고치지 않았다.

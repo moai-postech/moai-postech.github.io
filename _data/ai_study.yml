@@ -220,9 +220,9 @@ terms:
         papers:
           - { text: "SayCan", url: "https://arxiv.org/abs/2204.01691" }
           - { text: "OpenVLA", url: "https://arxiv.org/abs/2406.09246" }
-          - { text: "π0", url: "https://arxiv.org/abs/2410.24164" }
+          - { text: "π₀", url: "https://arxiv.org/abs/2410.24164" }
         demos:
-          - { text: "π0.7", url: "https://www.pi.website/blog/pi07" }
+          - { text: "π₀.₇", url: "https://www.pi.website/blog/pi07" }
         materials:
           - { text: "Slides 1", url: "teaching/ai-study/fall-2026/10-vla-slides.pdf" }
           - { text: "Slides 2", url: "teaching/ai-study/fall-2026/10-vla-slides-2.pdf" }

@@ -36,6 +36,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+from title_notation import display_title
 from pypdf import PdfWriter, Transformation
 from pypdf.generic import NameObject, RectangleObject
 
@@ -123,17 +124,6 @@ def from_manifest(date, manifest, files):
     if len(hits) == 1:
         return by_id[hits[0][1]], hits[0][1]
     return None, None
-
-
-# 시트에는 pi1, pi0.5 처럼 영어로 적어도 되고, 사이트에는 원 제목 표기인 그리스 문자와 아래첨자(π₁, π₀.₅)로 쓴다(교수 2026-12-29).
-# 띄어 쓴 pi 1 은 제목 맨 앞일 때만 바꾼다(Raspberry Pi 5 같은 이름을 건드리지 않게).
-PI_MODEL = re.compile(r"(?:^\s*(?:pi|π)[ _]?|(?<![^\W_])(?:pi|π)_?)(\d+(?:\.\d+)?)(?![^\W_])", re.I)
-SUBSCRIPT = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
-
-
-def display_title(title):
-    """시트에 적힌 제목을 원 제목 표기로."""
-    return PI_MODEL.sub(lambda m: "π" + m[1].translate(SUBSCRIPT), title)
 
 
 def slug(s):

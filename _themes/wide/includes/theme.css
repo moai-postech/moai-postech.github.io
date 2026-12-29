@@ -391,7 +391,7 @@ a.mentee-name:hover { color: var(--accent); }
 .topic-cards { grid-column: span 8; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }  /* one card per row: topics read down the stage like the rail (2026-10-26) */
 .topic-card { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--card-padding); background: var(--surface); border-radius: var(--radius-2); }
 .topic-card h4 { margin: 0; }
-.topic-card h4, .step-body h3, .study-overview h3, .study-learning-path h4, .course-parts strong, .study-step-title, .study-stat-breakdowns h3 { font-size: var(--text-body); font-weight: var(--weight-emphasis); line-height: var(--leading-card); letter-spacing: normal; }
+.topic-card h4, .step-body h3, .contact-value h3, .study-overview h3, .study-learning-path h4, .course-parts strong, .study-step-title, .study-stat-breakdowns h3 { font-size: var(--text-body); font-weight: var(--weight-emphasis); line-height: var(--leading-card); letter-spacing: normal; }
 .topic-card p { margin: 0 0 var(--space-2); color: var(--muted); font-size: var(--text-meta); line-height: 1.5; }
 .paper-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }  /* chips follow the lead paper; a shorter card keeps its spare room at the bottom */
 .chip { display: inline-flex; align-items: baseline; gap: var(--space-1); padding: 2px var(--space-2); background: var(--bg); border-radius: var(--radius-1); color: var(--text); font-size: var(--text-meta); font-weight: var(--weight-emphasis); white-space: nowrap; }
@@ -506,36 +506,38 @@ a.person-name:hover { color: var(--accent); }
 .profile-head p { margin-bottom: var(--space-1); }
 .profile-head .small { font-size: var(--text-meta); }  /* contact and links read at meta size, not footnote size */
 
-/* Contact: Join us is one surface panel (same surface and radius as the Home focus panel) with two
-   white cards on the left, one per situation (new to AI, ready for research), and the path picture on the right. */
-.page-contact main > .contact-join { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); column-gap: var(--gutter); align-items: center; }
-.page-contact main > .contact-join { margin-top: var(--space-6); padding: var(--space-7); background: var(--surface); border-radius: var(--radius-2); }  /* the panel sets its own padding; the room before the footer is main's, as on every page */
-.contact-join h2 { margin-bottom: var(--space-2); color: var(--text); }
-.contact-join .section-body p { color: var(--muted); }
-.contact-join h2, .contact-join .section-body { grid-column: 1 / -1; }
-.contact-values { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--item-gap); margin-top: var(--space-5); }  /* who we look for: three cards filling the full width, so nothing floats in empty space; integrity leads on the soft accent (교수 2026-12-29) */
-.contact-values li { padding: var(--space-5); background: var(--bg); border-radius: var(--radius-2); }
-.contact-values li:first-child { background: var(--accent-soft); }
-.contact-values h3 { margin: 0 0 var(--space-1); font-size: var(--text-body); line-height: 1.5; letter-spacing: normal; }  /* same size as the card titles below */
-.contact-values li:first-child h3 { color: var(--accent); }
-.contact-values p { margin: 0; text-wrap: pretty; }
+/* Contact, two parts that look different because they answer different questions (교수 2026-12-29):
+   who we look for, open on the page with line drawings; how to join, a surface panel with two numbered
+   white cards on the left, one per situation, and the path picture on the right. */
+.contact-block h2 { margin-bottom: var(--space-2); }
+.contact-block .section-body p { color: var(--muted); }
+.contact-values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-6); }  /* three equals: same width, same drawing size, two lines each at 1280px */
+.contact-value { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-4); align-items: start; }
+.contact-value img { display: block; width: 56px; height: 56px; }
+.contact-value h3 { margin-bottom: var(--space-1); }  /* same size as the card titles below */
+.contact-value p { margin: 0; }
+.page-contact main > .contact-apply { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); column-gap: var(--gutter); align-items: center; }
+.page-contact main > .contact-apply { margin-top: var(--space-7); padding: var(--space-6) var(--space-7) var(--space-7); background: var(--surface); border-radius: var(--radius-2); }  /* the panel sets its own padding; the room before the footer is main's, as on every page */
+.contact-apply h2 { grid-column: 1 / -1; margin: 0; }
 .contact-paths { grid-column: 1 / span 7; display: grid; gap: var(--item-gap); margin-top: var(--space-5); }  /* pick the one that fits you; the picture beside them shows where both lead (교수 2026-12-22) */
-.contact-join .contact-art { grid-column: span 5; width: 100%; height: auto; margin-top: var(--space-5); }  /* the same top margin as the cards, so both share one centre line */
+.contact-apply .contact-art { grid-column: span 5; width: 100%; height: auto; margin-top: var(--space-5); }  /* the same top margin as the cards, so both share one centre line */
 .contact-path { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-3); align-items: start; padding: var(--space-5); background: var(--bg); border-radius: var(--radius-2); }
 .step-num { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: var(--text-small); font-weight: var(--weight-heading); }  /* 1 and 2 match the first two stops of the picture; the circle is one title line tall, so the title leads and the number only marks it (교수 2026-12-22) */
 .step-body h3 { margin-top: 1px; }  /* centres the title line on the 24px number */
 .step-body p { margin-bottom: var(--space-1); }
 .step-body p:last-child { margin-bottom: 0; }
+@media (min-width: 961px) and (max-width: 1199px) {
+  .contact-value { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); align-content: start; }  /* three columns get narrow here: the drawing goes above so the text keeps its two or three even lines */
+}
 @media (max-width: 960px) {
-  .contact-paths, .contact-join .contact-art { grid-column: 1 / -1; }
-  .contact-values { grid-template-columns: minmax(0, 1fr); }
-  .contact-join .contact-art { max-width: 400px; margin: var(--space-6) auto 0; }
+  .contact-paths, .contact-apply .contact-art { grid-column: 1 / -1; }
+  .contact-values { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+  .contact-apply .contact-art { max-width: 400px; margin: var(--space-6) auto 0; }
 }
 @media (max-width: 680px) {
   .section-photo img { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-5)), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space-5)), transparent); }  /* phones: the same 3:1 head-to-knee crop as desktop, a shorter fade for the shorter strip (교수 2026-11-25, 전신 배치를 대체) */
-  .page-contact main > .contact-join { padding: var(--space-5); }
+  .page-contact main > .contact-apply { padding: var(--space-5) var(--space-4); }
   .contact-path { padding: var(--card-padding); gap: var(--space-3); }
-  .contact-values li { padding: var(--card-padding); }
 }
 
 

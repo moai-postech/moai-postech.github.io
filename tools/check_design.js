@@ -106,7 +106,7 @@ function inspect(contract) {
   }
   // Shared gutters and top spacing: inspect roles, never decide a role from measured font size.
   for (const e of document.querySelectorAll('.content-section')) {
-    if (!visible(e) || e.matches('.contact-join,.course-first,.course-summary,.study-join,.study-terms,.study-full-list,.section-photo') || e.closest('.stage-track')) continue;
+    if (!visible(e) || e.matches('.contact-apply,.course-first,.course-summary,.study-join,.study-terms,.study-full-list,.section-photo') || e.closest('.stage-track')) continue;
     const previous = e.previousElementSibling;
     const first = previous && (previous.matches('h1.visually-hidden,.page-intro'));
     const afterIntro = previous && previous.matches('.page-intro');

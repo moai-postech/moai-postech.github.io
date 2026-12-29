@@ -2,9 +2,9 @@
   <!-- path: the undergraduate study, then a CV and transcript, then the lab -->
   <g stroke="#BAC4CF" stroke-width="4">
     <path d="M128 120H184"/>
-    <path d="M272 120H324"/>
+    <path d="M272 120H310"/>
   </g>
-  <g fill="#A61955"><circle cx="156" cy="120" r="5"/><circle cx="298" cy="120" r="5"/></g>
+  <g fill="#A61955"><circle cx="156" cy="120" r="5"/><circle cx="291" cy="120" r="5"/></g>
   <g stroke="#3F4C5A" stroke-width="5">
     <!-- study: an open book -->
     <rect x="40" y="80" width="88" height="80" rx="14" fill="#fff"/>
